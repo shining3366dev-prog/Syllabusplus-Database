@@ -1,0 +1,105 @@
+{
+  "title": "Chapter I — Of the Division of Labour",
+  "title_en": "Chapter I — Of the Division of Labour",
+  "lastUpdated": "2026-06-28",
+  "sections": [
+    {
+      "type": "intro",
+      "heading": "What this chapter is about",
+      "content": "Adam Smith opens <i>The Wealth of Nations</i> (1776) with a deceptively simple question: why can some societies produce so much more than others? His answer is the <b>division of labour</b> — splitting work into small, specialised tasks. This chapter walks through his most famous example (a pin factory), the three reasons specialisation works, and why he thinks it quietly makes whole societies richer. Below you'll read his original passages, each followed by a plain-English translation."
+    },
+    {
+      "type": "quote",
+      "heading": "1. The big claim",
+      "content": "The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is any where directed, or applied, seem to have been the effects of the division of labour.",
+      "cite": "Adam Smith, The Wealth of Nations, Book I, Chapter I (1776)"
+    },
+    {
+      "type": "translation",
+      "content": "Almost everything that makes workers dramatically more productive — and most of the skill and good judgment you see in any workplace — comes from one thing: dividing work up into specialised jobs."
+    },
+    {
+      "type": "quote",
+      "heading": "2. The pin factory",
+      "content": "One man draws out the wire, another straights it, a third cuts it, a fourth points it, a fifth grinds it at the top for receiving the head; to make the head requires two or three distinct operations… I have seen a small manufactory of this kind where ten men only were employed… they could, when they exerted themselves, make among them upwards of forty-eight thousand pins in a day. Each person, therefore… might be considered as making four thousand eight hundred pins in a day. But if they had all wrought separately and independently… they certainly could not each of them have made twenty, perhaps not one pin in a day.",
+      "cite": "Adam Smith, The Wealth of Nations, Book I, Chapter I (1776)"
+    },
+    {
+      "type": "translation",
+      "content": "In a pin workshop, the job is split into many tiny steps — one worker pulls the wire, another straightens it, another cuts it, another sharpens it, and so on. Smith saw ten workers, organised this way, make over 48,000 pins in a single day — about 4,800 per person. Working alone, each of them could not have made even twenty pins a day, maybe not even one. Specialisation multiplied their output thousands of times."
+    },
+    {
+      "type": "vocabulary",
+      "heading": "Vocabulary",
+      "terms": [
+        { "term": "division of labour", "definition": "Splitting production into small, specialised tasks, each done by a different worker." },
+        { "term": "productive powers", "definition": "How much a worker or a society can produce — productivity." },
+        { "term": "dexterity", "definition": "Skill and speed at a physical task, built up through repetition." },
+        { "term": "manufactory", "definition": "An 18th-century word for a factory or workshop." },
+        { "term": "wrought", "definition": "Old past tense of 'work' — 'if they had all wrought separately' = 'if they had all worked separately'." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "3. Why does specialisation work? Three reasons",
+      "content": "Smith says the huge gain in output has <b>three causes</b>:<br><ul><li><b>Dexterity</b> — repeating one small task makes each worker astonishingly fast and accurate at it.</li><li><b>No lost time</b> — nobody wastes time switching between different kinds of work, changing tools, or changing place.</li><li><b>Machines</b> — when a job is reduced to one simple motion, it becomes obvious how to build a machine to do it; workers themselves often invent these machines.</li></ul>"
+    },
+    {
+      "type": "quote",
+      "content": "This great increase of the quantity of work, which, in consequence of the division of labour, the same number of people are capable of performing, is owing to three different circumstances; first, to the increase of dexterity in every particular workman; secondly, to the saving of the time which is commonly lost in passing from one species of work to another; and lastly, to the invention of a great number of machines which facilitate and abridge labour, and enable one man to do the work of many.",
+      "cite": "Adam Smith, The Wealth of Nations, Book I, Chapter I (1776)"
+    },
+    {
+      "type": "translation",
+      "content": "The same number of people get vastly more done for three reasons: each worker becomes highly skilled at their one task; no time is lost jumping between different jobs; and simple, repeated tasks inspire machines that let one person do the work of many."
+    },
+    {
+      "type": "quote",
+      "heading": "4. Why it matters: universal opulence",
+      "content": "It is the great multiplication of the productions of all the different arts, in consequence of the division of labour, which occasions, in a well-governed society, that universal opulence which extends itself to the lowest ranks of the people.",
+      "cite": "Adam Smith, The Wealth of Nations, Book I, Chapter I (1776)"
+    },
+    {
+      "type": "translation",
+      "content": "Because every trade produces so much more, a well-governed society ends up with widespread wealth — prosperity that reaches even its poorest members, not just the rich."
+    },
+    {
+      "type": "vocabulary",
+      "heading": "Vocabulary",
+      "terms": [
+        { "term": "species of work", "definition": "Kind or type of work (not the biology meaning)." },
+        { "term": "abridge labour", "definition": "To shorten or reduce the work needed — make it easier." },
+        { "term": "opulence", "definition": "Great wealth, abundance." },
+        { "term": "the lowest ranks of the people", "definition": "The poorest members of society." }
+      ]
+    },
+    {
+      "type": "quiz",
+      "heading": "Check your understanding",
+      "title": "Chapter I quiz",
+      "description": "Four quick questions on the division of labour.",
+      "questions": [
+        {
+          "question": "According to Smith, what is the main source of the huge improvement in productivity?",
+          "options": ["Foreign trade", "The division of labour", "Government planning", "Gold and silver reserves"],
+          "correct": 1
+        },
+        {
+          "question": "In the pin factory, roughly how many pins could ten specialised workers make in a day?",
+          "options": ["About 20", "About 200", "About 4,800", "Upwards of 48,000"],
+          "correct": 3
+        },
+        {
+          "question": "Which of these is NOT one of Smith's three reasons why specialisation raises output?",
+          "options": ["Workers become more dexterous at one task", "Time is saved by not switching between jobs", "Machines get invented for simple repeated tasks", "Workers are paid higher wages"],
+          "correct": 3
+        },
+        {
+          "question": "What does Smith mean by 'universal opulence'?",
+          "options": ["Wealth reaching even the poorest members of society", "Every country having the same currency", "The government owning all factories", "Unlimited natural resources"],
+          "correct": 0
+        }
+      ]
+    }
+  ]
+}

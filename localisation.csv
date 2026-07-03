@@ -76,6 +76,18 @@ ui_start_quiz;Start Quiz;Commencer le Quiz;Quiz Starten
 ui_questions;Questions;Questions;Fragen
 ui_quiz_title;Knowledge Check;Vérification des Connaissances;Wissensüberprüfung
 ui_source;Source;Source;Quelle
+ui_translation;In plain English;En clair;Einfach erklärt
+ui_vocabulary;Vocabulary;Vocabulaire;Vokabular
+read_title;A library, one chapter at a time.;Une bibliothèque, un chapitre à la fois.;Eine Bibliothek, Kapitel für Kapitel.
+read_lede;Pick a book, open a chapter — original passages, plain-English translations, vocabulary and quizzes.;Choisissez un livre, ouvrez un chapitre — passages originaux, traductions claires, vocabulaire et quiz.;Wählen Sie ein Buch, öffnen Sie ein Kapitel — Originalpassagen, verständliche Übersetzungen, Vokabeln und Quiz.
+read_search;Search by title, author or tag…;Rechercher par titre, auteur ou mot-clé…;Nach Titel, Autor oder Schlagwort suchen…
+read_library;Library;Bibliothèque;Bibliothek
+read_results;Results;Résultats;Ergebnisse
+read_loading;Loading books...;Chargement des livres...;Bücher werden geladen...
+read_no_books;No books match your search.;Aucun livre ne correspond à votre recherche.;Keine Bücher entsprechen Ihrer Suche.
+read_open;Read;Lire;Lesen
+read_back;Back to library;Retour à la bibliothèque;Zurück zur Bibliothek
+read_no_chapters;No chapters yet — check back soon.;Pas encore de chapitres — revenez bientôt.;Noch keine Kapitel — schauen Sie bald wieder vorbei.
 nav_apps;Apps;Applications;Apps
 nav_help;Help;Aide;Hilfe
 nav_sbplus;Syllabus+;Syllabus+;Syllabus+
@@ -89,7 +101,7 @@ hub_eyebrow;The ecosystem;L'écosystème;Das Ökosystem
 hub_tagline;One home. Many tools.;Un seul endroit. Plusieurs outils.;Ein Zuhause. Viele Werkzeuge.
 hub_apps;Apps;Applications;Apps
 hub_open;Open;Ouvrir;Öffnen
-hub_count;1 app · more on the way;1 app · d'autres à venir;1 App · weitere folgen
+hub_count;2 apps · more on the way;2 apps · d'autres à venir;2 Apps · weitere folgen
 footer_tagline;A small, growing ecosystem of focused tools.;Un petit écosystème grandissant d'outils ciblés.;Ein kleines, wachsendes Ökosystem fokussierter Werkzeuge.
 footer_explore;Explore;Explorer;Entdecken
 footer_support;Support;Support;Support
