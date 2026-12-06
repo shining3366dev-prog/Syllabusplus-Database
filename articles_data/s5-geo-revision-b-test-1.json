@@ -1,0 +1,579 @@
+{
+  "title": "Revision for B Test 1 — Weather and Climates",
+  "title_en": "Revision for B Test 1 — Weather and Climates",
+  "title_fr": "Révision pour le test B 1 — Temps et climats",
+  "title_de": "Wiederholung für Test B 1 — Wetter und Klima",
+  "lastUpdated": "2026-12-06",
+  "sections": [
+    {
+      "type": "intro",
+      "heading": "Welcome to your S5 Geography revision",
+      "heading_fr": "Bienvenue dans ta révision de géographie S5",
+      "heading_de": "Willkommen zu deiner S5-Geografie-Wiederholung",
+      "content": "This guide covers <b>Chapter 1: Weather and Climates</b> for the short test (B test 1). Work through the four parts, then take the quiz at the end of each one — the quizzes mirror the style of the real test on Microsoft Forms.<br><br>📅 <b>The test:</b> short test on Thursday 12/11 or Monday 16/11 (depending on your class), taken on <b>Microsoft Forms</b>. Bring your iPad and your login credentials.<br>📚 <b>Study material:</b> OneNote → Class Notebook → Chapter 1, plus your textbook.",
+      "content_fr": "Ce guide couvre le <b>chapitre 1 : Temps et climats</b> pour le test court (test B 1). Travaille les quatre parties, puis fais le quiz à la fin de chacune — les quiz reprennent le style du vrai test sur Microsoft Forms.<br><br>📅 <b>Le test :</b> test court du jeudi 12/11 ou du lundi 16/11 (selon ta classe), sur <b>Microsoft Forms</b>. Apporte ton iPad et tes identifiants de connexion.<br>📚 <b>Les supports :</b> OneNote → Class Notebook → Chapitre 1, plus le manuel.",
+      "content_de": "Dieser Leitfaden deckt <b>Kapitel 1: Wetter und Klima</b> für den Kurztest (B-Test 1) ab. Arbeite die vier Teile durch und mache am Ende jedes Teils das Quiz — die Quizze entsprechen dem Stil des echten Tests auf Microsoft Forms.<br><br>📅 <b>Der Test:</b> Kurztest am Donnerstag, 12.11., oder Montag, 16.11. (je nach Klasse), auf <b>Microsoft Forms</b>. Bring dein iPad und deine Zugangsdaten mit.<br>📚 <b>Lernmaterial:</b> OneNote → Class Notebook → Kapitel 1, sowie dein Lehrbuch."
+    },
+    {
+      "type": "text",
+      "heading": "I. Observing the atmosphere — weather and climate",
+      "heading_fr": "I. L'observation des phénomènes atmosphériques et météorologiques",
+      "heading_de": "I. Die Beobachtung atmosphärischer und meteorologischer Erscheinungen",
+      "content": "This first part is about what we observe in the sky and how we measure it. Two ideas must never be mixed up: <b>weather</b> and <b>climate</b>."
+    },
+    {
+      "type": "text",
+      "heading": "1. Weather and climate: two different ideas",
+      "heading_fr": "1. Temps et climat : deux notions différentes",
+      "heading_de": "1. Wetter und Klima: zwei verschiedene Begriffe",
+      "content": "<b>Weather</b> is the state of the atmosphere at a given place and at a given moment: temperature, precipitation, wind, cloud cover, humidity. It changes quickly — from hour to hour and from day to day.<br><br><b>Climate</b> is the average of the weather conditions measured over a long period (at least 30 years) and over a large region. It changes very slowly.<br><br>💡 <b>Remember it like this:</b> <i>the weather is your mood today; the climate is your personality.</i><br><ul><li>“It is raining in Luxembourg today” → <b>weather</b></li><li>“Luxembourg has mild winters and rainy autumns” → <b>climate</b></li></ul>",
+      "content_fr": "<b>Le temps</b> est l'état de l'atmosphère en un lieu donné et à un moment donné : température, précipitations, vent, nébulosité, humidité. Il change rapidement — d'heure en heure et de jour en jour.<br><br><b>Le climat</b> est la moyenne des conditions météorologiques mesurées sur une longue période (au moins 30 ans) et sur une vaste région. Il change très lentement.<br><br>💡 <b>À retenir :</b> <i>le temps, c'est ton humeur du jour ; le climat, c'est ta personnalité.</i><br><ul><li>« Il pleut aujourd'hui au Luxembourg » → <b>le temps</b></li><li>« Le Luxembourg a des hivers doux et des automnes pluvieux » → <b>le climat</b></li></ul>",
+      "content_de": "<b>Das Wetter</b> ist der Zustand der Atmosphäre an einem bestimmten Ort zu einem bestimmten Zeitpunkt: Temperatur, Niederschlag, Wind, Bewölkung, Luftfeuchtigkeit. Es ändert sich schnell — von Stunde zu Stunde und von Tag zu Tag.<br><br><b>Das Klima</b> ist der Durchschnitt der Wetterbedingungen, gemessen über einen langen Zeitraum (mindestens 30 Jahre) und über ein großes Gebiet. Es ändert sich sehr langsam.<br><br>💡 <b>Merk dir das so:</b> <i>Das Wetter ist deine heutige Laune; das Klima ist dein Charakter.</i><br><ul><li>„Heute regnet es in Luxemburg“ → <b>Wetter</b></li><li>„Luxemburg hat milde Winter und regnerische Herbste“ → <b>Klima</b></li></ul>"
+    },
+    {
+      "type": "text",
+      "heading": "2. The meteorologist's instruments",
+      "heading_fr": "2. Les instruments du météorologue",
+      "heading_de": "2. Die Instrumente des Meteorologen",
+      "content": "The meteorologist measures the elements of the weather with specific instruments:<br><ul><li><b>Thermometer</b> → air temperature (°C)</li><li><b>Barometer</b> → atmospheric pressure (hPa)</li><li><b>Hygrometer</b> → air humidity (%)</li><li><b>Rain gauge (pluviometer)</b> → amount of precipitation (mm)</li><li><b>Anemometer</b> → wind speed (km/h)</li><li><b>Wind vane</b> → wind direction</li></ul>💡 <b>Trick:</b> barometer = pressure, anemometer = speed. Learn the pair “instrument → what it measures”, it is a classic test question.",
+      "content_fr": "Le météorologue mesure les éléments du temps avec des instruments précis :<br><ul><li><b>Thermomètre</b> → température de l'air (°C)</li><li><b>Baromètre</b> → pression atmosphérique (hPa)</li><li><b>Hygromètre</b> → humidité de l'air (%)</li><li><b>Pluviomètre</b> → quantité de précipitations (mm)</li><li><b>Anémomètre</b> → vitesse du vent (km/h)</li><li><b>Girouette</b> → direction du vent</li></ul>💡 <b>Astuce :</b> baromètre = pression, anémomètre = vitesse. Apprends la paire « instrument → ce qu'il mesure », c'est une question classique du test.",
+      "content_de": "Der Meteorologe misst die Elemente des Wetters mit bestimmten Instrumenten:<br><ul><li><b>Thermometer</b> → Lufttemperatur (°C)</li><li><b>Barometer</b> → Luftdruck (hPa)</li><li><b>Hygrometer</b> → Luftfeuchtigkeit (%)</li><li><b>Regenmesser (Pluviometer)</b> → Niederschlagsmenge (mm)</li><li><b>Anemometer</b> → Windgeschwindigkeit (km/h)</li><li><b>Windfahne</b> → Windrichtung</li></ul>💡 <b>Tipp:</b> Barometer = Druck, Anemometer = Geschwindigkeit. Lerne das Paar „Instrument → was es misst“, das ist eine klassische Testfrage."
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up I — Weather, climate and instruments",
+      "heading_fr": "Check I — Temps, climat et instruments",
+      "heading_de": "Check I — Wetter, Klima und Instrumente",
+      "title": "Check-up I: Weather, climate and instruments",
+      "title_fr": "Check I : temps, climat et instruments",
+      "title_de": "Check I: Wetter, Klima und Instrumente",
+      "description": "5 quick questions on Section I.",
+      "description_fr": "5 questions rapides sur la partie I.",
+      "description_de": "5 schnelle Fragen zu Teil I.",
+      "questions": [
+        {
+          "question": "What is weather?",
+          "question_fr": "Qu'est-ce que le temps ?",
+          "question_de": "Was ist das Wetter?",
+          "options": [
+            "The average of weather conditions over 30 years",
+            "The state of the atmosphere at a given place and moment",
+            "The temperature of the oceans",
+            "The type of clouds above a mountain"
+          ],
+          "options_fr": [
+            "La moyenne des conditions météorologiques sur 30 ans",
+            "L'état de l'atmosphère en un lieu et à un moment donnés",
+            "La température des océans",
+            "Le type de nuages au-dessus d'une montagne"
+          ],
+          "options_de": [
+            "Der Durchschnitt der Wetterbedingungen über 30 Jahre",
+            "Der Zustand der Atmosphäre an einem Ort zu einem bestimmten Zeitpunkt",
+            "Die Temperatur der Ozeane",
+            "Die Wolkenart über einem Berg"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "Climate is calculated from observations made over at least…",
+          "question_fr": "Le climat se calcule à partir d'observations faites pendant au moins…",
+          "question_de": "Das Klima wird aus Beobachtungen über mindestens … berechnet",
+          "options": ["one year", "10 years", "30 years", "one century"],
+          "options_fr": ["un an", "10 ans", "30 ans", "un siècle"],
+          "options_de": ["einem Jahr", "10 Jahren", "30 Jahren", "einem Jahrhundert"],
+          "correct": 2
+        },
+        {
+          "question": "Which instrument measures atmospheric pressure?",
+          "question_fr": "Quel instrument mesure la pression atmosphérique ?",
+          "question_de": "Welches Instrument misst den Luftdruck?",
+          "options": ["Thermometer", "Barometer", "Hygrometer", "Anemometer"],
+          "options_fr": ["Thermomètre", "Baromètre", "Hygromètre", "Anémomètre"],
+          "options_de": ["Thermometer", "Barometer", "Hygrometer", "Anemometer"],
+          "correct": 1
+        },
+        {
+          "question": "Which instrument measures the amount of precipitation?",
+          "question_fr": "Quel instrument mesure la quantité de précipitations ?",
+          "question_de": "Welches Instrument misst die Niederschlagsmenge?",
+          "options": ["Rain gauge (pluviometer)", "Wind vane", "Barometer", "Anemometer"],
+          "options_fr": ["Pluviomètre", "Girouette", "Baromètre", "Anémomètre"],
+          "options_de": ["Regenmesser (Pluviometer)", "Windfahne", "Barometer", "Anemometer"],
+          "correct": 0
+        },
+        {
+          "question": "What does an anemometer measure?",
+          "question_fr": "Que mesure un anémomètre ?",
+          "question_de": "Was misst ein Anemometer?",
+          "options": ["Air humidity", "Wind speed", "Atmospheric pressure", "Sunshine duration"],
+          "options_fr": ["L'humidité de l'air", "La vitesse du vent", "La pression atmosphérique", "La durée d'ensoleillement"],
+          "options_de": ["Die Luftfeuchtigkeit", "Die Windgeschwindigkeit", "Den Luftdruck", "Die Sonnenscheindauer"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "II. The unequal distribution of heat on Earth",
+      "heading_fr": "II. L'inégale répartition de la chaleur sur la Terre",
+      "heading_de": "II. Die ungleiche Verteilung der Wärme auf der Erde",
+      "content": "Not all places on Earth receive the same amount of heat: the equator is hot, the poles are cold. This part explains <b>why</b>."
+    },
+    {
+      "type": "text",
+      "heading": "1. Why temperatures are unequal: four factors",
+      "heading_fr": "1. Pourquoi les températures sont inégales : quatre facteurs",
+      "heading_de": "1. Warum die Temperaturen ungleich sind: vier Faktoren",
+      "content": "<b>a) Latitude and the roundness of the Earth.</b> At the equator the sun's rays arrive nearly vertically: the same amount of energy is concentrated on a small surface, so it is hot. Near the poles the rays arrive at an oblique angle: the energy is spread over a larger surface and crosses a thicker layer of atmosphere, so it is cold. The roundness of the Earth explains this.<br><br><b>b) The revolution of the Earth around the sun and the tilt of its axis.</b> The Earth's axis is tilted about 23.5° and points in the same direction while the Earth revolves around the sun. This creates the seasons: the hemisphere tilted towards the sun receives more energy (summer), the other one less (winter).<br><br><b>c) Altitude.</b> Temperature decreases with altitude — on average about 0.65 °C per 100 m. Higher up, the air is less dense and absorbs less heat: mountain tops are colder than valleys.<br><br><b>d) Albedo.</b> Albedo is the fraction of solar radiation reflected by a surface. Light, white surfaces (snow, ice) reflect a lot of energy → high albedo → they stay cold. Dark surfaces (forest, ocean, asphalt) absorb energy → low albedo → they heat up.",
+      "content_fr": "<b>a) La latitude et la rotondité de la Terre.</b> À l'équateur, les rayons du soleil arrivent presque à la verticale : la même quantité d'énergie se concentre sur une petite surface, il fait donc chaud. Près des pôles, les rayons arrivent de biais : l'énergie se répartit sur une plus grande surface et traverse une couche d'atmosphère plus épaisse, il fait donc froid. La rotondité de la Terre explique ce phénomène.<br><br><b>b) La révolution de la Terre autour du soleil et l'inclinaison de son axe.</b> L'axe de la Terre est incliné d'environ 23,5° et garde la même orientation pendant que la Terre tourne autour du soleil. Cela crée les saisons : l'hémisphère incliné vers le soleil reçoit plus d'énergie (été), l'autre moins (hiver).<br><br><b>c) L'altitude.</b> La température diminue avec l'altitude — en moyenne environ 0,65 °C par 100 m. En altitude, l'air est moins dense et absorbe moins de chaleur : les sommets sont plus froids que les vallées.<br><br><b>d) L'albedo.</b> L'albedo est la part du rayonnement solaire réfléchie par une surface. Les surfaces claires et blanches (neige, glace) réfléchissent beaucoup d'énergie → albedo élevé → elles restent froides. Les surfaces sombres (forêt, océan, asphalte) absorbent l'énergie → albedo faible → elles se réchauffent.",
+      "content_de": "<b>a) Die geografische Breite und die Kugelgestalt der Erde.</b> Am Äquator treffen die Sonnenstrahlen fast senkrecht auf: Dieselbe Energiemenge konzentriert sich auf eine kleine Fläche, deshalb ist es heiß. In Polnähe treffen die Strahlen schräg auf: Die Energie verteilt sich auf eine größere Fläche und durchquert eine dickere Atmosphärenschicht, deshalb ist es kalt. Die Kugelgestalt der Erde erklärt das.<br><br><b>b) Die Drehung der Erde um die Sonne und die Neigung ihrer Achse.</b> Die Erdachse ist um etwa 23,5° geneigt und behält ihre Richtung bei, während die Erde um die Sonne kreist. Dadurch entstehen die Jahreszeiten: Die zur Sonne geneigte Halbkugel erhält mehr Energie (Sommer), die andere weniger (Winter).<br><br><b>c) Die Höhe über dem Meeresspiegel.</b> Die Temperatur sinkt mit der Höhe — im Durchschnitt etwa 0,65 °C pro 100 m. In der Höhe ist die Luft dünner und nimmt weniger Wärme auf: Berggipfel sind kälter als Täler.<br><br><b>d) Die Albedo.</b> Die Albedo ist der Anteil der Sonnenstrahlung, den eine Oberfläche reflektiert. Helle, weiße Flächen (Schnee, Eis) reflektieren viel Energie → hohe Albedo → sie bleiben kalt. Dunkle Flächen (Wald, Ozean, Asphalt) absorbieren Energie → niedrige Albedo → sie erwärmen sich."
+    },
+    {
+      "type": "text",
+      "heading": "2. Ocean currents and atmospheric circulation move the heat",
+      "heading_fr": "2. Les courants océaniques et la circulation atmosphérique déplacent la chaleur",
+      "heading_de": "2. Meeresströmungen und atmosphärische Zirkulation transportieren die Wärme",
+      "content": "<b>Ocean currents</b> transport warm water from the equator towards the poles and cold water from the poles towards the equator.<br><ul><li><b>Warm currents</b> (for example the Gulf Stream) bring warm water and mild air: they <b>warm</b> the coasts they pass — western Europe owes its mild winters to the Gulf Stream.</li><li><b>Cold currents</b> bring cold water: they <b>cool</b> the coasts they pass and can create fog and coastal deserts.</li></ul><b>Atmospheric circulation</b> redistributes heat through the winds. Warm air rises at the equator, moves towards the poles at altitude, sinks in the subtropics and returns towards the equator as trade winds. The winds therefore transfer heat from warm regions to cold regions, which reduces the temperature differences on Earth.",
+      "content_fr": "<b>Les courants océaniques</b> transportent l'eau chaude de l'équateur vers les pôles et l'eau froide des pôles vers l'équateur.<br><ul><li><b>Courants chauds</b> (par exemple le Gulf Stream) apportent de l'eau chaude et un air doux : ils <b>réchauffent</b> les côtes qu'ils longent — l'Europe de l'Ouest doit ses hivers doux au Gulf Stream.</li><li><b>Courants froids</b> apportent de l'eau froide : ils <b>refroidissent</b> les côtes qu'ils longent et peuvent provoquer brouillard et déserts côtiers.</li></ul><b>La circulation atmosphérique</b> redistribue la chaleur grâce aux vents. L'air chaud monte à l'équateur, se dirige en altitude vers les pôles, redescend aux latitudes subtropicales et revient vers l'équateur sous forme d'alizés. Les vents transfèrent donc la chaleur des régions chaudes vers les régions froides, ce qui atténue les écarts de température sur Terre.",
+      "content_de": "<b>Meeresströmungen</b> transportieren warmes Wasser vom Äquator zu den Polen und kaltes Wasser von den Polen zum Äquator.<br><ul><li><b>Warme Strömungen</b> (zum Beispiel der Golfstrom) bringen warmes Wasser und milde Luft: Sie <b>erwärmen</b> die Küsten, an denen sie vorbeiziehen — Westeuropa verdankt seine milden Winter dem Golfstrom.</li><li><b>Kalte Strömungen</b> bringen kaltes Wasser: Sie <b>kühlen</b> die Küsten, an denen sie vorbeiziehen, und können Nebel und Küstenwüsten erzeugen.</li></ul><b>Die atmosphärische Zirkulation</b> verteilt die Wärme über die Winde. Warme Luft steigt am Äquator auf, bewegt sich in der Höhe zu den Polen, sinkt in den Subtropen ab und kehrt als Passatwinde zum Äquator zurück. Die Winde transportieren also Wärme von warmen in kalte Regionen, was die Temperaturunterschiede auf der Erde verringert."
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up II — The unequal distribution of heat",
+      "heading_fr": "Check II — L'inégale répartition de la chaleur",
+      "heading_de": "Check II — Die ungleiche Verteilung der Wärme",
+      "title": "Check-up II: The unequal distribution of heat",
+      "title_fr": "Check II : l'inégale répartition de la chaleur",
+      "title_de": "Check II: Die ungleiche Verteilung der Wärme",
+      "description": "6 questions on the factors of temperature.",
+      "description_fr": "6 questions sur les facteurs de la température.",
+      "description_de": "6 Fragen zu den Temperaturfaktoren.",
+      "questions": [
+        {
+          "question": "Why is it warmer at the equator than at the poles?",
+          "question_fr": "Pourquoi fait-il plus chaud à l'équateur qu'aux pôles ?",
+          "question_de": "Warum ist es am Äquator wärmer als an den Polen?",
+          "options": [
+            "The sun's rays arrive at a steep angle and concentrate on a small surface",
+            "The sun's rays arrive at an oblique angle and spread over a large surface",
+            "There is no atmosphere at the equator",
+            "The Earth is flat at the equator"
+          ],
+          "options_fr": [
+            "Les rayons du soleil arrivent à la verticale et se concentrent sur une petite surface",
+            "Les rayons du soleil arrivent de biais et se répartissent sur une grande surface",
+            "Il n'y a pas d'atmosphère à l'équateur",
+            "La Terre est plate à l'équateur"
+          ],
+          "options_de": [
+            "Die Sonnenstrahlen treffen steil auf und konzentrieren sich auf eine kleine Fläche",
+            "Die Sonnenstrahlen treffen schräg auf und verteilen sich auf eine große Fläche",
+            "Am Äquator gibt es keine Atmosphäre",
+            "Die Erde ist am Äquator flach"
+          ],
+          "correct": 0
+        },
+        {
+          "question": "What causes the seasons?",
+          "question_fr": "Qu'est-ce qui provoque les saisons ?",
+          "question_de": "Was verursacht die Jahreszeiten?",
+          "options": [
+            "Only the distance between the Earth and the sun",
+            "The revolution of the Earth around the sun and the tilt of its axis",
+            "The rotation of the Earth on itself in 24 hours",
+            "Ocean currents"
+          ],
+          "options_fr": [
+            "Uniquement la distance entre la Terre et le soleil",
+            "La révolution de la Terre autour du soleil et l'inclinaison de son axe",
+            "La rotation de la Terre sur elle-même en 24 heures",
+            "Les courants océaniques"
+          ],
+          "options_de": [
+            "Nur die Entfernung zwischen Erde und Sonne",
+            "Die Drehung der Erde um die Sonne und die Neigung ihrer Achse",
+            "Die Drehung der Erde um sich selbst in 24 Stunden",
+            "Die Meeresströmungen"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What happens to temperature when altitude increases?",
+          "question_fr": "Que se passe-t-il pour la température quand l'altitude augmente ?",
+          "question_de": "Was passiert mit der Temperatur, wenn die Höhe zunimmt?",
+          "options": [
+            "It increases by about 0.65 °C per 100 m",
+            "It decreases by about 0.65 °C per 100 m",
+            "It stays the same",
+            "It depends only on the wind"
+          ],
+          "options_fr": [
+            "Elle augmente d'environ 0,65 °C par 100 m",
+            "Elle diminue d'environ 0,65 °C par 100 m",
+            "Elle reste identique",
+            "Elle dépend uniquement du vent"
+          ],
+          "options_de": [
+            "Sie steigt um etwa 0,65 °C pro 100 m",
+            "Sie sinkt um etwa 0,65 °C pro 100 m",
+            "Sie bleibt gleich",
+            "Sie hängt nur vom Wind ab"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "Which surface has a high albedo?",
+          "question_fr": "Quelle surface a un albedo élevé ?",
+          "question_de": "Welche Oberfläche hat eine hohe Albedo?",
+          "options": ["A forest", "The ocean", "Snow and ice", "Asphalt"],
+          "options_fr": ["Une forêt", "L'océan", "La neige et la glace", "L'asphalte"],
+          "options_de": ["Ein Wald", "Der Ozean", "Schnee und Eis", "Asphalt"],
+          "correct": 2
+        },
+        {
+          "question": "What is albedo?",
+          "question_fr": "Qu'est-ce que l'albedo ?",
+          "question_de": "Was ist die Albedo?",
+          "options": [
+            "The fraction of solar radiation reflected by a surface",
+            "The average temperature of a region",
+            "The angle of the sun's rays",
+            "The speed of the wind"
+          ],
+          "options_fr": [
+            "La part du rayonnement solaire réfléchie par une surface",
+            "La température moyenne d'une région",
+            "L'angle des rayons du soleil",
+            "La vitesse du vent"
+          ],
+          "options_de": [
+            "Der Anteil der Sonnenstrahlung, den eine Oberfläche reflektiert",
+            "Die Durchschnittstemperatur einer Region",
+            "Der Einfallswinkel der Sonnenstrahlen",
+            "Die Windgeschwindigkeit"
+          ],
+          "correct": 0
+        },
+        {
+          "question": "What is the effect of the Gulf Stream (a warm current) on western Europe?",
+          "question_fr": "Quel est l'effet du Gulf Stream (courant chaud) sur l'Europe de l'Ouest ?",
+          "question_de": "Welche Wirkung hat der Golfstrom (warme Strömung) auf Westeuropa?",
+          "options": [
+            "It cools the coasts",
+            "It warms the coasts and makes the winters milder",
+            "It has no effect",
+            "It creates deserts"
+          ],
+          "options_fr": [
+            "Il refroidit les côtes",
+            "Il réchauffe les côtes et rend les hivers plus doux",
+            "Il n'a aucun effet",
+            "Il crée des déserts"
+          ],
+          "options_de": [
+            "Es kühlt die Küsten ab",
+            "Es erwärmt die Küsten und macht die Winter milder",
+            "Es hat keine Wirkung",
+            "Es erzeugt Wüsten"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "III. The unequal distribution of humidity on Earth",
+      "heading_fr": "III. L'inégale répartition de l'humidité sur la Terre",
+      "heading_de": "III. Die ungleiche Verteilung der Feuchtigkeit auf der Erde",
+      "content": "Some regions are rainy, others are dry. This part explains the water cycle, the role of depressions and anticyclones, and the factors that influence humidity."
+    },
+    {
+      "type": "text",
+      "heading": "1. The water cycle, depressions and anticyclones",
+      "heading_fr": "1. Le cycle de l'eau, les dépressions et les anticyclones",
+      "heading_de": "1. Wasserkreislauf, Tiefdruckgebiete und Hochdruckgebiete",
+      "content": "<b>The water cycle</b> works in four main steps:<br><ol><li><b>Evaporation</b> — the sun heats the oceans and the water turns into water vapour.</li><li><b>Condensation</b> — the rising air cools and the vapour turns into droplets that form clouds.</li><li><b>Precipitation</b> — when the droplets become too heavy, they fall as rain or snow.</li><li><b>Runoff and infiltration</b> — the water flows back to the sea or seeps into the ground, and the cycle starts again.</li></ol><br><b>A depression</b> (symbol “D”, low pressure) is a zone where the pressure is lower than around it (below 1013 hPa). The air <b>rises</b>, cools, and its water vapour condenses → clouds and precipitation.<br><br><b>An anticyclone</b> (symbol “A”, high pressure) is a zone where the pressure is higher than around it (above 1013 hPa). The air <b>sinks</b>, warms up and dries → few or no clouds.",
+      "content_fr": "<b>Le cycle de l'eau</b> fonctionne en quatre étapes principales :<br><ol><li><b>Évaporation</b> — le soleil chauffe les océans et l'eau se transforme en vapeur d'eau.</li><li><b>Condensation</b> — l'air qui monte se refroidit et la vapeur se transforme en gouttelettes qui forment les nuages.</li><li><b>Précipitations</b> — quand les gouttelettes deviennent trop lourdes, elles tombent sous forme de pluie ou de neige.</li><li><b>Ruissellement et infiltration</b> — l'eau retourne à la mer ou s'infiltre dans le sol, et le cycle recommence.</li></ol><br><b>Une dépression</b> (symbole « D », basse pression) est une zone où la pression est plus basse qu'alentour (moins de 1013 hPa). L'air <b>monte</b>, se refroidit, et sa vapeur d'eau se condense → nuages et précipitations.<br><br><b>Un anticyclone</b> (symbole « A », haute pression) est une zone où la pression est plus élevée qu'alentour (plus de 1013 hPa). L'air <b>descend</b>, se réchauffe et s'assèche → peu ou pas de nuages.",
+      "content_de": "<b>Der Wasserkreislauf</b> läuft in vier Hauptschritten ab:<br><ol><li><b>Verdunstung</b> — die Sonne erwärmt die Ozeane, und das Wasser wird zu Wasserdampf.</li><li><b>Kondensation</b> — die aufsteigende Luft kühlt ab, und der Dampf wird zu Tröpfchen, die Wolken bilden.</li><li><b>Niederschlag</b> — werden die Tröpfchen zu schwer, fallen sie als Regen oder Schnee.</li><li><b>Abfluss und Versickerung</b> — das Wasser fließt ins Meer zurück oder sickert in den Boden, und der Kreislauf beginnt von vorn.</li></ol><br><b>Ein Tiefdruckgebiet</b> (Symbol „T“, tiefer Druck) ist ein Gebiet, in dem der Druck niedriger ist als in der Umgebung (unter 1013 hPa). Die Luft <b>steigt auf</b>, kühlt ab, und ihr Wasserdampf kondensiert → Wolken und Niederschlag.<br><br><b>Ein Hochdruckgebiet</b> (Symbol „H“, hoher Druck) ist ein Gebiet, in dem der Druck höher ist als in der Umgebung (über 1013 hPa). Die Luft <b>sinkt ab</b>, erwärmt sich und trocknet aus → wenige oder keine Wolken."
+    },
+    {
+      "type": "text",
+      "heading": "2. The weather of each, and two other factors of humidity",
+      "heading_fr": "2. Les temps associés et deux autres facteurs d'humidité",
+      "heading_de": "2. Das zugehörige Wetter und zwei weitere Feuchtigkeitsfaktoren",
+      "content": "<b>The weather associated with each:</b><br><ul><li><b>Depression</b> → cloudy and rainy (and often windy) weather.</li><li><b>Anticyclone</b> → clear sky, dry and calm weather.</li></ul><br><b>Two other factors influence humidity:</b><br><ul><li><b>Proximity to the oceans (or continentality).</b> The ocean stores heat and supplies humidity: coastal regions have a humid, mild climate with small temperature differences between the seasons. Far inland (continentality), the air is drier and the temperature differences between summer and winter are much larger.</li><li><b>Relief.</b> When humid air meets a mountain it is forced to rise, cools, and its vapour condenses → clouds and rain on the windward slope. On the leeward slope the air, now dry, sinks: this is the rain-shadow (foehn) effect, which creates dry valleys.</li></ul>",
+      "content_fr": "<b>Les temps associés :</b><br><ul><li><b>Dépression</b> → temps nuageux et pluvieux (et souvent venteux).</li><li><b>Anticyclone</b> → ciel dégagé, temps sec et calme.</li></ul><br><b>Deux autres facteurs influencent l'humidité :</b><br><ul><li><b>La proximité des océans (ou la continentalité).</b> L'océan stocke la chaleur et fournit l'humidité : les régions côtières ont un climat humide et doux avec de faibles écarts de température entre les saisons. Loin des côtes (continentalité), l'air est plus sec et les écarts de température entre l'été et l'hiver sont bien plus grands.</li><li><b>Le relief.</b> Quand l'air humide rencontre une montagne, il est obligé de monter, se refroidit, et sa vapeur se condense → nuages et pluies sur le versant au vent. Sur le versant sous le vent, l'air, désormais sec, redescend : c'est l'effet de foehn (ombre pluviométrique), qui crée des vallées sèches.</li></ul>",
+      "content_de": "<b>Das zugehörige Wetter:</b><br><ul><li><b>Tiefdruckgebiet</b> → bewölktes und regnerisches (oft windiges) Wetter.</li><li><b>Hochdruckgebiet</b> → klarer Himmel, trockenes und ruhiges Wetter.</li></ul><br><b>Zwei weitere Faktoren beeinflussen die Feuchtigkeit:</b><br><ul><li><b>Die Nähe zum Meer (Kontinentalität).</b> Das Meer speichert Wärme und liefert Feuchtigkeit: Küstenregionen haben ein feuchtes, mildes Klima mit geringen Temperaturunterschieden zwischen den Jahreszeiten. Weit im Landesinneren (Kontinentalität) ist die Luft trockener und die Temperaturunterschiede zwischen Sommer und Winter sind viel größer.</li><li><b>Das Relief.</b> Trifft feuchte Luft auf einen Berg, muss sie aufsteigen, kühlt ab und der Wasserdampf kondensiert → Wolken und Regen auf der Luvseite. Auf der Leeseite sinkt die nun trockene Luft ab: Das ist der Föhneffekt (Regenschatten), der trockene Täler erzeugt.</li></ul>"
+    },
+    {
+      "type": "text",
+      "heading": "3. The monsoons",
+      "heading_fr": "3. Les moussons",
+      "heading_de": "3. Die Monsune",
+      "content": "A <b>monsoon</b> is a wind that changes direction with the seasons.<br><ul><li>In <b>summer</b>, the land heats up more than the ocean: the monsoon blows from the ocean towards the land and brings very humid air → heavy rains (for example in India from June to September).</li><li>In <b>winter</b>, the land cools down more than the ocean: the monsoon blows from the land towards the ocean and brings dry air → dry season.</li></ul>The monsoon is therefore a seasonal rhythm of winds and rains — not just a simple rainstorm.",
+      "content_fr": "Une <b>mousson</b> est un vent qui change de direction selon les saisons.<br><ul><li>En <b>été</b>, la terre chauffe plus que l'océan : la mousson souffle de l'océan vers la terre et apporte un air très humide → pluies abondantes (par exemple en Inde de juin à septembre).</li><li>En <b>hiver</b>, la terre refroidit plus que l'océan : la mousson souffle de la terre vers l'océan et apporte un air sec → saison sèche.</li></ul>La mousson est donc un rythme saisonnier de vents et de pluies — pas une simple averse.",
+      "content_de": "Ein <b>Monsun</b> ist ein Wind, der mit den Jahreszeiten seine Richtung wechselt.<br><ul><li>Im <b>Sommer</b> erwärmt sich das Land stärker als der Ozean: Der Monsun weht vom Ozean zum Land und bringt sehr feuchte Luft → starke Regenfälle (zum Beispiel in Indien von Juni bis September).</li><li>Im <b>Winter</b> kühlt das Land stärker ab als der Ozean: Der Monsun weht vom Land zum Ozean und bringt trockene Luft → Trockenzeit.</li></ul>Der Monsun ist also ein jahreszeitlicher Rhythmus von Winden und Regen — kein einfacher Regenschauer."
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up III — Humidity, pressure and monsoons",
+      "heading_fr": "Check III — Humidité, pression et moussons",
+      "heading_de": "Check III — Feuchtigkeit, Druck und Monsune",
+      "title": "Check-up III: Humidity, pressure and monsoons",
+      "title_fr": "Check III : humidité, pression et moussons",
+      "title_de": "Check III: Feuchtigkeit, Druck und Monsune",
+      "description": "7 questions on Section III.",
+      "description_fr": "7 questions sur la partie III.",
+      "description_de": "7 Fragen zu Teil III.",
+      "questions": [
+        {
+          "question": "In a depression, the air…",
+          "question_fr": "Dans une dépression, l'air…",
+          "question_de": "In einem Tiefdruckgebiet … die Luft",
+          "options": ["sinks and warms up", "rises and cools down", "stays still", "disappears"],
+          "options_fr": ["descend et se réchauffe", "monte et se refroidit", "reste immobile", "disparaît"],
+          "options_de": ["sinkt ab und erwärmt sich", "steigt auf und kühlt ab", "bleibt unbeweglich", "verschwindet"],
+          "correct": 1
+        },
+        {
+          "question": "Which weather is associated with an anticyclone?",
+          "question_fr": "Quel temps est associé à un anticyclone ?",
+          "question_de": "Welches Wetter ist mit einem Hochdruckgebiet verbunden?",
+          "options": [
+            "Cloudy and rainy weather",
+            "Clear sky and dry weather",
+            "Stormy weather",
+            "Fog every day"
+          ],
+          "options_fr": [
+            "Temps nuageux et pluvieux",
+            "Ciel dégagé et temps sec",
+            "Temps orageux",
+            "Brouillard permanent"
+          ],
+          "options_de": [
+            "Bewölktes und regnerisches Wetter",
+            "Klarer Himmel und trockenes Wetter",
+            "Gewittriges Wetter",
+            "Dauernebel"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "In the water cycle, what happens just after evaporation?",
+          "question_fr": "Dans le cycle de l'eau, que se passe-t-il juste après l'évaporation ?",
+          "question_de": "Was passiert im Wasserkreislauf direkt nach der Verdunstung?",
+          "options": ["Precipitation", "Runoff", "Condensation", "Infiltration"],
+          "options_fr": ["Précipitations", "Ruissellement", "Condensation", "Infiltration"],
+          "options_de": ["Niederschlag", "Abfluss", "Kondensation", "Versickerung"],
+          "correct": 2
+        },
+        {
+          "question": "A region far from the oceans (continental climate) has…",
+          "question_fr": "Une région éloignée des océans (climat continental) a…",
+          "question_de": "Eine Region weit weg vom Meer (kontinentales Klima) hat …",
+          "options": [
+            "more humidity and smaller temperature differences",
+            "drier air and larger temperature differences",
+            "no seasons at all",
+            "constant rain"
+          ],
+          "options_fr": [
+            "plus d'humidité et de plus faibles écarts de température",
+            "un air plus sec et de plus grands écarts de température",
+            "aucune saison",
+            "des pluies constantes"
+          ],
+          "options_de": [
+            "mehr Feuchtigkeit und geringere Temperaturunterschiede",
+            "trockenere Luft und größere Temperaturunterschiede",
+            "gar keine Jahreszeiten",
+            "ständigen Regen"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "When humid air meets a mountain, what happens on the windward slope?",
+          "question_fr": "Quand l'air humide rencontre une montagne, que se passe-t-il sur le versant au vent ?",
+          "question_de": "Was passiert auf der Luvseite, wenn feuchte Luft auf einen Berg trifft?",
+          "options": [
+            "The air sinks and dries out",
+            "The air rises, cools down and produces rain",
+            "Nothing changes",
+            "The air warms the valley"
+          ],
+          "options_fr": [
+            "L'air descend et s'assèche",
+            "L'air monte, se refroidit et provoque des pluies",
+            "Rien ne change",
+            "L'air réchauffe la vallée"
+          ],
+          "options_de": [
+            "Die Luft sinkt ab und trocknet aus",
+            "Die Luft steigt auf, kühlt ab und bringt Regen",
+            "Nichts ändert sich",
+            "Die Luft erwärmt das Tal"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "The summer monsoon blows…",
+          "question_fr": "La mousson d'été souffle…",
+          "question_de": "Der Sommermonsun weht …",
+          "options": [
+            "from the land towards the ocean, bringing dry air",
+            "from the ocean towards the land, bringing humid air and heavy rains",
+            "only at night",
+            "from the poles towards the equator"
+          ],
+          "options_fr": [
+            "de la terre vers l'océan, en apportant un air sec",
+            "de l'océan vers la terre, en apportant un air humide et des pluies abondantes",
+            "seulement la nuit",
+            "des pôles vers l'équateur"
+          ],
+          "options_de": [
+            "vom Land zum Ozean und bringt trockene Luft",
+            "vom Ozean zum Land und bringt feuchte Luft und starke Regenfälle",
+            "nur nachts",
+            "von den Polen zum Äquator"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What is the main consequence of continentality on humidity?",
+          "question_fr": "Quelle est la conséquence principale de la continentalité sur l'humidité ?",
+          "question_de": "Was ist die Hauptfolge der Kontinentalität für die Feuchtigkeit?",
+          "options": [
+            "More humidity near the coasts",
+            "No humidity anywhere",
+            "More humidity inland",
+            "Humidity depends on the moon"
+          ],
+          "options_fr": [
+            "Plus d'humidité près des côtes",
+            "Aucune humidité nulle part",
+            "Plus d'humidité à l'intérieur des terres",
+            "L'humidité dépend de la lune"
+          ],
+          "options_de": [
+            "Mehr Feuchtigkeit in Küstennähe",
+            "Nirgendwo Feuchtigkeit",
+            "Mehr Feuchtigkeit im Landesinneren",
+            "Die Feuchtigkeit hängt vom Mond ab"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "IV. Synthesis: analysing weather and climate documents",
+      "heading_fr": "IV. Synthèse : analyser des documents météorologiques et climatiques",
+      "heading_de": "IV. Synthese: Wetter- und Klimadokumente auswerten",
+      "content": "The last part is the one you will use in the test: reading an <b>ombrothermic diagram</b> and recognising the <b>main climates</b>."
+    },
+    {
+      "type": "text",
+      "heading": "1. Reading an ombrothermic diagram",
+      "heading_fr": "1. Lire un diagramme ombrothermique",
+      "heading_de": "1. Ein Klimadiagramm lesen",
+      "content": "An <b>ombrothermic diagram</b> shows the climate of a place on a single graph:<br><ul><li><b>Bars</b> = average monthly precipitation (mm, left axis).</li><li><b>Curve (line)</b> = average monthly temperature (°C, right axis).</li><li>The months are on the horizontal axis (January → December).</li></ul><br><b>The Gaussen rule</b> tells you whether a month is dry: a month is <b>dry when P is below 2T</b> (precipitation in mm is less than twice the temperature in °C). If the precipitation bars drop below the temperature curve, you can see the dry season immediately.<br><br><b>Method:</b> 1) look at the temperatures (hot, mild or cold all year), 2) look at the precipitation (rain all year, a dry season, or summer drought), 3) combine the two to name the climate.",
+      "content_fr": "Un <b>diagramme ombrothermique</b> présente le climat d'un lieu sur un seul graphique :<br><ul><li><b>Barres</b> = précipitations mensuelles moyennes (mm, axe de gauche).</li><li><b>Courbe (ligne)</b> = températures mensuelles moyennes (°C, axe de droite).</li><li>Les mois sont sur l'axe horizontal (janvier → décembre).</li></ul><br><b>La règle de Gaussen</b> indique si un mois est sec : un mois est <b>sec lorsque P est inférieur à 2T</b> (les précipitations en mm sont inférieures au double de la température en °C). Si les barres de précipitations passent sous la courbe des températures, la saison sèche se voit immédiatement.<br><br><b>Méthode :</b> 1) regarde les températures (chaudes, douces ou froides toute l'année), 2) regarde les précipitations (pluies toute l'année, saison sèche, ou sécheresse estivale), 3) combine les deux pour nommer le climat.",
+      "content_de": "Ein <b>Klimadiagramm</b> stellt das Klima eines Ortes in einer einzigen Grafik dar:<br><ul><li><b>Balken</b> = durchschnittlicher Monatsniederschlag (mm, linke Achse).</li><li><b>Kurve (Linie)</b> = durchschnittliche Monatstemperatur (°C, rechte Achse).</li><li>Die Monate stehen auf der waagerechten Achse (Januar → Dezember).</li></ul><br><b>Die Gaussen-Regel</b> zeigt, ob ein Monat trocken ist: Ein Monat ist <b>trocken, wenn N unter 2T liegt</b> (Niederschlag in mm kleiner als das Doppelte der Temperatur in °C). Sinken die Niederschlagsbalken unter die Temperaturkurve, erkennt man die Trockenzeit sofort.<br><br><b>Methode:</b> 1) Temperatur betrachten (ganzjährig heiß, mild oder kalt), 2) Niederschlag betrachten (ganzjährig Regen, Trockenzeit oder Sommertrockenheit), 3) beides kombinieren, um das Klima zu benennen."
+    },
+    {
+      "type": "text",
+      "heading": "2. The main climates and their characteristics",
+      "heading_fr": "2. Les principaux climats et leurs caractéristiques",
+      "heading_de": "2. Die wichtigsten Klimazonen und ihre Merkmale",
+      "content": "<ul><li><b>Equatorial climate:</b> hot all year (about 25–28 °C), humid, rain almost every month — Amazonia, Congo Basin.</li><li><b>Tropical climate:</b> hot all year with two seasons — a rainy season and a dry season — the savannas.</li><li><b>Desert climate:</b> very dry, very hot days and cold nights (large daily temperature range) — the Sahara.</li><li><b>Mediterranean climate:</b> hot, dry summers and mild, rainy winters — around the Mediterranean Sea.</li><li><b>Oceanic climate:</b> mild, humid, rain all year, small temperature range — western Europe.</li><li><b>Continental climate:</b> cold winters and hot summers, large annual temperature range — eastern Europe, central Asia.</li><li><b>Polar climate:</b> very cold all year, little precipitation — the Arctic and the Antarctic.</li></ul><br>💡 On a diagram: a <b>summer drought</b> is the signature of the Mediterranean climate; <b>rain every month</b> is the signature of the equatorial or oceanic climate.",
+      "content_fr": "<ul><li><b>Climat équatorial :</b> chaud toute l'année (environ 25–28 °C), humide, pluies presque tous les mois — Amazonie, bassin du Congo.</li><li><b>Climat tropical :</b> chaud toute l'année avec deux saisons — une saison des pluies et une saison sèche — les savanes.</li><li><b>Climat désertique :</b> très sec, journées très chaudes et nuits froides (forte amplitude thermique journalière) — le Sahara.</li><li><b>Climat méditerranéen :</b> étés chauds et secs, hivers doux et pluvieux — autour de la mer Méditerranée.</li><li><b>Climat océanique :</b> doux, humide, pluies toute l'année, faible amplitude thermique — Europe de l'Ouest.</li><li><b>Climat continental :</b> hivers froids et étés chauds, forte amplitude thermique annuelle — Europe de l'Est, Asie centrale.</li><li><b>Climat polaire :</b> très froid toute l'année, peu de précipitations — Arctique et Antarctique.</li></ul><br>💡 Sur un diagramme : une <b>sécheresse estivale</b> est la signature du climat méditerranéen ; des <b>pluies tous les mois</b> sont la signature du climat équatorial ou océanique.",
+      "content_de": "<ul><li><b>Äquatorialklima:</b> ganzjährig heiß (etwa 25–28 °C), feucht, fast jeden Monat Regen — Amazonien, Kongobecken.</li><li><b>Tropenklima:</b> ganzjährig heiß mit zwei Jahreszeiten — Regenzeit und Trockenzeit — die Savannen.</li><li><b>Wüstenklima:</b> sehr trocken, heiße Tage und kalte Nächte (große Tages-Temperaturamplitude) — die Sahara.</li><li><b>Mittelmeerklima:</b> heiße, trockene Sommer und milde, regenreiche Winter — rund um das Mittelmeer.</li><li><b>Ozeanisches Klima:</b> mild, feucht, ganzjährig Regen, geringe Temperaturamplitude — Westeuropa.</li><li><b>Kontinentalklima:</b> kalte Winter und heiße Sommer, große Jahres-Temperaturamplitude — Osteuropa, Zentralasien.</li><li><b>Polares Klima:</b> ganzjährig sehr kalt, wenig Niederschlag — Arktis und Antarktis.</li></ul><br>💡 Im Diagramm: <b>Sommertrockenheit</b> ist das Kennzeichen des Mittelmeerklimas; <b>Regen in jedem Monat</b> ist das Kennzeichen des äquatorialen oder ozeanischen Klimas."
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up IV — Analysing documents",
+      "heading_fr": "Check IV — Analyser des documents",
+      "heading_de": "Check IV — Dokumente auswerten",
+      "title": "Check-up IV: Analysing documents",
+      "title_fr": "Check IV : analyser des documents",
+      "title_de": "Check IV: Dokumente auswerten",
+      "description": "5 questions on ombrothermic diagrams and climates.",
+      "description_fr": "5 questions sur les diagrammes ombrothermiques et les climats.",
+      "description_de": "5 Fragen zu Klimadiagrammen und Klimazonen.",
+      "questions": [
+        {
+          "question": "In an ombrothermic diagram, what do the bars show?",
+          "question_fr": "Dans un diagramme ombrothermique, que montrent les barres ?",
+          "question_de": "Was zeigen die Balken in einem Klimadiagramm?",
+          "options": [
+            "Average monthly temperature",
+            "Average monthly precipitation",
+            "Wind speed",
+            "Atmospheric pressure"
+          ],
+          "options_fr": [
+            "La température mensuelle moyenne",
+            "Les précipitations mensuelles moyennes",
+            "La vitesse du vent",
+            "La pression atmosphérique"
+          ],
+          "options_de": [
+            "Die durchschnittliche Monatstemperatur",
+            "Den durchschnittlichen Monatsniederschlag",
+            "Die Windgeschwindigkeit",
+            "Den Luftdruck"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "According to the Gaussen rule, a month is dry when…",
+          "question_fr": "Selon la règle de Gaussen, un mois est sec lorsque…",
+          "question_de": "Nach der Gaussen-Regel ist ein Monat trocken, wenn …",
+          "options": ["P < 2T", "P > 2T", "T < 2P", "P = T"],
+          "options_fr": ["P < 2T", "P > 2T", "T < 2P", "P = T"],
+          "options_de": ["N < 2T", "N > 2T", "T < 2N", "N = T"],
+          "correct": 0
+        },
+        {
+          "question": "Hot, dry summers and mild, rainy winters characterise which climate?",
+          "question_fr": "Des étés chauds et secs et des hivers doux et pluvieux caractérisent quel climat ?",
+          "question_de": "Heiße, trockene Sommer und milde, regenreiche Winter kennzeichnen welches Klima?",
+          "options": ["Oceanic", "Mediterranean", "Equatorial", "Polar"],
+          "options_fr": ["Océanique", "Méditerranéen", "Équatorial", "Polaire"],
+          "options_de": ["Ozeanisches", "Mittelmeerklima", "Äquatorialklima", "Polares Klima"],
+          "correct": 1
+        },
+        {
+          "question": "Hot all year with rain almost every month characterises which climate?",
+          "question_fr": "Chaud toute l'année avec des pluies presque tous les mois caractérise quel climat ?",
+          "question_de": "Ganzjährig heiß mit Regen in fast jedem Monat kennzeichnet welches Klima?",
+          "options": ["Continental", "Desert", "Equatorial", "Mediterranean"],
+          "options_fr": ["Continental", "Désertique", "Équatorial", "Méditerranéen"],
+          "options_de": ["Kontinentalklima", "Wüstenklima", "Äquatorialklima", "Mittelmeerklima"],
+          "correct": 2
+        },
+        {
+          "question": "Which climate has the largest annual temperature range?",
+          "question_fr": "Quel climat a la plus grande amplitude thermique annuelle ?",
+          "question_de": "Welches Klima hat die größte Jahres-Temperaturamplitude?",
+          "options": ["Oceanic", "Equatorial", "Continental", "Mediterranean"],
+          "options_fr": ["Océanique", "Équatorial", "Continental", "Méditerranéen"],
+          "options_de": ["Ozeanisches", "Äquatorialklima", "Kontinentalklima", "Mittelmeerklima"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Test day: what you need",
+      "heading_fr": "Le jour du test : ce qu'il te faut",
+      "heading_de": "Am Testtag: was du brauchst",
+      "content": "<ul><li>📱 <b>Microsoft Forms:</b> the test runs on Forms, which you open like Outlook or OneNote. Bring your <b>iPad</b> and your <b>login credentials</b>.</li><li>📚 <b>Course material:</b> OneNote → Class Notebook → Chapter 1, and the textbook.</li><li>✅ <b>Before the test:</b> redo each Check-up until you score at least 80%. Re-read the bold definitions — they are the heart of the test.</li></ul><b>Good luck — you've got this!</b> 💪",
+      "content_fr": "<ul><li>📱 <b>Microsoft Forms :</b> le test se fait sur Forms, un logiciel auquel tu accèdes comme à Outlook ou OneNote. Apporte ton <b>iPad</b> et tes <b>identifiants de connexion</b>.</li><li>📚 <b>Les supports :</b> OneNote → Class Notebook → Chapitre 1, et le manuel.</li><li>✅ <b>Avant le test :</b> refais chaque Check jusqu'à obtenir au moins 80 %. Relis les définitions en gras — c'est le cœur du test.</li></ul><b>Bonne chance !</b> 💪",
+      "content_de": "<ul><li>📱 <b>Microsoft Forms:</b> Der Test läuft über Forms, auf das du wie auf Outlook oder OneNote zugreifst. Bring dein <b>iPad</b> und deine <b>Zugangsdaten</b> mit.</li><li>📚 <b>Lernmaterial:</b> OneNote → Class Notebook → Kapitel 1 und das Lehrbuch.</li><li>✅ <b>Vor dem Test:</b> Wiederhole jeden Check, bis du mindestens 80 % erreichst. Lies die fett gedruckten Definitionen noch einmal — sie sind das Herzstück des Tests.</li></ul><b>Viel Erfolg — du schaffst das!</b> 💪"
+    }
+  ]
+}
