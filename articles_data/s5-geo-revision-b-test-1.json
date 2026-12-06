@@ -10,9 +10,9 @@
       "heading": "Welcome to your S5 Geography revision",
       "heading_fr": "Bienvenue dans ta révision de géographie S5",
       "heading_de": "Willkommen zu deiner S5-Geografie-Wiederholung",
-      "content": "This guide covers <b>Chapter 1: Weather and Climates</b> for the short test (B test 1). Work through the four parts, then take the quiz at the end of each one — the quizzes mirror the style of the real test on Microsoft Forms.<br><br>📅 <b>The test:</b> short test on Thursday 12/11 or Monday 16/11 (depending on your class), taken on <b>Microsoft Forms</b>. Bring your iPad and your login credentials.<br>📚 <b>Study material:</b> OneNote → Class Notebook → Chapter 1, plus your textbook.",
-      "content_fr": "Ce guide couvre le <b>chapitre 1 : Temps et climats</b> pour le test court (test B 1). Travaille les quatre parties, puis fais le quiz à la fin de chacune — les quiz reprennent le style du vrai test sur Microsoft Forms.<br><br>📅 <b>Le test :</b> test court du jeudi 12/11 ou du lundi 16/11 (selon ta classe), sur <b>Microsoft Forms</b>. Apporte ton iPad et tes identifiants de connexion.<br>📚 <b>Les supports :</b> OneNote → Class Notebook → Chapitre 1, plus le manuel.",
-      "content_de": "Dieser Leitfaden deckt <b>Kapitel 1: Wetter und Klima</b> für den Kurztest (B-Test 1) ab. Arbeite die vier Teile durch und mache am Ende jedes Teils das Quiz — die Quizze entsprechen dem Stil des echten Tests auf Microsoft Forms.<br><br>📅 <b>Der Test:</b> Kurztest am Donnerstag, 12.11., oder Montag, 16.11. (je nach Klasse), auf <b>Microsoft Forms</b>. Bring dein iPad und deine Zugangsdaten mit.<br>📚 <b>Lernmaterial:</b> OneNote → Class Notebook → Kapitel 1, sowie dein Lehrbuch."
+      "content": "This guide covers <b>Chapter 1: Weather and Climates</b> for the short test (B test 1). Work through the five parts, then take the quiz at the end of each one — the quizzes mirror the style of the real test on Microsoft Forms.<br><br>📅 <b>The test:</b> short test on Thursday 12/11 or Monday 16/11 (depending on your class), taken on <b>Microsoft Forms</b>. Bring your iPad and your login credentials.<br>📚 <b>Study material:</b> OneNote → Class Notebook → Chapter 1, plus your textbook.",
+      "content_fr": "Ce guide couvre le <b>chapitre 1 : Temps et climats</b> pour le test court (test B 1). Travaille les cinq parties, puis fais le quiz à la fin de chacune — les quiz reprennent le style du vrai test sur Microsoft Forms.<br><br>📅 <b>Le test :</b> test court du jeudi 12/11 ou du lundi 16/11 (selon ta classe), sur <b>Microsoft Forms</b>. Apporte ton iPad et tes identifiants de connexion.<br>📚 <b>Les supports :</b> OneNote → Class Notebook → Chapitre 1, plus le manuel.",
+      "content_de": "Dieser Leitfaden deckt <b>Kapitel 1: Wetter und Klima</b> für den Kurztest (B-Test 1) ab. Arbeite die fünf Teile durch und mache am Ende jedes Teils das Quiz — die Quizze entsprechen dem Stil des echten Tests auf Microsoft Forms.<br><br>📅 <b>Der Test:</b> Kurztest am Donnerstag, 12.11., oder Montag, 16.11. (je nach Klasse), auf <b>Microsoft Forms</b>. Bring dein iPad und deine Zugangsdaten mit.<br>📚 <b>Lernmaterial:</b> OneNote → Class Notebook → Kapitel 1, sowie dein Lehrbuch."
     },
     {
       "type": "text",
@@ -563,6 +563,159 @@
           "options_fr": ["Océanique", "Équatorial", "Continental", "Méditerranéen"],
           "options_de": ["Ozeanisches", "Äquatorialklima", "Kontinentalklima", "Mittelmeerklima"],
           "correct": 2
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "V. Climates and humans",
+      "heading_fr": "V. Les climats et les hommes",
+      "heading_de": "V. Klima und Menschen",
+      "content": "Climate does not only shape landscapes: it also conditions the way people live. In this last chapter you will recognise the <b>main biomes</b> and evaluate the <b>impact of climate on human activities</b>."
+    },
+    {
+      "type": "text",
+      "heading": "1. Recognising the main biomes",
+      "heading_fr": "1. Reconnaître les principaux biomes",
+      "heading_de": "1. Die wichtigsten Biome erkennen",
+      "content": "A <b>biome</b> is a large natural region characterised by its vegetation, linked to a climate.<br><ul><li><b>Equatorial climate</b> → tropical rainforest: dense, evergreen, several storeys — Amazonia.</li><li><b>Tropical climate</b> → savanna: tall grasses, scattered trees, a dry season.</li><li><b>Desert climate</b> → desert: sparse vegetation adapted to drought (cacti, succulents).</li><li><b>Mediterranean climate</b> → Mediterranean scrub (maquis/garrigue): olive trees, holm oaks, aromatic shrubs.</li><li><b>Oceanic climate</b> → temperate deciduous forest: oaks and beeches that lose their leaves in winter.</li><li><b>Continental climate</b> → mixed forest and steppe/grassland.</li><li><b>Polar climate</b> → tundra (mosses, lichens, low shrubs) and polar ice caps.</li></ul>💡 <b>Tip:</b> biome = vegetation + climate. To recognise one, read the temperature and the precipitation of the ombrothermic diagram.",
+      "content_fr": "Un <b>biome</b> est une grande région naturelle caractérisée par sa végétation, liée à un climat.<br><ul><li><b>Climat équatorial</b> → forêt dense : dense, sempervirente, à plusieurs étages — Amazonie.</li><li><b>Climat tropical</b> → savane : hautes herbes, arbres dispersés, une saison sèche.</li><li><b>Climat désertique</b> → désert : végétation rare adaptée à la sécheresse (cactus, plantes grasses).</li><li><b>Climat méditerranéen</b> → maquis/garrigue : oliviers, chênes verts, arbustes odorants.</li><li><b>Climat océanique</b> → forêt de feuillus : chênes et hêtres qui perdent leurs feuilles en hiver.</li><li><b>Climat continental</b> → forêt mixte et steppe/prairie.</li><li><b>Climat polaire</b> → toundra (mousses, lichens, buissons ras) et calottes glaciaires.</li></ul>💡 <b>Astuce :</b> biome = végétation + climat. Pour le reconnaître, lis la température et les précipitations du diagramme ombrothermique.",
+      "content_de": "Ein <b>Biom</b> ist eine große Naturregion, die durch ihre Vegetation gekennzeichnet und an ein Klima gebunden ist.<br><ul><li><b>Äquatorialklima</b> → tropischer Regenwald: dicht, immergrün, mehrere Stockwerke — Amazonien.</li><li><b>Tropenklima</b> → Savanne: hohe Gräser, vereinzelte Bäume, eine Trockenzeit.</li><li><b>Wüstenklima</b> → Wüste: spärliche, an Trockenheit angepasste Pflanzen (Kakteen, Sukkulenten).</li><li><b>Mittelmeerklima</b> → Macchie/Garigue: Olivenbäume, Steineichen, duftende Sträucher.</li><li><b>Ozeanisches Klima</b> → Laubwald: Eichen und Buchen, die im Winter ihre Blätter verlieren.</li><li><b>Kontinentalklima</b> → Mischwald und Steppe/Grasland.</li><li><b>Polares Klima</b> → Tundra (Moose, Flechten, niedrige Sträucher) und Eisschilde.</li></ul>💡 <b>Tipp:</b> Biom = Vegetation + Klima. Für die Bestimmung lies Temperatur und Niederschlag des Klimadiagramms."
+    },
+    {
+      "type": "text",
+      "heading": "2. Evaluating the impact of climate on human activities",
+      "heading_fr": "2. Évaluer l'impact du climat sur les activités humaines",
+      "heading_de": "2. Den Einfluss des Klimas auf menschliche Aktivitäten bewerten",
+      "content": "Climate influences many human activities:<br><ul><li><b>Agriculture:</b> what can be grown depends on temperature and rain — rice in monsoon Asia, vines and olive trees around the Mediterranean, wheat in temperate regions. Droughts and floods can destroy harvests.</li><li><b>Housing:</b> flat roofs in dry regions, sloping roofs in rainy regions, insulation in cold regions.</li><li><b>Clothing:</b> adapted to cold or heat.</li><li><b>Transport:</b> snow and ice in polar regions, sand in deserts, storms at sea.</li><li><b>Tourism:</b> Mediterranean beaches and winter sports in the mountains depend on the climate.</li><li><b>Economy and society:</b> climate hazards (droughts, floods, cyclones) force people to adapt, sometimes to migrate.</li></ul>⚖️ <b>Evaluation:</b> weigh the positive impacts (resources, tourism) against the negative ones (risks, famines, migration).",
+      "content_fr": "Le climat influence de nombreuses activités humaines :<br><ul><li><b>Agriculture :</b> ce qu'on peut cultiver dépend des températures et des pluies — riz en Asie de la mousson, vigne et oliviers autour de la Méditerranée, blé en région tempérée. Les sécheresses et les inondations peuvent détruire les récoltes.</li><li><b>Habitat :</b> toits plats dans les régions sèches, toits en pente dans les régions pluvieuses, isolation dans les régions froides.</li><li><b>Vêtements :</b> adaptés au froid ou à la chaleur.</li><li><b>Transports :</b> neige et glace dans les régions polaires, sable dans les déserts, tempêtes en mer.</li><li><b>Tourisme :</b> plages méditerranéennes et sports d'hiver en montagne dépendent du climat.</li><li><b>Économie et société :</b> les risques climatiques (sécheresses, inondations, cyclones) obligent les hommes à s'adapter, parfois à migrer.</li></ul>⚖️ <b>Évaluation :</b> pèse les impacts positifs (ressources, tourisme) contre les impacts négatifs (risques, famines, migrations).",
+      "content_de": "Das Klima beeinflusst viele menschliche Aktivitäten:<br><ul><li><b>Landwirtschaft:</b> Was angebaut werden kann, hängt von Temperatur und Regen ab — Reis im Monsun-Asien, Wein und Oliven rund ums Mittelmeer, Weizen in gemäßigten Regionen. Dürren und Überschwemmungen können Ernten zerstören.</li><li><b>Wohnen:</b> Flachdächer in trockenen Regionen, Schrägdächer in regenreichen Regionen, Dämmung in kalten Regionen.</li><li><b>Kleidung:</b> an Kälte oder Hitze angepasst.</li><li><b>Verkehr:</b> Schnee und Eis in Polarregionen, Sand in Wüsten, Stürme auf See.</li><li><b>Tourismus:</b> Mittelmeerstrände und Wintersport in den Bergen hängen vom Klima ab.</li><li><b>Wirtschaft und Gesellschaft:</b> Klimarisiken (Dürren, Überschwemmungen, Wirbelstürme) zwingen die Menschen, sich anzupassen, manchmal auch zu wandern.</li></ul>⚖️ <b>Bewertung:</b> Wäge die positiven Auswirkungen (Ressourcen, Tourismus) gegen die negativen ab (Risiken, Hungersnöte, Migration)."
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up V — Climates and humans",
+      "heading_fr": "Check V — Les climats et les hommes",
+      "heading_de": "Check V — Klima und Menschen",
+      "title": "Check-up V: Climates and humans",
+      "title_fr": "Check V : les climats et les hommes",
+      "title_de": "Check V: Klima und Menschen",
+      "description": "6 questions on biomes and human activities.",
+      "description_fr": "6 questions sur les biomes et les activités humaines.",
+      "description_de": "6 Fragen zu Biomen und menschlichen Aktivitäten.",
+      "questions": [
+        {
+          "question": "What is a biome?",
+          "question_fr": "Qu'est-ce qu'un biome ?",
+          "question_de": "Was ist ein Biom?",
+          "options": [
+            "A large natural region defined by its vegetation and its climate",
+            "A type of precipitation",
+            "A meteorological instrument",
+            "A wind"
+          ],
+          "options_fr": [
+            "Une grande région naturelle définie par sa végétation et son climat",
+            "Un type de précipitation",
+            "Un instrument météorologique",
+            "Un vent"
+          ],
+          "options_de": [
+            "Eine große Naturregion, die durch ihre Vegetation und ihr Klima bestimmt wird",
+            "Eine Art von Niederschlag",
+            "Ein meteorologisches Instrument",
+            "Ein Wind"
+          ],
+          "correct": 0
+        },
+        {
+          "question": "Which biome corresponds to the equatorial climate?",
+          "question_fr": "Quel biome correspond au climat équatorial ?",
+          "question_de": "Welches Biom entspricht dem Äquatorialklima?",
+          "options": ["Tropical rainforest", "Tundra", "Desert", "Mediterranean scrub"],
+          "options_fr": ["La forêt dense", "La toundra", "Le désert", "Le maquis"],
+          "options_de": ["Der tropische Regenwald", "Die Tundra", "Die Wüste", "Die Macchie"],
+          "correct": 0
+        },
+        {
+          "question": "The polar climate is characterised by…",
+          "question_fr": "Le climat polaire est caractérisé par…",
+          "question_de": "Das polare Klima ist gekennzeichnet durch …",
+          "options": [
+            "Savanna with tall grasses",
+            "Tundra and polar ice caps",
+            "A dense forest",
+            "A desert"
+          ],
+          "options_fr": [
+            "Une savane de hautes herbes",
+            "La toundra et les calottes glaciaires",
+            "Une forêt dense",
+            "Un désert"
+          ],
+          "options_de": [
+            "Savanne mit hohen Gräsern",
+            "Tundra und Eisschilde",
+            "Einen dichten Wald",
+            "Eine Wüste"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "Which crop is typical of the Mediterranean climate?",
+          "question_fr": "Quelle culture est typique du climat méditerranéen ?",
+          "question_de": "Welcher Anbau ist typisch für das Mittelmeerklima?",
+          "options": ["Rice", "Bananas", "Vines and olive trees", "Wheat only"],
+          "options_fr": ["Le riz", "Les bananes", "La vigne et l'olivier", "Le blé uniquement"],
+          "options_de": ["Reis", "Bananen", "Wein und Oliven", "Nur Weizen"],
+          "correct": 2
+        },
+        {
+          "question": "How does the monsoon climate influence agriculture in Asia?",
+          "question_fr": "Comment le climat de mousson influence-t-il l'agriculture en Asie ?",
+          "question_de": "Wie beeinflusst das Monsunklima die Landwirtschaft in Asien?",
+          "options": [
+            "The summer monsoon brings the rain needed for rice cultivation",
+            "It makes farming impossible",
+            "It has no effect",
+            "It only helps tourism"
+          ],
+          "options_fr": [
+            "La mousson d'été apporte la pluie nécessaire à la culture du riz",
+            "Elle rend l'agriculture impossible",
+            "Elle n'a aucun effet",
+            "Elle n'aide que le tourisme"
+          ],
+          "options_de": [
+            "Der Sommermonsun bringt den nötigen Regen für den Reisanbau",
+            "Sie macht Landwirtschaft unmöglich",
+            "Sie hat keine Wirkung",
+            "Sie hilft nur dem Tourismus"
+          ],
+          "correct": 0
+        },
+        {
+          "question": "Which of the following is a negative impact of climate on human activities?",
+          "question_fr": "Lequel de ces éléments est un impact négatif du climat sur les activités humaines ?",
+          "question_de": "Welche der folgenden ist eine negative Auswirkung des Klimas auf menschliche Aktivitäten?",
+          "options": [
+            "Droughts and floods destroying harvests",
+            "More sunny days for everyone",
+            "Nothing changes",
+            "Cheaper clothes"
+          ],
+          "options_fr": [
+            "Les sécheresses et les inondations qui détruisent les récoltes",
+            "Plus de jours ensoleillés pour tous",
+            "Rien ne change",
+            "Des vêtements moins chers"
+          ],
+          "options_de": [
+            "Dürren und Überschwemmungen, die Ernten zerstören",
+            "Mehr Sonnentage für alle",
+            "Nichts ändert sich",
+            "Billigere Kleidung"
+          ],
+          "correct": 0
         }
       ]
     },
