@@ -37,10 +37,14 @@
         "same": { "en": "Same direction", "fr": "Même direction", "de": "Gleiche Richtung" },
         "opposite": { "en": "Opposite direction", "fr": "Direction opposée", "de": "Entgegengesetzte Richtung" },
         "perp": { "en": "Perpendicular", "fr": "Perpendiculaire", "de": "Senkrecht" },
+        "deg0": { "en": "θ = 0°", "fr": "θ = 0°", "de": "θ = 0°" },
+        "deg180": { "en": "θ = 180°", "fr": "θ = 180°", "de": "θ = 180°" },
+        "deg90": { "en": "θ = 90°", "fr": "θ = 90°", "de": "θ = 90°" },
+        "legend_force": { "en": "Force", "fr": "Force", "de": "Kraft" },
+        "legend_disp": { "en": "Displacement", "fr": "Déplacement", "de": "Verschiebung" },
         "plus": { "en": "+ W", "fr": "+ W", "de": "+ W" },
         "minus": { "en": "- W", "fr": "- W", "de": "- W" },
-        "zero": { "en": "0 W", "fr": "0 W", "de": "0 W" },
-        "motion": { "en": "Motion is always to the right", "fr": "Le mouvement va toujours vers la droite", "de": "Die Bewegung geht immer nach rechts" }
+        "zero": { "en": "0 W", "fr": "0 W", "de": "0 W" }
       }
     },
     {

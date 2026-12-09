@@ -1,26 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" style="display:block;width:100%;height:auto" role="img" aria-label="Work depends on the direction">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" style="display:block;width:100%;height:auto" role="img" aria-label="Work depends on the direction">
   <title>Work depends on the direction</title>
-  <rect width="720" height="270" fill="#faf9f7"/>
+  <rect width="720" height="320" fill="#faf9f7"/>
   <text x="24" y="34" font-size="18" font-weight="600" fill="#161513" data-label="title">Work depends on the direction</text>
-  <g font-size="14" fill="#161513">
-    <text x="24" y="88" data-label="same">Same direction</text>
-    <rect x="150" y="66" width="52" height="30" rx="6" fill="#9a7b4f"/>
-    <path d="M92 81 H138 L132 76 L138 81 L132 86 Z" fill="#161513"/>
-    <path d="M212 110 H258 L252 105 L258 110 L252 115 Z" fill="#5a7689"/>
-    <text x="272" y="86" fill="#3e7d5a" font-weight="600" data-label="plus">+ W</text>
 
-    <text x="24" y="156" data-label="opposite">Opposite direction</text>
-    <rect x="150" y="134" width="52" height="30" rx="6" fill="#9a7b4f"/>
-    <path d="M202 149 H148 L154 144 L148 149 L154 154 Z" fill="#b0463c"/>
-    <path d="M212 178 H258 L252 173 L258 178 L252 183 Z" fill="#5a7689"/>
-    <text x="272" y="154" fill="#b0463c" font-weight="600" data-label="minus">- W</text>
+  <!-- legend -->
+  <path d="M432 22 H470 L463 17 L470 22 L463 27 Z" fill="#161513"/>
+  <text x="480" y="27" font-size="13" fill="#161513" data-label="legend_force">Force</text>
+  <path d="M432 46 H470 L463 41 L470 46 L463 51 Z" fill="#5a7689"/>
+  <text x="480" y="51" font-size="13" fill="#5a7689" data-label="legend_disp">Displacement</text>
 
-    <text x="24" y="224" data-label="perp">Perpendicular</text>
-    <rect x="150" y="202" width="52" height="30" rx="6" fill="#9a7b4f"/>
-    <path d="M176 202 V164 L171 170 L176 164 L181 170 Z" fill="#a09b91"/>
-    <path d="M212 231 H258 L252 226 L258 231 L252 236 Z" fill="#5a7689"/>
-    <text x="272" y="222" fill="#a09b91" font-weight="600" data-label="zero">0 W</text>
+  <!-- row 1: 0° -> positive work -->
+  <text x="24" y="100" font-size="14" fill="#161513" data-label="same">Same direction</text>
+  <text x="24" y="117" font-size="12" fill="#6e6e73" data-label="deg0">θ = 0°</text>
+  <rect x="200" y="80" width="52" height="30" rx="6" fill="#9a7b4f"/>
+  <path d="M214 68 H300 L292 63 L300 68 L292 73 Z" fill="#161513"/>
+  <text x="306" y="73" font-size="12" font-weight="600" fill="#161513">F</text>
+  <path d="M226 126 H310 L302 121 L310 126 L302 131 Z" fill="#5a7689"/>
+  <text x="316" y="131" font-size="12" font-weight="600" fill="#5a7689">d</text>
+  <text x="382" y="100" font-size="15" font-weight="600" fill="#3e7d5a" data-label="plus">+ W</text>
 
-    <text x="24" y="258" font-size="12" fill="#6e6e73" data-label="motion">Motion is always to the right</text>
-  </g>
+  <!-- row 2: 180° -> negative work -->
+  <text x="24" y="185" font-size="14" fill="#161513" data-label="opposite">Opposite direction</text>
+  <text x="24" y="202" font-size="12" fill="#6e6e73" data-label="deg180">θ = 180°</text>
+  <rect x="200" y="165" width="52" height="30" rx="6" fill="#9a7b4f"/>
+  <path d="M238 153 H152 L160 148 L152 153 L160 158 Z" fill="#161513"/>
+  <text x="132" y="158" font-size="12" font-weight="600" fill="#161513">F</text>
+  <path d="M226 211 H310 L302 206 L310 211 L302 216 Z" fill="#5a7689"/>
+  <text x="316" y="216" font-size="12" font-weight="600" fill="#5a7689">d</text>
+  <text x="382" y="185" font-size="15" font-weight="600" fill="#b0463c" data-label="minus">- W</text>
+
+  <!-- row 3: 90° -> zero work -->
+  <text x="24" y="270" font-size="14" fill="#161513" data-label="perp">Perpendicular</text>
+  <text x="24" y="287" font-size="12" fill="#6e6e73" data-label="deg90">θ = 90°</text>
+  <rect x="200" y="250" width="52" height="30" rx="6" fill="#9a7b4f"/>
+  <path d="M214 242 V170 L209 178 L214 170 L219 178 Z" fill="#161513"/>
+  <text x="222" y="208" font-size="12" font-weight="600" fill="#161513">F</text>
+  <path d="M226 296 H310 L302 291 L310 296 L302 301 Z" fill="#5a7689"/>
+  <text x="316" y="301" font-size="12" font-weight="600" fill="#5a7689">d</text>
+  <text x="382" y="270" font-size="15" font-weight="600" fill="#a09b91" data-label="zero">0 W</text>
 </svg>
