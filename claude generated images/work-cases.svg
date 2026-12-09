@@ -4,38 +4,46 @@
   <text x="24" y="44" font-size="20" font-weight="600" fill="#161513" data-label="title">Work depends on the direction</text>
 
   <!-- legend -->
-  <path d="M430 30 H474 L466 24 L474 30 L466 36 Z" fill="#161513"/>
+  <path d="M430 30 H470" stroke="#161513" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M474 30 L462 23 L462 37 Z" fill="#161513"/>
   <text x="486" y="36" font-size="15" fill="#161513" data-label="legend_force">Force</text>
-  <path d="M430 60 H474 L466 54 L474 60 L466 66 Z" fill="#5a7689"/>
+  <path d="M430 60 H470" stroke="#5a7689" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M474 60 L462 53 L462 67 Z" fill="#5a7689"/>
   <text x="486" y="66" font-size="15" fill="#5a7689" data-label="legend_disp">Displacement</text>
 
   <!-- row 1: 0° -> positive work -->
   <text x="24" y="158" font-size="16" fill="#161513" data-label="same">Same direction</text>
   <text x="24" y="184" font-size="13" fill="#6e6e73" data-label="deg0">θ = 0°</text>
   <rect x="210" y="132" width="60" height="36" rx="7" fill="#9a7b4f"/>
-  <path d="M228 112 H330 L321 106 L330 112 L321 118 Z" fill="#161513"/>
-  <text x="338" y="119" font-size="15" font-weight="600" fill="#161513">F</text>
-  <path d="M240 190 H340 L331 184 L340 190 L331 196 Z" fill="#5a7689"/>
-  <text x="348" y="197" font-size="15" font-weight="600" fill="#5a7689">d</text>
+  <path d="M228 112 H326" stroke="#161513" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M330 112 L318 105 L318 119 Z" fill="#161513"/>
+  <text x="340" y="119" font-size="15" font-weight="600" fill="#161513">F</text>
+  <path d="M240 190 H336" stroke="#5a7689" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M340 190 L328 183 L328 197 Z" fill="#5a7689"/>
+  <text x="350" y="197" font-size="15" font-weight="600" fill="#5a7689">d</text>
   <text x="420" y="158" font-size="20" font-weight="600" fill="#3e7d5a" data-label="plus">+ W</text>
 
   <!-- row 2: 180° -> negative work -->
   <text x="24" y="278" font-size="16" fill="#161513" data-label="opposite">Opposite direction</text>
   <text x="24" y="304" font-size="13" fill="#6e6e73" data-label="deg180">θ = 180°</text>
   <rect x="210" y="252" width="60" height="36" rx="7" fill="#9a7b4f"/>
-  <path d="M252 232 H150 L159 226 L150 232 L159 238 Z" fill="#161513"/>
+  <path d="M252 232 H154" stroke="#161513" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M150 232 L162 225 L162 239 Z" fill="#161513"/>
   <text x="124" y="239" font-size="15" font-weight="600" fill="#161513">F</text>
-  <path d="M240 310 H340 L331 304 L340 310 L331 316 Z" fill="#5a7689"/>
-  <text x="348" y="317" font-size="15" font-weight="600" fill="#5a7689">d</text>
+  <path d="M240 310 H336" stroke="#5a7689" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M340 310 L328 303 L328 317 Z" fill="#5a7689"/>
+  <text x="350" y="317" font-size="15" font-weight="600" fill="#5a7689">d</text>
   <text x="420" y="278" font-size="20" font-weight="600" fill="#b0463c" data-label="minus">- W</text>
 
   <!-- row 3: 90° -> zero work -->
   <text x="24" y="398" font-size="16" fill="#161513" data-label="perp">Perpendicular</text>
   <text x="24" y="424" font-size="13" fill="#6e6e73" data-label="deg90">θ = 90°</text>
   <rect x="210" y="372" width="60" height="36" rx="7" fill="#9a7b4f"/>
-  <path d="M228 356 V286 L222 295 L228 286 L234 295 Z" fill="#161513"/>
+  <path d="M228 352 V290" stroke="#161513" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M228 286 L221 298 L235 298 Z" fill="#161513"/>
   <text x="240" y="322" font-size="15" font-weight="600" fill="#161513">F</text>
-  <path d="M240 430 H340 L331 424 L340 430 L331 436 Z" fill="#5a7689"/>
-  <text x="348" y="437" font-size="15" font-weight="600" fill="#5a7689">d</text>
+  <path d="M240 430 H336" stroke="#5a7689" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M340 430 L328 423 L328 437 Z" fill="#5a7689"/>
+  <text x="350" y="437" font-size="15" font-weight="600" fill="#5a7689">d</text>
   <text x="420" y="398" font-size="20" font-weight="600" fill="#a09b91" data-label="zero">0 W</text>
 </svg>
