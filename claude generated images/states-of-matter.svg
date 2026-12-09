@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Particles in solids, liquids and gases">
+  <title>States of matter</title>
   <rect width="720" height="280" fill="#faf9f7"/>
   <text x="24" y="34" font-size="18" font-weight="600" fill="#161513" data-label="title">Particles in solids, liquids and gases</text>
   <g>
