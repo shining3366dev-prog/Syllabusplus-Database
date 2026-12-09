@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <rect width="720" height="320" fill="#faf9f7"/>
+  <text x="24" y="30" font-size="18" font-weight="600" fill="#161513" data-label="title">Heating curve of pure water</text>
+  <path d="M70 260 H660" stroke="#161513" stroke-width="2"/>
+  <path d="M70 260 V40" stroke="#161513" stroke-width="2"/>
+  <path d="M70 40 L62 52 L78 52 Z" fill="#161513"/>
+  <path d="M660 260 L648 252 L648 268 Z" fill="#161513"/>
+  <text x="52" y="36" font-size="13" fill="#161513" data-label="yaxis">θ / °C</text>
+  <text x="676" y="264" font-size="13" fill="#161513" data-label="xaxis">Energy supplied</text>
+  <path d="M70 220 H660" stroke="#e7e4dd" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M70 86 H660" stroke="#e7e4dd" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="14" y="224" font-size="12" fill="#a09b91" data-label="m0">0 °C</text>
+  <text x="14" y="90" font-size="12" fill="#a09b91" data-label="m100">100 °C</text>
+  <path d="M70 246 L150 220 L240 220 L340 86 L430 86 L560 60" fill="none" stroke="#9a7b4f" stroke-width="3"/>
+  <g font-size="12" fill="#6e6e73">
+    <text x="78" y="280" data-label="s1">Ice warms</text>
+    <text x="156" y="242" data-label="s2">Melting — T constant</text>
+    <text x="252" y="150" data-label="s3">Water warms</text>
+    <text x="342" y="70" data-label="s4">Boiling — T constant</text>
+    <text x="470" y="48" data-label="s5">Steam warms</text>
+  </g>
+</svg>

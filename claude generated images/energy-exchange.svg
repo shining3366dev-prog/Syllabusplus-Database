@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <rect width="720" height="300" fill="#faf9f7"/>
+  <text x="24" y="34" font-size="18" font-weight="600" fill="#161513" data-label="title">A pendulum exchanges GPE and kinetic energy</text>
+  <path d="M124 208 A 180 180 0 0 1 356 208" fill="none" stroke="#d8d4cb" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M240 70 V250" stroke="#e7e4dd" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M240 70 L124 208" stroke="#161513" stroke-width="2.5"/>
+  <circle cx="240" cy="70" r="5" fill="#161513"/>
+  <circle cx="124" cy="208" r="13" fill="#9a7b4f"/>
+  <circle cx="356" cy="208" r="13" fill="#d8d4cb" stroke="#a09b91"/>
+  <circle cx="240" cy="250" r="13" fill="#d8d4cb" stroke="#a09b91"/>
+  <g font-size="13" fill="#6e6e73">
+    <text x="36" y="140" data-label="high1">E_k = 0</text>
+    <text x="36" y="158" data-label="high2">E_p = max</text>
+    <text x="286" y="286" data-label="low">E_k = max · E_p = min</text>
+    <text x="376" y="150" data-label="exchange">Energy shifts between</text>
+    <text x="376" y="168" data-label="exchange2">the two stores as it swings</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280">
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <text x="24" y="34" font-size="18" font-weight="600" fill="#161513" data-label="title">Particles in solids, liquids and gases</text>
+  <g>
+    <rect x="24" y="56" width="210" height="166" rx="10" fill="#f3f1ec" stroke="#e7e4dd"/>
+    <text x="129" y="82" text-anchor="middle" font-size="15" font-weight="600" fill="#161513" data-label="solid">Solid</text>
+    <g fill="#5a8ac6">
+      <circle cx="69" cy="118" r="8"/><circle cx="99" cy="118" r="8"/><circle cx="129" cy="118" r="8"/><circle cx="159" cy="118" r="8"/><circle cx="189" cy="118" r="8"/>
+      <circle cx="69" cy="146" r="8"/><circle cx="99" cy="146" r="8"/><circle cx="129" cy="146" r="8"/><circle cx="159" cy="146" r="8"/><circle cx="189" cy="146" r="8"/>
+      <circle cx="69" cy="174" r="8"/><circle cx="99" cy="174" r="8"/><circle cx="129" cy="174" r="8"/><circle cx="159" cy="174" r="8"/><circle cx="189" cy="174" r="8"/>
+      <circle cx="69" cy="202" r="8"/><circle cx="99" cy="202" r="8"/><circle cx="129" cy="202" r="8"/><circle cx="159" cy="202" r="8"/><circle cx="189" cy="202" r="8"/>
+    </g>
+    <text x="129" y="242" text-anchor="middle" font-size="12" fill="#6e6e73" data-label="solid_desc">Vibrate about fixed positions</text>
+  </g>
+  <g>
+    <rect x="255" y="56" width="210" height="166" rx="10" fill="#f3f1ec" stroke="#e7e4dd"/>
+    <text x="360" y="82" text-anchor="middle" font-size="15" font-weight="600" fill="#161513" data-label="liquid">Liquid</text>
+    <g fill="#6fc1e8">
+      <circle cx="292" cy="130" r="9"/><circle cx="330" cy="150" r="9"/><circle cx="372" cy="126" r="9"/><circle cx="416" cy="148" r="9"/><circle cx="302" cy="178" r="9"/>
+      <circle cx="350" cy="196" r="9"/><circle cx="402" cy="182" r="9"/><circle cx="430" cy="204" r="9"/><circle cx="318" cy="206" r="9"/><circle cx="382" cy="208" r="9"/>
+    </g>
+    <text x="360" y="242" text-anchor="middle" font-size="12" fill="#6e6e73" data-label="liquid_desc">Slide past one another</text>
+  </g>
+  <g>
+    <rect x="486" y="56" width="210" height="166" rx="10" fill="#f3f1ec" stroke="#e7e4dd"/>
+    <text x="591" y="82" text-anchor="middle" font-size="15" font-weight="600" fill="#161513" data-label="gas">Gas</text>
+    <g fill="#e8a13c">
+      <circle cx="520" cy="104" r="6"/><circle cx="584" cy="126" r="6"/><circle cx="646" cy="96" r="6"/><circle cx="552" cy="160" r="6"/><circle cx="622" cy="182" r="6"/>
+      <circle cx="514" cy="202" r="6"/><circle cx="590" cy="214" r="6"/><circle cx="660" cy="150" r="6"/><circle cx="668" cy="206" r="6"/>
+    </g>
+    <text x="591" y="242" text-anchor="middle" font-size="12" fill="#6e6e73" data-label="gas_desc">Rapid random motion</text>
+  </g>
+</svg>

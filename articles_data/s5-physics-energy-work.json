@@ -30,7 +30,27 @@
       "heading_de": "2. Arbeit und Kraftrichtung",
       "content": "A force does work when its point of application moves with a component along the force direction:<br><br><b>W = F × d</b> (force parallel to the displacement)<br><br>W in joules, F in newtons, d in metres of displacement in the force direction. Work is a <b>scalar</b> whose sign shows the direction of the energy transfer.<br><ul><li>Same direction → <b>positive</b> work (20 N through 4.0 m → +80 J).</li><li>Opposite direction → <b>negative</b> work (5.0 N friction over 4.0 m → −20 J on the object).</li><li>Perpendicular force or zero displacement → <b>zero</b> work (holding a 150 N bag still for 30 s does 0 J on the bag).</li></ul><br><b>At an angle:</b> W = F d cos θ — only the parallel component does work.<br><br><b>Net work = ΔE_k:</b> add each signed work. A 40 N push and 10 N friction over 3.0 m give +120 J − 30 J = <b>90 J</b> = ΔE_k. If push balances friction, net work is zero and speed is constant — but the push still transfers energy that friction dissipates.",
       "content_fr": "Une force travaille quand son point d'application se déplace avec une composante dans sa direction :<br><br><b>W = F × d</b> (force parallèle au déplacement)<br><br>W en joules, F en newtons, d en mètres de déplacement dans la direction de la force. Le travail est un <b>scalaire</b> dont le signe indique le sens du transfert d'énergie.<br><ul><li>Même direction → travail <b>positif</b> (20 N sur 4,0 m → +80 J).</li><li>Direction opposée → travail <b>négatif</b> (frottement de 5,0 N sur 4,0 m → −20 J sur l'objet).</li><li>Force perpendiculaire ou déplacement nul → travail <b>nul</b> (tenir un sac de 150 N immobile pendant 30 s fait 0 J sur le sac).</li></ul><br><b>Avec un angle :</b> W = F d cos θ — seule la composante parallèle travaille.<br><br><b>Travail net = ΔE_k :</b> additionne chaque travail avec son signe. Une poussée de 40 N et un frottement de 10 N sur 3,0 m donnent +120 J − 30 J = <b>90 J</b> = ΔE_k. Si la poussée équilibre le frottement, le travail net est nul et la vitesse constante — mais la poussée transfère quand même de l'énergie que le frottement dissipe.",
-      "content_de": "Eine Kraft verrichtet Arbeit, wenn sich ihr Angriffspunkt mit einer Komponente in Kraftrichtung bewegt:<br><br><b>W = F × d</b> (Kraft parallel zur Verschiebung)<br><br>W in Joule, F in Newton, d in Metern Verschiebung in Kraftrichtung. Arbeit ist eine <b>skalare</b> Größe, deren Vorzeichen die Richtung des Energietransfers zeigt.<br><ul><li>Gleiche Richtung → <b>positive</b> Arbeit (20 N über 4,0 m → +80 J).</li><li>Entgegengesetzte Richtung → <b>negative</b> Arbeit (5,0 N Reibung über 4,0 m → −20 J am Objekt).</li><li>Senkrechte Kraft oder keine Verschiebung → <b>null</b> Arbeit (eine 150-N-Tasche 30 s still zu halten leistet 0 J an der Tasche).</li></ul><br><b>Mit Winkel:</b> W = F d cos θ — nur die parallele Komponente leistet Arbeit.<br><br><b>Gesamtarbeit = ΔE_k:</b> Addiere jede Arbeit mit Vorzeichen. 40 N Schub und 10 N Reibung über 3,0 m ergeben +120 J − 30 J = <b>90 J</b> = ΔE_k. Gleicht der Schub die Reibung aus, ist die Gesamtarbeit null und die Geschwindigkeit konstant — der Schub überträgt trotzdem Energie, die die Reibung zerstreut."
+      "content_de": "Eine Kraft verrichtet Arbeit, wenn sich ihr Angriffspunkt mit einer Komponente in Kraftrichtung bewegt:<br><br><b>W = F × d</b> (Kraft parallel zur Verschiebung)<br><br>W in Joule, F in Newton, d in Metern Verschiebung in Kraftrichtung. Arbeit ist eine <b>skalare</b> Größe, deren Vorzeichen die Richtung des Energietransfers zeigt.<br><ul><li>Gleiche Richtung → <b>positive</b> Arbeit (20 N über 4,0 m → +80 J).</li><li>Entgegengesetzte Richtung → <b>negative</b> Arbeit (5,0 N Reibung über 4,0 m → −20 J am Objekt).</li><li>Senkrechte Kraft oder keine Verschiebung → <b>null</b> Arbeit (eine 150-N-Tasche 30 s still zu halten leistet 0 J an der Tasche).</li></ul><br><b>Mit Winkel:</b> W = F d cos θ — nur die parallele Komponente leistet Arbeit.<br><br><b>Gesamtarbeit = ΔE_k:</b> Addiere jede Arbeit mit Vorzeichen. 40 N Schub und 10 N Reibung über 3,0 m ergeben +120 J − 30 J = <b>90 J</b> = ΔE_k. Gleicht der Schub die Reibung aus, ist die Gesamtarbeit null und die Geschwindigkeit konstant — der Schub überträgt trotzdem Energie, die die Reibung zerstreut.",
+      "diagram": "claude generated images/work-cases.svg",
+      "labels": {
+        "title": { "en": "Work depends on the direction", "fr": "Le travail dépend de la direction", "de": "Arbeit hängt von der Richtung ab" },
+        "same": { "en": "Same direction", "fr": "Même direction", "de": "Gleiche Richtung" },
+        "opposite": { "en": "Opposite direction", "fr": "Direction opposée", "de": "Entgegengesetzte Richtung" },
+        "perp": { "en": "Perpendicular", "fr": "Perpendiculaire", "de": "Senkrecht" },
+        "plus": { "en": "+ W", "fr": "+ W", "de": "+ W" },
+        "minus": { "en": "- W", "fr": "- W", "de": "- W" },
+        "zero": { "en": "0 W", "fr": "0 W", "de": "0 W" },
+        "motion": { "en": "Motion is always to the right", "fr": "Le mouvement va toujours vers la droite", "de": "Die Bewegung geht immer nach rechts" }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — a pull at an angle",
+      "heading_fr": "Exemple travaillé — une traction avec un angle",
+      "heading_de": "Rechenbeispiel — Zug unter einem Winkel",
+      "content": "A constant 20 N force pulls a box 4.0 m horizontally at 60° above the horizontal. W = F d cos θ = 20 × 4.0 × cos 60° = 20 × 4.0 × 0.5 = <b>40 J</b>. The vertical component does zero work because there is no vertical displacement.",
+      "content_fr": "Une force constante de 20 N tire une caisse sur 4,0 m à l'horizontale avec un angle de 60° au-dessus de l'horizontale. W = F d cos θ = 20 × 4,0 × cos 60° = 20 × 4,0 × 0,5 = <b>40 J</b>. La composante verticale ne travaille pas car il n'y a pas de déplacement vertical.",
+      "content_de": "Eine konstante 20-N-Kraft zieht eine Kiste 4,0 m horizontal, 60° über der Horizontalen. W = F d cos θ = 20 × 4,0 × cos 60° = 20 × 4,0 × 0,5 = <b>40 J</b>. Die vertikale Komponente leistet keine Arbeit, weil es keine vertikale Verschiebung gibt."
     },
     {
       "type": "text",
@@ -48,7 +68,26 @@
       "heading_de": "4. Energieerhaltung und Verlustenergie",
       "content": "Energy is never created or destroyed. When gravity is the only force doing work:<br><br><b>E_k,initial + E_p,initial = E_k,final + E_p,final</b><br><br>Free fall from rest gives mgh = ½mv², so <b>v = √(2gh)</b> — the mass cancels. Examples: a pendulum exchanges GPE and E_k (turning point: E_k = 0, GPE maximum); a rollercoaster car never rises above its starting height without an extra input; a vertical throw returns at release speed (no air resistance); a bouncing ball rebounds lower because some energy becomes <b>internal energy</b> of the ball and ground plus sound.<br><br>✏️ A 900 kg car at 20 m/s with a 4000 N braking force: E_k = 180 kJ → stopping distance = 180 000/4000 = <b>45 m</b>. At 40 m/s the energy is ×4, so the distance is ×4 = <b>180 m</b>.<br><br><b>Power:</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Efficiency:</b> useful output ÷ total input × 100%. ✏️ A motor lifts 150 N through 3.0 m in 6.0 s using 600 J: useful power = 75 W, efficiency = 75%.",
       "content_fr": "L'énergie ne se crée ni ne se détruit. Quand la gravité est la seule force qui travaille :<br><br><b>E_k,initial + E_p,initial = E_k,final + E_p,final</b><br><br>La chute libre depuis le repos donne mgh = ½mv², donc <b>v = √(2gh)</b> — la masse s'annule. Exemples : un pendule échange E_p et E_k (au point de retournement : E_k = 0, E_p maximale) ; un wagon de montagnes russes ne remonte jamais au-dessus de sa hauteur de départ sans apport supplémentaire ; un lancer vertical revient à la vitesse de lancement (sans air) ; une balle rebondit plus bas car une partie de l'énergie devient <b>énergie interne</b> de la balle et du sol, plus du son.<br><br>✏️ Une voiture de 900 kg à 20 m/s avec une force de freinage de 4000 N : E_k = 180 kJ → distance d'arrêt = 180 000/4000 = <b>45 m</b>. À 40 m/s l'énergie est ×4, donc la distance est ×4 = <b>180 m</b>.<br><br><b>Puissance :</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Rendement :</b> sortie utile ÷ entrée totale × 100 %. ✏️ Un moteur monte 150 N sur 3,0 m en 6,0 s avec 600 J : puissance utile = 75 W, rendement = 75 %.",
-      "content_de": "Energie wird weder erzeugt noch zerstört. Wenn nur die Schwerkraft Arbeit verrichtet:<br><br><b>E_k,Anfang + E_p,Anfang = E_k,Ende + E_p,Ende</b><br><br>Freier Fall aus der Ruhe: mgh = ½mv², also <b>v = √(2gh)</b> — die Masse kürzt sich heraus. Beispiele: Ein Pendel tauscht E_p und E_k (Umkehrpunkt: E_k = 0, E_p maximal); ein Achterbahnwagen steigt ohne zusätzlichen Antrieb nie über seine Starthöhe; ein senkrechter Wurf kehrt mit Abwurfgeschwindigkeit zurück (ohne Luftwiderstand); ein Ball springt niedriger zurück, weil ein Teil der Energie zur <b>inneren Energie</b> von Ball und Boden sowie zu Schall wird.<br><br>✏️ Ein 900-kg-Auto bei 20 m/s mit 4000 N Bremskraft: E_k = 180 kJ → Bremsweg = 180 000/4000 = <b>45 m</b>. Bei 40 m/s ist die Energie ×4, also der Weg ×4 = <b>180 m</b>.<br><br><b>Leistung:</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Wirkungsgrad:</b> Nutzleistung ÷ Gesamteinsatz × 100 %. ✏️ Ein Motor hebt 150 N in 6,0 s um 3,0 m bei 600 J: Nutzleistung = 75 W, Wirkungsgrad = 75 %."
+      "content_de": "Energie wird weder erzeugt noch zerstört. Wenn nur die Schwerkraft Arbeit verrichtet:<br><br><b>E_k,Anfang + E_p,Anfang = E_k,Ende + E_p,Ende</b><br><br>Freier Fall aus der Ruhe: mgh = ½mv², also <b>v = √(2gh)</b> — die Masse kürzt sich heraus. Beispiele: Ein Pendel tauscht E_p und E_k (Umkehrpunkt: E_k = 0, E_p maximal); ein Achterbahnwagen steigt ohne zusätzlichen Antrieb nie über seine Starthöhe; ein senkrechter Wurf kehrt mit Abwurfgeschwindigkeit zurück (ohne Luftwiderstand); ein Ball springt niedriger zurück, weil ein Teil der Energie zur <b>inneren Energie</b> von Ball und Boden sowie zu Schall wird.<br><br>✏️ Ein 900-kg-Auto bei 20 m/s mit 4000 N Bremskraft: E_k = 180 kJ → Bremsweg = 180 000/4000 = <b>45 m</b>. Bei 40 m/s ist die Energie ×4, also der Weg ×4 = <b>180 m</b>.<br><br><b>Leistung:</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Wirkungsgrad:</b> Nutzleistung ÷ Gesamteinsatz × 100 %. ✏️ Ein Motor hebt 150 N in 6,0 s um 3,0 m bei 600 J: Nutzleistung = 75 W, Wirkungsgrad = 75 %.",
+      "diagram": "claude generated images/energy-exchange.svg",
+      "labels": {
+        "title": { "en": "A pendulum exchanges GPE and kinetic energy", "fr": "Un pendule échange énergie potentielle et cinétique", "de": "Ein Pendel tauscht potenzielle und kinetische Energie" },
+        "high1": { "en": "E_k = 0", "fr": "E_k = 0", "de": "E_k = 0" },
+        "high2": { "en": "E_p = max", "fr": "E_p = max", "de": "E_p = max" },
+        "low": { "en": "E_k = max · E_p = min", "fr": "E_k = max · E_p = min", "de": "E_k = max · E_p = min" },
+        "exchange": { "en": "Energy shifts between", "fr": "L'énergie passe d'un réservoir", "de": "Die Energie wechselt zwischen" },
+        "exchange2": { "en": "the two stores as it swings", "fr": "à l'autre pendant l'oscillation", "de": "den beiden Speichern beim Schwingen" }
+      }
+    },
+    {
+      "type": "formula",
+      "heading": "Formula block — the conservation toolkit",
+      "heading_fr": "Bloc de formules — la boîte à outils de la conservation",
+      "heading_de": "Formelblock — das Erhaltungs-Werkzeug",
+      "content": "The equations that solve every energy problem in this course.",
+      "content_fr": "Les équations qui résolvent tous les problèmes d'énergie de ce cours.",
+      "content_de": "Die Gleichungen, mit denen sich jedes Energieproblem dieses Kurses lösen lässt.",
+      "latex": "\\Delta E_p = m g \\Delta h \\qquad E_k = \\tfrac{1}{2} m v^{2} \\qquad E_{k,0} + E_{p,0} = E_{k,1} + E_{p,1} \\qquad v = \\sqrt{2gh}"
     },
     {
       "type": "simulation",
@@ -104,6 +143,59 @@
         "ctx.fillStyle='#161513';ctx.font='13px Inter, sans-serif';ctx.fillText(sim.t('speed')+' = '+Math.abs(v).toFixed(2)+' m/s',28,78);",
         "maxRead.textContent=maxV.toFixed(2)+' m/s';",
         "predRead.textContent=Math.sqrt(2*g*st.h0).toFixed(2)+' m/s  (v = sqrt(2gh))';",
+        "});"
+      ]
+    },
+    {
+      "type": "simulation",
+      "heading": "Simulation — The pendulum",
+      "heading_fr": "Simulation — Le pendule",
+      "heading_de": "Simulation — Das Pendel",
+      "title": "Pendulum: swinging energy",
+      "title_fr": "Pendule : l'énergie qui oscille",
+      "title_de": "Pendel: schwingende Energie",
+      "description": "Swing the bob and watch the energy bar pass between E_p and E_k. Change the starting angle and mass, and add air resistance to see the swing shrink.",
+      "description_fr": "Fais osciller la masse et regarde la barre d'énergie passer entre E_p et E_k. Change l'angle de départ et la masse, et ajoute la résistance de l'air pour voir l'oscillation diminuer.",
+      "description_de": "Lass den Pendelkörper schwingen und beobachte, wie der Energiebalken zwischen E_p und E_k wechselt. Ändere Startwinkel und Masse und füge Luftwiderstand hinzu, um die kleinere Schwingung zu sehen.",
+      "labels": {
+        "start": { "en": "Swing", "fr": "Osciller", "de": "Schwingen" },
+        "reset": { "en": "Reset", "fr": "Réinitialiser", "de": "Zurücksetzen" },
+        "angle": { "en": "Starting angle", "fr": "Angle de départ", "de": "Startwinkel" },
+        "mass": { "en": "Mass", "fr": "Masse", "de": "Masse" },
+        "airres": { "en": "Air resistance", "fr": "Résistance de l'air", "de": "Luftwiderstand" },
+        "speed": { "en": "Bob speed", "fr": "Vitesse de la masse", "de": "Geschwindigkeit des Pendelkörpers" }
+      },
+      "codeLines": [
+        "var g=9.8,L=2,w=640,h=360,cx=210,cy=60,pivotLen=240;",
+        "sim.resize(w,h);",
+        "var running=false,theta=0,omega=0,theta0=0.6,btn=null;",
+        "function resetP(){running=false;theta=sim.state.angle*Math.PI/180;theta0=theta;omega=0;if(btn){btn.textContent=sim.t('start');}}",
+        "sim.addSlider({key:'angle',label:'angle',min:10,max:80,step:1,value:35,unit:'deg',onchange:resetP});",
+        "sim.addSlider({key:'mass',label:'mass',min:0.2,max:5,step:0.1,value:1,unit:'kg',onchange:resetP});",
+        "sim.addToggle({key:'airRes',label:'airres',checked:false,onchange:resetP});",
+        "btn=sim.addButton({label:'start',onclick:function(){if(running){resetP();}else{running=true;btn.textContent=sim.t('reset');}}});",
+        "var spRead=sim.readout('speed');",
+        "resetP();",
+        "sim.loop(function(dt){",
+        "var ctx=sim.ctx,st=sim.state,m=st.mass;",
+        "if(running){var damp=st.airRes?0.08:0;omega+=(-(g/L)*Math.sin(theta)-damp*omega)*dt;theta+=omega*dt;}",
+        "var Ep=m*g*L*(1-Math.cos(theta)),Ek=m*0.5*(L*omega)*(L*omega);",
+        "var Etot=m*g*L*(1-Math.cos(theta0));",
+        "var Eth=Math.max(0,Etot-Ep-Ek);",
+        "ctx.clearRect(0,0,w,h);ctx.fillStyle='#f3f1ec';ctx.fillRect(0,0,w,h);",
+        "var bx=cx+Math.sin(theta)*pivotLen,by=cy+Math.cos(theta)*pivotLen;",
+        "ctx.strokeStyle='#e7e4dd';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx,cy+pivotLen);ctx.stroke();ctx.setLineDash([]);",
+        "ctx.strokeStyle='#161513';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(bx,by);ctx.stroke();",
+        "ctx.beginPath();ctx.arc(cx,cy,4,0,6.284);ctx.fillStyle='#161513';ctx.fill();",
+        "ctx.beginPath();ctx.arc(bx,by,10+3*m,0,6.284);ctx.fillStyle='#9a7b4f';ctx.fill();",
+        "ctx.fillStyle='#6e6e73';ctx.font='12px Inter, sans-serif';ctx.fillText('theta = '+(theta*180/Math.PI).toFixed(1)+' deg',20,330);",
+        "var barX=360,barW=250,bw=Math.max(Etot,0.0001);",
+        "ctx.fillStyle='#5a7689';ctx.fillRect(barX,30,Ep/bw*barW,16);",
+        "ctx.fillStyle='#9a7b4f';ctx.fillRect(barX+Ep/bw*barW,30,Ek/bw*barW,16);",
+        "ctx.fillStyle='#b0463c';ctx.fillRect(barX+(Ep+Ek)/bw*barW,30,Eth/bw*barW,16);",
+        "ctx.strokeStyle='#161513';ctx.strokeRect(barX,30,barW,16);",
+        "ctx.fillStyle='#6e6e73';ctx.font='11px Inter, sans-serif';ctx.fillText('E_p '+Ep.toFixed(2)+' J    E_k '+Ek.toFixed(2)+' J    E_th '+Eth.toFixed(2)+' J',barX,62);",
+        "spRead.textContent=(Math.abs(omega)*L).toFixed(2)+' m/s';",
         "});"
       ]
     },
