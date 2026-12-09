@@ -1,0 +1,206 @@
+{
+  "title": "S5 Physics: Work, Energy and Conservation",
+  "title_en": "S5 Physics: Work, Energy and Conservation",
+  "title_fr": "Physique S5 : travail, énergie et conservation",
+  "title_de": "S5 Physik: Arbeit, Energie und Erhaltung",
+  "lastUpdated": "2026-12-09",
+  "sections": [
+    {
+      "type": "intro",
+      "heading": "Welcome to the course",
+      "heading_fr": "Bienvenue dans le cours",
+      "heading_de": "Willkommen zum Kurs",
+      "content": "This interactive course covers mechanical energy: work, gravitational potential energy, kinetic energy and conservation. Work through the sections, try the <b>falling ball simulation</b> and finish with the quiz.<br><br>📐 <b>Constant:</b> g = 9.8 N/kg.<br>✅ Convert g → kg and cm → m before calculating, and round only the final answer.",
+      "content_fr": "Ce cours interactif couvre l'énergie mécanique : travail, énergie potentielle gravitationnelle, énergie cinétique et conservation. Travaille les sections, essaie la <b>simulation de la balle qui tombe</b> et termine par le quiz.<br><br>📐 <b>Constante :</b> g = 9,8 N/kg.<br>✅ Convertis g → kg et cm → m avant de calculer, et n'arrondis que le résultat final.",
+      "content_de": "Dieser interaktive Kurs behandelt die mechanische Energie: Arbeit, potenzielle Energie, kinetische Energie und Erhaltung. Arbeite die Abschnitte durch, probiere die <b>Simulation des fallenden Balls</b> und beende den Kurs mit dem Quiz.<br><br>📐 <b>Konstante:</b> g = 9,8 N/kg.<br>✅ Rechne g → kg und cm → m um, bevor du einsetzt, und runde nur das Endergebnis."
+    },
+    {
+      "type": "text",
+      "heading": "1. Energy stores and transfers",
+      "heading_fr": "1. Réservoirs et transferts d'énergie",
+      "heading_de": "1. Energiespeicher und Übertragungen",
+      "content": "Energy is measured in <b>joules (J)</b>. A <b>system</b> is the object or group of objects you study. Main stores: <b>kinetic</b> (moving bicycle), <b>gravitational potential</b> (book above a reference level — really the book–Earth system), <b>chemical</b> (food, fuel, battery), <b>elastic strain</b> (stretched spring), <b>nuclear</b>, <b>electrostatic</b> and <b>internal (thermal)</b> energy.<br><br>Energy moves between stores by <b>mechanical work</b> (force × displacement), <b>electrical work</b>, <b>heating</b> (temperature difference) or <b>waves</b> (light, sound). Electricity, light and sound are <i>pathways</i>, not stores — a battery stores energy chemically, and electricity is an <b>energy carrier</b>, not a resource.",
+      "content_fr": "L'énergie se mesure en <b>joules (J)</b>. Un <b>système</b> est l'objet ou le groupe d'objets étudié. Principaux réservoirs : <b>cinétique</b> (vélo en mouvement), <b>potentielle gravitationnelle</b> (livre au-dessus d'un niveau de référence — en réalité le système livre–Terre), <b>chimique</b> (nourriture, carburant, batterie), <b>élastique</b> (ressort étiré), <b>nucléaire</b>, <b>électrostatique</b> et <b>interne (thermique)</b>.<br><br>L'énergie circule par <b>travail mécanique</b> (force × déplacement), <b>travail électrique</b>, <b>chauffage</b> (différence de température) ou <b>ondes</b> (lumière, son). L'électricité, la lumière et le son sont des <i>voies de transfert</i>, pas des réservoirs — une batterie stocke l'énergie chimiquement, et l'électricité est un <b>vecteur d'énergie</b>, pas une ressource.",
+      "content_de": "Energie wird in <b>Joule (J)</b> gemessen. Ein <b>System</b> ist der untersuchte Gegenstand oder die Gruppe von Gegenständen. Wichtige Speicher: <b>kinetisch</b> (fahrendes Fahrrad), <b>potenzielle Gravitationsenergie</b> (Buch über einem Bezugsniveau — eigentlich das System Buch–Erde), <b>chemisch</b> (Nahrung, Treibstoff, Batterie), <b>elastisch</b> (gespannte Feder), <b>nuklear</b>, <b>elektrostatisch</b> und <b>innere (thermische)</b> Energie.<br><br>Energie bewegt sich zwischen Speichern durch <b>mechanische Arbeit</b> (Kraft × Weg), <b>elektrische Arbeit</b>, <b>Erwärmung</b> (Temperaturunterschied) oder <b>Wellen</b> (Licht, Schall). Elektrizität, Licht und Schall sind <i>Übertragungswege</i>, keine Speicher — eine Batterie speichert Energie chemisch, und Elektrizität ist ein <b>Energieträger</b>, keine Ressource."
+    },
+    {
+      "type": "text",
+      "heading": "2. Work and force direction",
+      "heading_fr": "2. Travail et direction de la force",
+      "heading_de": "2. Arbeit und Kraftrichtung",
+      "content": "A force does work when its point of application moves with a component along the force direction:<br><br><b>W = F × d</b> (force parallel to the displacement)<br><br>W in joules, F in newtons, d in metres of displacement in the force direction. Work is a <b>scalar</b> whose sign shows the direction of the energy transfer.<br><ul><li>Same direction → <b>positive</b> work (20 N through 4.0 m → +80 J).</li><li>Opposite direction → <b>negative</b> work (5.0 N friction over 4.0 m → −20 J on the object).</li><li>Perpendicular force or zero displacement → <b>zero</b> work (holding a 150 N bag still for 30 s does 0 J on the bag).</li></ul><br><b>At an angle:</b> W = F d cos θ — only the parallel component does work.<br><br><b>Net work = ΔE_k:</b> add each signed work. A 40 N push and 10 N friction over 3.0 m give +120 J − 30 J = <b>90 J</b> = ΔE_k. If push balances friction, net work is zero and speed is constant — but the push still transfers energy that friction dissipates.",
+      "content_fr": "Une force travaille quand son point d'application se déplace avec une composante dans sa direction :<br><br><b>W = F × d</b> (force parallèle au déplacement)<br><br>W en joules, F en newtons, d en mètres de déplacement dans la direction de la force. Le travail est un <b>scalaire</b> dont le signe indique le sens du transfert d'énergie.<br><ul><li>Même direction → travail <b>positif</b> (20 N sur 4,0 m → +80 J).</li><li>Direction opposée → travail <b>négatif</b> (frottement de 5,0 N sur 4,0 m → −20 J sur l'objet).</li><li>Force perpendiculaire ou déplacement nul → travail <b>nul</b> (tenir un sac de 150 N immobile pendant 30 s fait 0 J sur le sac).</li></ul><br><b>Avec un angle :</b> W = F d cos θ — seule la composante parallèle travaille.<br><br><b>Travail net = ΔE_k :</b> additionne chaque travail avec son signe. Une poussée de 40 N et un frottement de 10 N sur 3,0 m donnent +120 J − 30 J = <b>90 J</b> = ΔE_k. Si la poussée équilibre le frottement, le travail net est nul et la vitesse constante — mais la poussée transfère quand même de l'énergie que le frottement dissipe.",
+      "content_de": "Eine Kraft verrichtet Arbeit, wenn sich ihr Angriffspunkt mit einer Komponente in Kraftrichtung bewegt:<br><br><b>W = F × d</b> (Kraft parallel zur Verschiebung)<br><br>W in Joule, F in Newton, d in Metern Verschiebung in Kraftrichtung. Arbeit ist eine <b>skalare</b> Größe, deren Vorzeichen die Richtung des Energietransfers zeigt.<br><ul><li>Gleiche Richtung → <b>positive</b> Arbeit (20 N über 4,0 m → +80 J).</li><li>Entgegengesetzte Richtung → <b>negative</b> Arbeit (5,0 N Reibung über 4,0 m → −20 J am Objekt).</li><li>Senkrechte Kraft oder keine Verschiebung → <b>null</b> Arbeit (eine 150-N-Tasche 30 s still zu halten leistet 0 J an der Tasche).</li></ul><br><b>Mit Winkel:</b> W = F d cos θ — nur die parallele Komponente leistet Arbeit.<br><br><b>Gesamtarbeit = ΔE_k:</b> Addiere jede Arbeit mit Vorzeichen. 40 N Schub und 10 N Reibung über 3,0 m ergeben +120 J − 30 J = <b>90 J</b> = ΔE_k. Gleicht der Schub die Reibung aus, ist die Gesamtarbeit null und die Geschwindigkeit konstant — der Schub überträgt trotzdem Energie, die die Reibung zerstreut."
+    },
+    {
+      "type": "text",
+      "heading": "3. Gravitational potential energy and kinetic energy",
+      "heading_fr": "3. Énergie potentielle gravitationnelle et énergie cinétique",
+      "heading_de": "3. Potenzielle Energie und kinetische Energie",
+      "content": "<b>GPE change:</b> ΔE_p = m g Δh, with Δh the <b>vertical</b> height change (a ramp's length only changes the force needed, not the GPE gained). Choose any convenient <b>reference level</b> and keep it — differences and predictions never depend on the choice.<br><br>✏️ <b>Worked example:</b> a 6.0 kg toolbox lifted from 0.40 m to 1.90 m: ΔE_p = 6.0 × 9.8 × 1.50 = <b>88.2 J</b>; the lifting force does +88.2 J, gravity −88.2 J, ΔE_k = 0.<br><br><b>Kinetic energy:</b> E_k = ½ m v², so v = √(2E_k/m). Use kg and m/s.<br><ul><li>Double the mass → E_k doubles (at fixed speed).</li><li>Double the speed → E_k ×4; triple → ×9.</li><li>Equal E_k with 4× the mass → half the speed.</li></ul>✏️ A 200 g ball at 15 m/s: E_k = ½ × 0.200 × 15² = <b>22.5 J</b>.",
+      "content_fr": "<b>Variation d'énergie potentielle :</b> ΔE_p = m g Δh, avec Δh la variation de hauteur <b>verticale</b> (la longueur d'une rampe ne change que la force nécessaire, pas l'énergie potentielle gagnée). Choisis un <b>niveau de référence</b> pratique et garde-le — les différences et les prédictions n'en dépendent jamais.<br><br>✏️ <b>Exemple travaillé :</b> une caisse à outils de 6,0 kg montée de 0,40 m à 1,90 m : ΔE_p = 6,0 × 9,8 × 1,50 = <b>88,2 J</b> ; la force de levage fait +88,2 J, la gravité −88,2 J, ΔE_k = 0.<br><br><b>Énergie cinétique :</b> E_k = ½ m v², donc v = √(2E_k/m). Utilise kg et m/s.<br><ul><li>Masse doublée → E_k double (à vitesse fixe).</li><li>Vitesse doublée → E_k ×4 ; triplée → ×9.</li><li>E_k égale avec 4× la masse → moitié de la vitesse.</li></ul>✏️ Une balle de 200 g à 15 m/s : E_k = ½ × 0,200 × 15² = <b>22,5 J</b>.",
+      "content_de": "<b>Änderung der potenziellen Energie:</b> ΔE_p = m g Δh, mit Δh als <b>vertikaler</b> Höhenänderung (die Rampenlänge ändert nur die nötige Kraft, nicht den Energiegewinn). Wähle ein praktisches <b>Bezugsniveau</b> und bleibe dabei — Differenzen und Vorhersagen hängen nie von der Wahl ab.<br><br>✏️ <b>Rechenbeispiel:</b> 6,0-kg-Werkzeugkasten von 0,40 m auf 1,90 m: ΔE_p = 6,0 × 9,8 × 1,50 = <b>88,2 J</b>; die Hebekraft leistet +88,2 J, die Schwerkraft −88,2 J, ΔE_k = 0.<br><br><b>Kinetische Energie:</b> E_k = ½ m v², also v = √(2E_k/m). Nutze kg und m/s.<br><ul><li>Doppelte Masse → doppeltes E_k (bei gleicher Geschwindigkeit).</li><li>Doppelte Geschwindigkeit → E_k ×4; dreifache → ×9.</li><li>Gleiches E_k mit 4× Masse → halbe Geschwindigkeit.</li></ul>✏️ Ein 200-g-Ball bei 15 m/s: E_k = ½ × 0,200 × 15² = <b>22,5 J</b>."
+    },
+    {
+      "type": "text",
+      "heading": "4. Conservation of energy and dissipation",
+      "heading_fr": "4. Conservation de l'énergie et dissipation",
+      "heading_de": "4. Energieerhaltung und Verlustenergie",
+      "content": "Energy is never created or destroyed. When gravity is the only force doing work:<br><br><b>E_k,initial + E_p,initial = E_k,final + E_p,final</b><br><br>Free fall from rest gives mgh = ½mv², so <b>v = √(2gh)</b> — the mass cancels. Examples: a pendulum exchanges GPE and E_k (turning point: E_k = 0, GPE maximum); a rollercoaster car never rises above its starting height without an extra input; a vertical throw returns at release speed (no air resistance); a bouncing ball rebounds lower because some energy becomes <b>internal energy</b> of the ball and ground plus sound.<br><br>✏️ A 900 kg car at 20 m/s with a 4000 N braking force: E_k = 180 kJ → stopping distance = 180 000/4000 = <b>45 m</b>. At 40 m/s the energy is ×4, so the distance is ×4 = <b>180 m</b>.<br><br><b>Power:</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Efficiency:</b> useful output ÷ total input × 100%. ✏️ A motor lifts 150 N through 3.0 m in 6.0 s using 600 J: useful power = 75 W, efficiency = 75%.",
+      "content_fr": "L'énergie ne se crée ni ne se détruit. Quand la gravité est la seule force qui travaille :<br><br><b>E_k,initial + E_p,initial = E_k,final + E_p,final</b><br><br>La chute libre depuis le repos donne mgh = ½mv², donc <b>v = √(2gh)</b> — la masse s'annule. Exemples : un pendule échange E_p et E_k (au point de retournement : E_k = 0, E_p maximale) ; un wagon de montagnes russes ne remonte jamais au-dessus de sa hauteur de départ sans apport supplémentaire ; un lancer vertical revient à la vitesse de lancement (sans air) ; une balle rebondit plus bas car une partie de l'énergie devient <b>énergie interne</b> de la balle et du sol, plus du son.<br><br>✏️ Une voiture de 900 kg à 20 m/s avec une force de freinage de 4000 N : E_k = 180 kJ → distance d'arrêt = 180 000/4000 = <b>45 m</b>. À 40 m/s l'énergie est ×4, donc la distance est ×4 = <b>180 m</b>.<br><br><b>Puissance :</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Rendement :</b> sortie utile ÷ entrée totale × 100 %. ✏️ Un moteur monte 150 N sur 3,0 m en 6,0 s avec 600 J : puissance utile = 75 W, rendement = 75 %.",
+      "content_de": "Energie wird weder erzeugt noch zerstört. Wenn nur die Schwerkraft Arbeit verrichtet:<br><br><b>E_k,Anfang + E_p,Anfang = E_k,Ende + E_p,Ende</b><br><br>Freier Fall aus der Ruhe: mgh = ½mv², also <b>v = √(2gh)</b> — die Masse kürzt sich heraus. Beispiele: Ein Pendel tauscht E_p und E_k (Umkehrpunkt: E_k = 0, E_p maximal); ein Achterbahnwagen steigt ohne zusätzlichen Antrieb nie über seine Starthöhe; ein senkrechter Wurf kehrt mit Abwurfgeschwindigkeit zurück (ohne Luftwiderstand); ein Ball springt niedriger zurück, weil ein Teil der Energie zur <b>inneren Energie</b> von Ball und Boden sowie zu Schall wird.<br><br>✏️ Ein 900-kg-Auto bei 20 m/s mit 4000 N Bremskraft: E_k = 180 kJ → Bremsweg = 180 000/4000 = <b>45 m</b>. Bei 40 m/s ist die Energie ×4, also der Weg ×4 = <b>180 m</b>.<br><br><b>Leistung:</b> P = W/t = ΔE/t (1 W = 1 J/s). <b>Wirkungsgrad:</b> Nutzleistung ÷ Gesamteinsatz × 100 %. ✏️ Ein Motor hebt 150 N in 6,0 s um 3,0 m bei 600 J: Nutzleistung = 75 W, Wirkungsgrad = 75 %."
+    },
+    {
+      "type": "simulation",
+      "heading": "Simulation — The falling ball",
+      "heading_fr": "Simulation — La balle qui tombe",
+      "heading_de": "Simulation — Der fallende Ball",
+      "title": "Falling ball: energy in motion",
+      "title_fr": "Balle qui tombe : l'énergie en mouvement",
+      "title_de": "Fallender Ball: Energie in Bewegung",
+      "description": "Drop the ball and watch the energy bar split between E_p, E_k and dissipated energy. Change the height and mass, and switch air resistance on to see the rebound shrink.",
+      "description_fr": "Lâche la balle et regarde la barre d'énergie se partager entre E_p, E_k et l'énergie dissipée. Change la hauteur et la masse, et active la résistance de l'air pour voir le rebond diminuer.",
+      "description_de": "Lass den Ball fallen und beobachte, wie sich der Energiebalken zwischen E_p, E_k und Verlustenergie aufteilt. Ändere Höhe und Masse und schalte den Luftwiderstand ein, um den kleineren Rückprall zu sehen.",
+      "labels": {
+        "drop": { "en": "Drop", "fr": "Lâcher", "de": "Fallen lassen" },
+        "reset": { "en": "Reset", "fr": "Réinitialiser", "de": "Zurücksetzen" },
+        "height": { "en": "Initial height", "fr": "Hauteur initiale", "de": "Starthöhe" },
+        "mass": { "en": "Mass", "fr": "Masse", "de": "Masse" },
+        "airres": { "en": "Air resistance", "fr": "Résistance de l'air", "de": "Luftwiderstand" },
+        "maxspeed": { "en": "Maximum speed", "fr": "Vitesse maximale", "de": "Höchstgeschwindigkeit" },
+        "predicted": { "en": "Ideal prediction", "fr": "Prédiction idéale", "de": "Ideale Vorhersage" },
+        "speed": { "en": "Speed", "fr": "Vitesse", "de": "Geschwindigkeit" }
+      },
+      "codeLines": [
+        "var g=9.8,w=640,h=360,scale=8,ground=h-64;",
+        "sim.resize(w,h);",
+        "var dropped=false,yNow=0,v=0,maxV=0,dropBtn=null;",
+        "function resetSim(){dropped=false;yNow=sim.state.h0;v=0;maxV=0;if(dropBtn){dropBtn.textContent=sim.t('drop');}}",
+        "sim.addSlider({key:'h0',label:'height',min:2,max:30,step:0.5,value:10,unit:'m',onchange:resetSim});",
+        "sim.addSlider({key:'mass',label:'mass',min:0.2,max:5,step:0.1,value:1,unit:'kg',onchange:resetSim});",
+        "sim.addToggle({key:'airRes',label:'airres',checked:false,onchange:resetSim});",
+        "dropBtn=sim.addButton({label:'drop',onclick:function(){if(dropped){resetSim();}else{dropped=true;dropBtn.textContent=sim.t('reset');}}});",
+        "var maxRead=sim.readout('maxspeed');",
+        "var predRead=sim.readout('predicted');",
+        "resetSim();",
+        "sim.loop(function(dt){",
+        "var ctx=sim.ctx,st=sim.state,m=st.mass;",
+        "if(dropped){var a=g-(st.airRes?0.12*Math.abs(v):0);v+=a*dt;yNow-=v*dt;if(yNow<=0){yNow=0;if(Math.abs(v)>0.2){v=-v*(st.airRes?0.6:1);}else{v=0;}}maxV=Math.max(maxV,Math.abs(v));}",
+        "var Etot=m*g*st.h0;",
+        "var Ep=Math.max(0,m*g*yNow),Ek=Math.max(0,m*0.5*v*v);",
+        "var Eth=Math.max(0,Etot-Ep-Ek);",
+        "ctx.clearRect(0,0,w,h);ctx.fillStyle='#f3f1ec';ctx.fillRect(0,0,w,h);",
+        "ctx.strokeStyle='#161513';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(16,ground+6);ctx.lineTo(w-16,ground+6);ctx.stroke();",
+        "var x=w/2,y=ground-yNow*scale;",
+        "ctx.beginPath();ctx.arc(x,y,9+3*m,0,6.284);ctx.fillStyle='#9a7b4f';ctx.fill();",
+        "ctx.strokeStyle='#a09b91';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(x+36,y);ctx.lineTo(x+36,ground+6);ctx.stroke();ctx.setLineDash([]);",
+        "ctx.fillStyle='#6e6e73';ctx.font='12px Inter, sans-serif';ctx.fillText('h = '+yNow.toFixed(1)+' m',x+40,(y+ground)/2);",
+        "var barX=28,barW=220,bw=Math.max(Etot,0.0001);",
+        "ctx.fillStyle='#5a7689';ctx.fillRect(barX,20,Ep/bw*barW,16);",
+        "ctx.fillStyle='#9a7b4f';ctx.fillRect(barX+Ep/bw*barW,20,Ek/bw*barW,16);",
+        "ctx.fillStyle='#b0463c';ctx.fillRect(barX+(Ep+Ek)/bw*barW,20,Eth/bw*barW,16);",
+        "ctx.strokeStyle='#161513';ctx.strokeRect(barX,20,barW,16);",
+        "ctx.fillStyle='#6e6e73';ctx.font='11px Inter, sans-serif';ctx.fillText('E_p '+Ep.toFixed(1)+' J    E_k '+Ek.toFixed(1)+' J    E_th '+Eth.toFixed(1)+' J',barX,52);",
+        "ctx.fillStyle='#161513';ctx.font='13px Inter, sans-serif';ctx.fillText(sim.t('speed')+' = '+Math.abs(v).toFixed(2)+' m/s',28,78);",
+        "maxRead.textContent=maxV.toFixed(2)+' m/s';",
+        "predRead.textContent=Math.sqrt(2*g*st.h0).toFixed(2)+' m/s  (v = sqrt(2gh))';",
+        "});"
+      ]
+    },
+    {
+      "type": "quiz",
+      "heading": "Check-up — Mechanical energy",
+      "heading_fr": "Check — Énergie mécanique",
+      "heading_de": "Check — Mechanische Energie",
+      "title": "Check-up: Mechanical energy",
+      "title_fr": "Check : énergie mécanique",
+      "title_de": "Check: Mechanische Energie",
+      "description": "8 questions on work, energy and conservation.",
+      "description_fr": "8 questions sur le travail, l'énergie et la conservation.",
+      "description_de": "8 Fragen zu Arbeit, Energie und Erhaltung.",
+      "questions": [
+        {
+          "question": "A 30 N force pushes a box 2.0 m in the direction of the force. What work is done?",
+          "question_fr": "Une force de 30 N pousse une caisse sur 2,0 m dans sa direction. Quel travail est effectué ?",
+          "question_de": "Eine 30-N-Kraft schiebt eine Kiste 2,0 m in Kraftrichtung. Welche Arbeit wird verrichtet?",
+          "options": ["15 J", "60 J", "32 J", "90 J"],
+          "options_fr": ["15 J", "60 J", "32 J", "90 J"],
+          "options_de": ["15 J", "60 J", "32 J", "90 J"],
+          "correct": 1
+        },
+        {
+          "question": "A book is carried horizontally at constant height. The work done by the upward support force on the book is:",
+          "question_fr": "Un livre est porté horizontalement à hauteur constante. Le travail de la force de soutien vers le haut sur le livre est :",
+          "question_de": "Ein Buch wird horizontal auf konstanter Höhe getragen. Die Arbeit der nach oben gerichteten Stützkraft am Buch ist:",
+          "options": ["positive", "negative", "zero", "mgd"],
+          "options_fr": ["positif", "négatif", "nul", "mgd"],
+          "options_de": ["positiv", "negativ", "null", "mgd"],
+          "correct": 2
+        },
+        {
+          "question": "A 50 N push and 20 N friction act over 4 m. What is the net work and change in kinetic energy?",
+          "question_fr": "Une poussée de 50 N et un frottement de 20 N agissent sur 4 m. Quel est le travail net et la variation d'énergie cinétique ?",
+          "question_de": "50 N Schub und 20 N Reibung wirken über 4 m. Wie groß sind Gesamtarbeit und Änderung der kinetischen Energie?",
+          "options": ["120 J", "200 J", "280 J", "80 J"],
+          "options_fr": ["120 J", "200 J", "280 J", "80 J"],
+          "options_de": ["120 J", "200 J", "280 J", "80 J"],
+          "correct": 0
+        },
+        {
+          "question": "An object's speed doubles while its mass is unchanged. Its kinetic energy becomes:",
+          "question_fr": "La vitesse d'un objet double alors que sa masse ne change pas. Son énergie cinétique devient :",
+          "question_de": "Die Geschwindigkeit eines Objekts verdoppelt sich bei gleicher Masse. Seine kinetische Energie wird:",
+          "options": ["twice as large", "four times as large", "half as large", "eight times as large"],
+          "options_fr": ["deux fois plus grande", "quatre fois plus grande", "moitié moins grande", "huit fois plus grande"],
+          "options_de": ["doppelt so groß", "viermal so groß", "halb so groß", "achtmal so groß"],
+          "correct": 1
+        },
+        {
+          "question": "A 500 g object has 25 J of kinetic energy. What is its speed?",
+          "question_fr": "Un objet de 500 g possède 25 J d'énergie cinétique. Quelle est sa vitesse ?",
+          "question_de": "Ein 500-g-Objekt hat 25 J kinetische Energie. Wie schnell ist es?",
+          "options": ["10 m/s", "5.0 m/s", "50 m/s", "7.1 m/s"],
+          "options_fr": ["10 m/s", "5,0 m/s", "50 m/s", "7,1 m/s"],
+          "options_de": ["10 m/s", "5,0 m/s", "50 m/s", "7,1 m/s"],
+          "correct": 0
+        },
+        {
+          "question": "Two objects have equal kinetic energy. X has four times the mass of Y. X's speed is:",
+          "question_fr": "Deux objets ont la même énergie cinétique. X a quatre fois la masse de Y. La vitesse de X est :",
+          "question_de": "Zwei Objekte haben gleiche kinetische Energie. X hat die vierfache Masse von Y. Die Geschwindigkeit von X ist:",
+          "options": ["half Y's speed", "equal to Y's speed", "twice Y's speed", "four times Y's speed"],
+          "options_fr": ["la moitié de celle de Y", "égale à celle de Y", "le double de celle de Y", "le quadruple de celle de Y"],
+          "options_de": ["halb so groß wie die von Y", "gleich groß wie die von Y", "doppelt so groß wie die von Y", "viermal so groß wie die von Y"],
+          "correct": 0
+        },
+        {
+          "question": "An object falls from rest with negligible air resistance. Its impact speed depends on:",
+          "question_fr": "Un objet tombe du repos sans résistance de l'air notable. Sa vitesse d'impact dépend :",
+          "question_de": "Ein Objekt fällt aus der Ruhe ohne nennenswerten Luftwiderstand. Seine Aufprallgeschwindigkeit hängt ab von:",
+          "options": ["mass only", "height and g only", "mass and height", "shape and height"],
+          "options_fr": ["de la masse seulement", "de la hauteur et de g seulement", "de la masse et de la hauteur", "de la forme et de la hauteur"],
+          "options_de": ["nur der Masse", "nur der Höhe und g", "Masse und Höhe", "Form und Höhe"],
+          "correct": 1
+        },
+        {
+          "question": "A motor raises a 150 N load 2.0 m in 6.0 s. What is its useful power?",
+          "question_fr": "Un moteur monte une charge de 150 N sur 2,0 m en 6,0 s. Quelle est sa puissance utile ?",
+          "question_de": "Ein Motor hebt eine 150-N-Last in 6,0 s um 2,0 m. Wie groß ist seine Nutzleistung?",
+          "options": ["25 W", "50 W", "300 W", "1800 W"],
+          "options_fr": ["25 W", "50 W", "300 W", "1800 W"],
+          "options_de": ["25 W", "50 W", "300 W", "1800 W"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "5. Traps to avoid and equations",
+      "heading_fr": "5. Pièges à éviter et formules",
+      "heading_de": "5. Typische Fallen und Formeln",
+      "content": "<ul><li>Holding an object still or a perpendicular force → <b>zero work</b>.</li><li>GPE uses <b>vertical height</b>, not ramp length.</li><li>Double the speed → <b>4×</b> the kinetic energy and 4× the braking distance.</li><li>Free fall: <b>mass cancels</b>, v = √(2gh).</li><li>Dissipated energy became internal energy — the total is conserved.</li><li>Efficiency: use the decimal (0.75) when rearranging.</li></ul><br><b>Equations:</b> W = Fd · W = Fd cos θ · W_net = ΔE_k · ΔE_p = mgΔh · E_k = ½mv² · v = √(2gh) · P = W/t · η = E_useful/E_input.",
+      "content_fr": "<ul><li>Tenir un objet immobile ou une force perpendiculaire → <b>travail nul</b>.</li><li>L'énergie potentielle utilise la <b>hauteur verticale</b>, pas la longueur de la rampe.</li><li>Vitesse doublée → énergie cinétique <b>×4</b> et distance de freinage ×4.</li><li>Chute libre : <b>la masse s'annule</b>, v = √(2gh).</li><li>L'énergie dissipée est devenue énergie interne — le total est conservé.</li><li>Rendement : utilise la forme décimale (0,75) pour réarranger.</li></ul><br><b>Formules :</b> W = Fd · W = Fd cos θ · W_net = ΔE_k · ΔE_p = mgΔh · E_k = ½mv² · v = √(2gh) · P = W/t · η = E_utile/E_entrée.",
+      "content_de": "<ul><li>Etwas still halten oder eine senkrechte Kraft → <b>null Arbeit</b>.</li><li>Potenzielle Energie nutzt die <b>vertikale Höhe</b>, nicht die Rampenlänge.</li><li>Doppelte Geschwindigkeit → <b>4×</b> kinetische Energie und 4× Bremsweg.</li><li>Freier Fall: <b>die Masse kürzt sich</b>, v = √(2gh).</li><li>Verlustenergie wurde zu innerer Energie — die Summe bleibt erhalten.</li><li>Wirkungsgrad: beim Umstellen die Dezimalform (0,75) nutzen.</li></ul><br><b>Formeln:</b> W = Fd · W = Fd cos θ · W_net = ΔE_k · ΔE_p = mgΔh · E_k = ½mv² · v = √(2gh) · P = W/t · η = E_nutz/E_aufwand."
+    }
+  ]
+}
