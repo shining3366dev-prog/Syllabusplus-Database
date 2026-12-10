@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Worked example: kinetic energy of a ball">
+  <title>Worked example: kinetic energy of a ball</title>
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <rect x="12" y="12" width="696" height="256" rx="16" fill="#ffffff" stroke="#e7e4dd"/>
+  <rect x="26" y="26" width="238" height="228" rx="12" fill="#f3f1ec"/>
+  <circle cx="120" cy="150" r="30" fill="#9a7b4f"/>
+  <path d="M160 150 H214 L206 143 L214 150 L206 157 Z" fill="#5a7689"/>
+  <text x="182" y="136" font-size="15" font-weight="600" fill="#5a7689">v</text>
+  <text x="82" y="208" font-size="13" fill="#6e6e73">m = 200 g = 0.200 kg</text>
+  <text x="290" y="52" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="giv">GIVEN</text>
+  <text x="290" y="78" font-size="15" fill="#161513">m = 200 g = 0.200 kg</text>
+  <text x="290" y="98" font-size="15" fill="#161513">v = 15 m/s</text>
+  <text x="290" y="132" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="formula">FORMULA</text>
+  <text x="290" y="158" font-size="18" fill="#5a7689">Eₖ = ½ × m × v²</text>
+  <text x="290" y="200" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="subs">SUBSTITUTION</text>
+  <text x="290" y="224" font-size="15" fill="#161513">Eₖ = ½ × 0.200 × 15²</text>
+  <text x="290" y="252" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="ans">ANSWER</text>
+  <text x="396" y="254" font-size="20" font-weight="700" fill="#9a7b4f">Eₖ = 22.5 J</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Worked example: mixing hot and cold water">
+  <title>Worked example: mixing hot and cold water</title>
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <rect x="12" y="12" width="696" height="256" rx="16" fill="#ffffff" stroke="#e7e4dd"/>
+  <rect x="26" y="26" width="238" height="228" rx="12" fill="#f3f1ec"/>
+  <path d="M60 96 H112 L106 180 H66 Z" fill="none" stroke="#161513" stroke-width="3"/>
+  <path d="M72 128 H100 V168 H72 Z" fill="#b0463c" opacity="0.6"/>
+  <text x="68" y="202" font-size="13" fill="#b0463c">2 kg · 80 °C</text>
+  <path d="M160 96 H212 L206 180 H166 Z" fill="none" stroke="#161513" stroke-width="3"/>
+  <path d="M172 128 H200 V168 H172 Z" fill="#5a8ac6" opacity="0.6"/>
+  <text x="162" y="202" font-size="13" fill="#5a7689">3 kg · 20 °C</text>
+  <path d="M114 140 H160 L154 134 L160 140 L154 146 Z" fill="#161513"/>
+  <path d="M212 140 H228 L223 135 L228 140 L223 145 Z" fill="#161513"/>
+  <text x="156" y="238" font-size="13" fill="#6e6e73">T = ?</text>
+  <text x="290" y="52" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="giv">GIVEN</text>
+  <text x="290" y="78" font-size="15" fill="#161513">m₁ = 2 kg at 80 °C</text>
+  <text x="290" y="98" font-size="15" fill="#161513">m₂ = 3 kg at 20 °C</text>
+  <text x="290" y="132" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="formula">FORMULA</text>
+  <text x="290" y="158" font-size="18" fill="#5a7689">m₁ × (T₁ − T) = m₂ × (T − T₂)</text>
+  <text x="290" y="200" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="subs">SUBSTITUTION</text>
+  <text x="290" y="224" font-size="15" fill="#161513">2(80 − T) = 3(T − 20) → 220 = 5T</text>
+  <text x="290" y="252" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="ans">ANSWER</text>
+  <text x="396" y="254" font-size="20" font-weight="700" fill="#9a7b4f">T = 44 °C</text>
+</svg>

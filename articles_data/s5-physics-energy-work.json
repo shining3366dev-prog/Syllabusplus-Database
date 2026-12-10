@@ -33,18 +33,66 @@
       "content_de": "Eine Kraft verrichtet Arbeit, wenn sich ihr Angriffspunkt mit einer Komponente in Kraftrichtung bewegt:<br><br>$W = Fd$<br><br>$W$ = Arbeit (J), $F$ = Kraft (N), $d$ = Weg in Kraftrichtung (m). Arbeit ist eine <b>skalare</b> Größe, deren Vorzeichen die Richtung des Energietransfers zeigt.<br><ul><li>Gleiche Richtung → <b>positive</b> Arbeit (20 N über 4,0 m leisten +80 J).</li><li>Entgegengesetzte Richtung → <b>negative</b> Arbeit (5,0 N Reibung über 4,0 m leisten −20 J am Objekt).</li><li>Senkrechte Kraft oder keine Verschiebung → <b>null</b> Arbeit (eine 150-N-Tasche still zu halten leistet 0 J an der Tasche).</li></ul><br><b>Mit Winkel:</b> $W = Fd\\cos\\theta$ — nur die parallele Komponente leistet Arbeit.<br><br><b>Gesamtarbeit = Änderung der kinetischen Energie:</b> Addiere jede Arbeit mit Vorzeichen. 40 N Schub und 10 N Reibung über 3,0 m ergeben $+120 - 30 = 90\\ \\mathrm{J} = \\Delta E_k$. Gleicht der Schub die Reibung aus, ist die Gesamtarbeit null und die Geschwindigkeit konstant — der Schub überträgt trotzdem Energie, die die Reibung zerstreut.",
       "diagram": "claude generated images/work-cases.svg",
       "labels": {
-        "title": { "en": "Work depends on the direction", "fr": "Le travail dépend de la direction", "de": "Arbeit hängt von der Richtung ab" },
-        "same": { "en": "Same direction", "fr": "Même direction", "de": "Gleiche Richtung" },
-        "opposite": { "en": "Opposite direction", "fr": "Direction opposée", "de": "Entgegengesetzte Richtung" },
-        "perp": { "en": "Perpendicular", "fr": "Perpendiculaire", "de": "Senkrecht" },
-        "deg0": { "en": "θ = 0°", "fr": "θ = 0°", "de": "θ = 0°" },
-        "deg180": { "en": "θ = 180°", "fr": "θ = 180°", "de": "θ = 180°" },
-        "deg90": { "en": "θ = 90°", "fr": "θ = 90°", "de": "θ = 90°" },
-        "legend_force": { "en": "Force", "fr": "Force", "de": "Kraft" },
-        "legend_disp": { "en": "Displacement", "fr": "Déplacement", "de": "Verschiebung" },
-        "plus": { "en": "+ W", "fr": "+ W", "de": "+ W" },
-        "minus": { "en": "- W", "fr": "- W", "de": "- W" },
-        "zero": { "en": "0 W", "fr": "0 W", "de": "0 W" }
+        "title": {
+          "en": "Work depends on the direction",
+          "fr": "Le travail dépend de la direction",
+          "de": "Arbeit hängt von der Richtung ab"
+        },
+        "same": {
+          "en": "Same direction",
+          "fr": "Même direction",
+          "de": "Gleiche Richtung"
+        },
+        "opposite": {
+          "en": "Opposite direction",
+          "fr": "Direction opposée",
+          "de": "Entgegengesetzte Richtung"
+        },
+        "perp": {
+          "en": "Perpendicular",
+          "fr": "Perpendiculaire",
+          "de": "Senkrecht"
+        },
+        "deg0": {
+          "en": "θ = 0°",
+          "fr": "θ = 0°",
+          "de": "θ = 0°"
+        },
+        "deg180": {
+          "en": "θ = 180°",
+          "fr": "θ = 180°",
+          "de": "θ = 180°"
+        },
+        "deg90": {
+          "en": "θ = 90°",
+          "fr": "θ = 90°",
+          "de": "θ = 90°"
+        },
+        "legend_force": {
+          "en": "Force",
+          "fr": "Force",
+          "de": "Kraft"
+        },
+        "legend_disp": {
+          "en": "Displacement",
+          "fr": "Déplacement",
+          "de": "Verschiebung"
+        },
+        "plus": {
+          "en": "+ W",
+          "fr": "+ W",
+          "de": "+ W"
+        },
+        "minus": {
+          "en": "- W",
+          "fr": "- W",
+          "de": "- W"
+        },
+        "zero": {
+          "en": "0 W",
+          "fr": "0 W",
+          "de": "0 W"
+        }
       }
     },
     {
@@ -54,33 +102,208 @@
       "heading_de": "Rechenbeispiel — Zug unter einem Winkel",
       "content": "A constant 20 N force pulls a box 4.0 m horizontally at 60° above the horizontal. $W = Fd\\cos\\theta = 20 \\times 4.0 \\times \\cos 60° = 20 \\times 4.0 \\times 0.5 = \\mathbf{40\\ \\mathrm{J}}$. The vertical component does zero work because there is no vertical displacement.",
       "content_fr": "Une force constante de 20 N tire une caisse sur 4,0 m à l'horizontale avec un angle de 60°. $W = Fd\\cos\\theta = 20 \\times 4{,}0 \\times \\cos 60° = 20 \\times 4{,}0 \\times 0{,}5 = \\mathbf{40\\ \\mathrm{J}}$. La composante verticale ne travaille pas car il n'y a pas de déplacement vertical.",
-      "content_de": "Eine konstante 20-N-Kraft zieht eine Kiste 4,0 m horizontal, 60° über der Horizontalen. $W = Fd\\cos\\theta = 20 \\times 4{,}0 \\times \\cos 60° = 20 \\times 4{,}0 \\times 0{,}5 = \\mathbf{40\\ \\mathrm{J}}$. Die vertikale Komponente leistet keine Arbeit, weil es keine vertikale Verschiebung gibt."
+      "content_de": "Eine konstante 20-N-Kraft zieht eine Kiste 4,0 m horizontal, 60° über der Horizontalen. $W = Fd\\cos\\theta = 20 \\times 4{,}0 \\times \\cos 60° = 20 \\times 4{,}0 \\times 0{,}5 = \\mathbf{40\\ \\mathrm{J}}$. Die vertikale Komponente leistet keine Arbeit, weil es keine vertikale Verschiebung gibt.",
+      "diagram": "claude generated images/ex-angle-pull.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
     },
     {
       "type": "text",
       "heading": "3. Gravitational potential energy and kinetic energy",
       "heading_fr": "3. Énergie potentielle gravitationnelle et énergie cinétique",
       "heading_de": "3. Potenzielle Energie und kinetische Energie",
-      "content": "<b>Change in GPE:</b> $\\Delta E_p = mg\\Delta h$, with $\\Delta h$ the <b>vertical</b> height change (a ramp's length only changes the force needed, not the GPE gained). Choose any convenient <b>reference level</b> and keep it — differences and predictions never depend on the choice.<br><br>✏️ <b>Worked example:</b> a 6.0 kg toolbox lifted from 0.40 m to 1.90 m: $\\Delta E_p = 6.0 \\times 9.8 \\times 1.50 = \\mathbf{88.2\\ \\mathrm{J}}$; the lifting force does +88.2 J, gravity −88.2 J, $\\Delta E_k = 0$.<br><br><b>Kinetic energy:</b> $E_k = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{\\dfrac{2E_k}{m}}$. Use kg and m/s.<br><ul><li>Double the mass → $E_k$ doubles (at fixed speed).</li><li>Double the speed → $E_k \\times 4$; triple → $\\times 9$.</li><li>Equal $E_k$ with 4× the mass → half the speed.</li></ul>✏️ A 200 g ball at 15 m/s: $E_k = \\tfrac{1}{2} \\times 0.200 \\times 15^2 = \\mathbf{22.5\\ \\mathrm{J}}$.",
-      "content_fr": "<b>Variation d'énergie potentielle :</b> $\\Delta E_p = mg\\Delta h$, avec $\\Delta h$ la variation de hauteur <b>verticale</b> (la longueur d'une rampe ne change que la force nécessaire, pas l'énergie gagnée). Choisis un <b>niveau de référence</b> pratique et garde-le — les différences et les prédictions n'en dépendent jamais.<br><br>✏️ <b>Exemple travaillé :</b> une caisse à outils de 6,0 kg montée de 0,40 m à 1,90 m : $\\Delta E_p = 6{,}0 \\times 9{,}8 \\times 1{,}50 = \\mathbf{88{,}2\\ \\mathrm{J}}$ ; la force de levage fait +88,2 J, la gravité −88,2 J, $\\Delta E_k = 0$.<br><br><b>Énergie cinétique :</b> $E_k = \\tfrac{1}{2}mv^2$, donc $v = \\sqrt{\\dfrac{2E_k}{m}}$. Utilise kg et m/s.<br><ul><li>Masse doublée → $E_k$ double (à vitesse fixe).</li><li>Vitesse doublée → $E_k \\times 4$ ; triplée → $\\times 9$.</li><li>$E_k$ égale avec 4× la masse → moitié de la vitesse.</li></ul>✏️ Une balle de 200 g à 15 m/s : $E_k = \\tfrac{1}{2} \\times 0{,}200 \\times 15^2 = \\mathbf{22{,}5\\ \\mathrm{J}}$.",
-      "content_de": "<b>Änderung der potenziellen Energie:</b> $\\Delta E_p = mg\\Delta h$, mit $\\Delta h$ als <b>vertikaler</b> Höhenänderung (die Rampenlänge ändert nur die nötige Kraft, nicht den Energiegewinn). Wähle ein praktisches <b>Bezugsniveau</b> und bleibe dabei — Differenzen und Vorhersagen hängen nie von der Wahl ab.<br><br>✏️ <b>Rechenbeispiel:</b> 6,0-kg-Werkzeugkasten von 0,40 m auf 1,90 m: $\\Delta E_p = 6{,}0 \\times 9{,}8 \\times 1{,}50 = \\mathbf{88{,}2\\ \\mathrm{J}}$; die Hebekraft leistet +88,2 J, die Schwerkraft −88,2 J, $\\Delta E_k = 0$.<br><br><b>Kinetische Energie:</b> $E_k = \\tfrac{1}{2}mv^2$, also $v = \\sqrt{\\dfrac{2E_k}{m}}$. Nutze kg und m/s.<br><ul><li>Doppelte Masse → doppeltes $E_k$ (bei gleicher Geschwindigkeit).</li><li>Doppelte Geschwindigkeit → $E_k \\times 4$; dreifache → $\\times 9$.</li><li>Gleiches $E_k$ mit 4× Masse → halbe Geschwindigkeit.</li></ul>✏️ Ein 200-g-Ball bei 15 m/s: $E_k = \\tfrac{1}{2} \\times 0{,}200 \\times 15^2 = \\mathbf{22{,}5\\ \\mathrm{J}}$."
+      "content": "<b>Change in GPE:</b> $\\Delta E_p = mg\\Delta h$, with $\\Delta h$ the <b>vertical</b> height change (a ramp's length only changes the force needed, not the GPE gained). Choose any convenient <b>reference level</b> and keep it — differences and predictions never depend on the choice.<br><br><b>Kinetic energy:</b> $E_k = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{\\dfrac{2E_k}{m}}$. Use kg and m/s.<br><ul><li>Double the mass → $E_k$ doubles (at fixed speed).</li><li>Double the speed → $E_k \\times 4$; triple → $\\times 9$.</li><li>Equal $E_k$ with 4× the mass → half the speed.</li></ul><br>▶️ The two worked-example cards below show the full calculations.",
+      "content_fr": "<b>Variation d'énergie potentielle :</b> $\\Delta E_p = mg\\Delta h$, avec $\\Delta h$ la variation de hauteur <b>verticale</b> (la longueur d'une rampe ne change que la force nécessaire, pas l'énergie gagnée). Choisis un <b>niveau de référence</b> pratique et garde-le — les différences et les prédictions n'en dépendent jamais.<br><br><b>Énergie cinétique :</b> $E_k = \\tfrac{1}{2}mv^2$, donc $v = \\sqrt{\\dfrac{2E_k}{m}}$. Utilise kg et m/s.<br><ul><li>Masse doublée → $E_k$ double (à vitesse fixe).</li><li>Vitesse doublée → $E_k \\times 4$ ; triplée → $\\times 9$.</li><li>$E_k$ égale avec 4× la masse → moitié de la vitesse.</li></ul><br>▶️ Les deux cartes d'exemple ci-dessous montrent les calculs complets.",
+      "content_de": "<b>Änderung der potenziellen Energie:</b> $\\Delta E_p = mg\\Delta h$, mit $\\Delta h$ als <b>vertikaler</b> Höhenänderung (die Rampenlänge ändert nur die nötige Kraft, nicht den Energiegewinn). Wähle ein praktisches <b>Bezugsniveau</b> und bleibe dabei — Differenzen und Vorhersagen hängen nie von der Wahl ab.<br><br><b>Kinetische Energie:</b> $E_k = \\tfrac{1}{2}mv^2$, also $v = \\sqrt{\\dfrac{2E_k}{m}}$. Nutze kg und m/s.<br><ul><li>Doppelte Masse → doppeltes $E_k$ (bei gleicher Geschwindigkeit).</li><li>Doppelte Geschwindigkeit → $E_k \\times 4$; dreifache → $\\times 9$.</li><li>Gleiches $E_k$ mit 4× Masse → halbe Geschwindigkeit.</li></ul><br>▶️ Die beiden Beispielkarten unten zeigen die vollständigen Rechnungen."
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — lifting a toolbox",
+      "heading_fr": "Exemple travaillé — monter une caisse à outils",
+      "heading_de": "Rechenbeispiel — Werkzeugkasten heben",
+      "content": "Calculate the GPE gained by a 6.0 kg toolbox lifted from 0.40 m to 1.90 m.",
+      "content_fr": "Calcule l’énergie potentielle gagnée par une caisse à outils de 6,0 kg montée de 0,40 m à 1,90 m.",
+      "content_de": "Berechne die gewonnene potenzielle Energie eines 6,0-kg-Werkzeugkastens von 0,40 m auf 1,90 m.",
+      "diagram": "claude generated images/ex-toolbox.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — kinetic energy of a ball",
+      "heading_fr": "Exemple travaillé — énergie cinétique d’une balle",
+      "heading_de": "Rechenbeispiel — kinetische Energie eines Balls",
+      "content": "Calculate the kinetic energy of a 200 g ball moving at 15 m/s.",
+      "content_fr": "Calcule l’énergie cinétique d’une balle de 200 g qui se déplace à 15 m/s.",
+      "content_de": "Berechne die kinetische Energie eines 200-g-Balls bei 15 m/s.",
+      "diagram": "claude generated images/ex-ball-ke.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
     },
     {
       "type": "text",
       "heading": "4. Conservation of energy and dissipation",
       "heading_fr": "4. Conservation de l'énergie et dissipation",
       "heading_de": "4. Energieerhaltung und Verlustenergie",
-      "content": "Mechanical energy is the sum of kinetic and gravitational potential energy: $E = E_k + E_p$. Energy is never created or destroyed. When gravity is the only force doing work:<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>Free fall from rest gives $mgh = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2gh}$ — the mass cancels.<br><br><b>Pendulum positions:</b> at the highest point $E_k = 0$ and $E_p$ is maximum; at the lowest point $E_k$ is maximum and $E_p$ minimum; in between, both exist. To find an intermediate position: 1) find the vertical height above the lowest point, 2) calculate $E_p = mgh$, 3) subtract it from the total mechanical energy to get $E_k$. Only the <b>vertical height</b> matters — not the curved path.<br><br>With friction or air resistance, some mechanical energy becomes <b>internal energy</b>: a ball rebounds lower, a pendulum swing shrinks, a dropped object lands slower. The \"missing\" energy is never destroyed — include the surroundings and the total is conserved.<br><br>✏️ A 900 kg car at 20 m/s with a 4000 N braking force: $E_k = 180\\ \\mathrm{kJ}$ → stopping distance $= 180\\,000/4000 = \\mathbf{45\\ \\mathrm{m}}$. At 40 m/s the energy is ×4, so the distance is ×4 = <b>180 m</b>.<br><br><b>Power:</b> $P = W/t = \\Delta E/t$ (1 W = 1 J/s). <b>Efficiency:</b> useful output ÷ total input × 100%. ✏️ A motor lifts 150 N through 3.0 m in 6.0 s using 600 J: useful power = 75 W, efficiency = 75%.",
-      "content_fr": "L'énergie mécanique est la somme des énergies cinétique et potentielle : $E = E_k + E_p$. L'énergie ne se crée ni ne se détruit. Quand la gravité est la seule force qui travaille :<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>La chute libre depuis le repos donne $mgh = \\tfrac{1}{2}mv^2$, donc $v = \\sqrt{2gh}$ — la masse s'annule.<br><br><b>Positions du pendule :</b> au point le plus haut, $E_k = 0$ et $E_p$ est maximale ; au point le plus bas, $E_k$ est maximale et $E_p$ minimale ; entre les deux, les deux existent. Pour une position intermédiaire : 1) trouve la hauteur verticale au-dessus du point le plus bas, 2) calcule $E_p = mgh$, 3) soustrais-la de l'énergie mécanique totale pour obtenir $E_k$. Seule la <b>hauteur verticale</b> compte — pas le chemin courbe.<br><br>Avec frottement ou résistance de l'air, une partie de l'énergie mécanique devient <b>énergie interne</b> : la balle rebondit plus bas, l'oscillation du pendule diminue, l'objet tombe moins vite. L'énergie « perdue » n'est jamais détruite — inclus l'environnement et le total est conservé.<br><br>✏️ Une voiture de 900 kg à 20 m/s avec une force de freinage de 4000 N : $E_k = 180\\ \\mathrm{kJ}$ → distance d'arrêt $= 180\\,000/4000 = \\mathbf{45\\ \\mathrm{m}}$. À 40 m/s l'énergie est ×4, donc la distance est ×4 = <b>180 m</b>.<br><br><b>Puissance :</b> $P = W/t = \\Delta E/t$ (1 W = 1 J/s). <b>Rendement :</b> sortie utile ÷ entrée totale × 100 %. ✏️ Un moteur monte 150 N sur 3,0 m en 6,0 s avec 600 J : puissance utile = 75 W, rendement = 75 %.",
-      "content_de": "Die mechanische Energie ist die Summe aus kinetischer und potenzieller Energie: $E = E_k + E_p$. Energie wird weder erzeugt noch zerstört. Wenn nur die Schwerkraft Arbeit verrichtet:<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>Freier Fall aus der Ruhe: $mgh = \\tfrac{1}{2}mv^2$, also $v = \\sqrt{2gh}$ — die Masse kürzt sich heraus.<br><br><b>Pendelpositionen:</b> am höchsten Punkt ist $E_k = 0$ und $E_p$ maximal; am tiefsten Punkt ist $E_k$ maximal und $E_p$ minimal; dazwischen existieren beide. Für eine Zwischenposition: 1) vertikale Höhe über dem tiefsten Punkt bestimmen, 2) $E_p = mgh$ berechnen, 3) sie von der gesamten mechanischen Energie abziehen, um $E_k$ zu erhalten. Nur die <b>vertikale Höhe</b> zählt — nicht der gekrümmte Weg.<br><br>Mit Reibung oder Luftwiderstand wird ein Teil der mechanischen Energie zu <b>innerer Energie</b>: Der Ball springt niedriger zurück, die Pendelschwingung schrumpft, der fallende Gegenstand landet langsamer. Die „fehlende\" Energie ist nie zerstört — beziehe die Umgebung ein und die Summe bleibt erhalten.<br><br>✏️ Ein 900-kg-Auto bei 20 m/s mit 4000 N Bremskraft: $E_k = 180\\ \\mathrm{kJ}$ → Bremsweg $= 180\\,000/4000 = \\mathbf{45\\ \\mathrm{m}}$. Bei 40 m/s ist die Energie ×4, also der Weg ×4 = <b>180 m</b>.<br><br><b>Leistung:</b> $P = W/t = \\Delta E/t$ (1 W = 1 J/s). <b>Wirkungsgrad:</b> Nutzleistung ÷ Gesamteinsatz × 100 %. ✏️ Ein Motor hebt 150 N in 6,0 s um 3,0 m bei 600 J: Nutzleistung = 75 W, Wirkungsgrad = 75 %.",
+      "content": "Mechanical energy is the sum of kinetic and gravitational potential energy: $E = E_k + E_p$. Energy is never created or destroyed. When gravity is the only force doing work:<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>Free fall from rest gives $mgh = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2gh}$ — the mass cancels.<br><br><b>Pendulum positions:</b> at the highest point $E_k = 0$ and $E_p$ is maximum; at the lowest point $E_k$ is maximum and $E_p$ minimum; in between, both exist. To find an intermediate position: 1) find the vertical height above the lowest point, 2) calculate $E_p = mgh$, 3) subtract it from the total mechanical energy to get $E_k$. Only the <b>vertical height</b> matters — not the curved path.<br><br>With friction or air resistance, some mechanical energy becomes <b>internal energy</b>: a ball rebounds lower, a pendulum swing shrinks, a dropped object lands slower. The \"missing\" energy is never destroyed — include the surroundings and the total is conserved<br><br>▶️ The cards below walk through a braking car and a lifting motor.",
+      "content_fr": "L'énergie mécanique est la somme des énergies cinétique et potentielle : $E = E_k + E_p$. L'énergie ne se crée ni ne se détruit. Quand la gravité est la seule force qui travaille :<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>La chute libre depuis le repos donne $mgh = \\tfrac{1}{2}mv^2$, donc $v = \\sqrt{2gh}$ — la masse s'annule.<br><br><b>Positions du pendule :</b> au point le plus haut, $E_k = 0$ et $E_p$ est maximale ; au point le plus bas, $E_k$ est maximale et $E_p$ minimale ; entre les deux, les deux existent. Pour une position intermédiaire : 1) trouve la hauteur verticale au-dessus du point le plus bas, 2) calcule $E_p = mgh$, 3) soustrais-la de l'énergie mécanique totale pour obtenir $E_k$. Seule la <b>hauteur verticale</b> compte — pas le chemin courbe.<br><br>Avec frottement ou résistance de l'air, une partie de l'énergie mécanique devient <b>énergie interne</b> : la balle rebondit plus bas, l'oscillation du pendule diminue, l'objet tombe moins vite. L'énergie « perdue » n'est jamais détruite — inclus l'environnement et le total est conservé<br><br>▶️ Les cartes ci-dessous détaillent une voiture qui freine et un moteur de levage.",
+      "content_de": "Die mechanische Energie ist die Summe aus kinetischer und potenzieller Energie: $E = E_k + E_p$. Energie wird weder erzeugt noch zerstört. Wenn nur die Schwerkraft Arbeit verrichtet:<br><br>$E_{k,1} + E_{p,1} = E_{k,2} + E_{p,2}$<br><br>Freier Fall aus der Ruhe: $mgh = \\tfrac{1}{2}mv^2$, also $v = \\sqrt{2gh}$ — die Masse kürzt sich heraus.<br><br><b>Pendelpositionen:</b> am höchsten Punkt ist $E_k = 0$ und $E_p$ maximal; am tiefsten Punkt ist $E_k$ maximal und $E_p$ minimal; dazwischen existieren beide. Für eine Zwischenposition: 1) vertikale Höhe über dem tiefsten Punkt bestimmen, 2) $E_p = mgh$ berechnen, 3) sie von der gesamten mechanischen Energie abziehen, um $E_k$ zu erhalten. Nur die <b>vertikale Höhe</b> zählt — nicht der gekrümmte Weg.<br><br>Mit Reibung oder Luftwiderstand wird ein Teil der mechanischen Energie zu <b>innerer Energie</b>: Der Ball springt niedriger zurück, die Pendelschwingung schrumpft, der fallende Gegenstand landet langsamer. Die „fehlende\" Energie ist nie zerstört — beziehe die Umgebung ein und die Summe bleibt erhalten<br><br>▶️ Die Karten unten zeigen ein bremsendes Auto und einen Hubmotor.",
       "diagram": "claude generated images/energy-exchange.svg",
       "labels": {
-        "title": { "en": "A pendulum exchanges GPE and kinetic energy", "fr": "Un pendule échange énergie potentielle et cinétique", "de": "Ein Pendel tauscht potenzielle und kinetische Energie" },
-        "high1": { "en": "E_k = 0", "fr": "E_k = 0", "de": "E_k = 0" },
-        "high2": { "en": "E_p = max", "fr": "E_p = max", "de": "E_p = max" },
-        "low": { "en": "E_k = max · E_p = min", "fr": "E_k = max · E_p = min", "de": "E_k = max · E_p = min" },
-        "exchange": { "en": "Energy shifts between", "fr": "L'énergie passe d'un réservoir", "de": "Die Energie wechselt zwischen" },
-        "exchange2": { "en": "the two stores as it swings", "fr": "à l'autre pendant l'oscillation", "de": "den beiden Speichern beim Schwingen" }
+        "title": {
+          "en": "A pendulum exchanges GPE and kinetic energy",
+          "fr": "Un pendule échange énergie potentielle et cinétique",
+          "de": "Ein Pendel tauscht potenzielle und kinetische Energie"
+        },
+        "high1": {
+          "en": "E_k = 0",
+          "fr": "E_k = 0",
+          "de": "E_k = 0"
+        },
+        "high2": {
+          "en": "E_p = max",
+          "fr": "E_p = max",
+          "de": "E_p = max"
+        },
+        "low": {
+          "en": "E_k = max · E_p = min",
+          "fr": "E_k = max · E_p = min",
+          "de": "E_k = max · E_p = min"
+        },
+        "exchange": {
+          "en": "Energy shifts between",
+          "fr": "L'énergie passe d'un réservoir",
+          "de": "Die Energie wechselt zwischen"
+        },
+        "exchange2": {
+          "en": "the two stores as it swings",
+          "fr": "à l'autre pendant l'oscillation",
+          "de": "den beiden Speichern beim Schwingen"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — braking a car",
+      "heading_fr": "Exemple travaillé — freiner une voiture",
+      "heading_de": "Rechenbeispiel — ein Auto bremsen",
+      "content": "Calculate the stopping distance of a 900 kg car at 20 m/s with a 4000 N braking force.",
+      "content_fr": "Calcule la distance d’arrêt d’une voiture de 900 kg à 20 m/s avec une force de freinage de 4000 N.",
+      "content_de": "Berechne den Bremsweg eines 900-kg-Autos bei 20 m/s mit 4000 N Bremskraft.",
+      "diagram": "claude generated images/ex-braking.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — a lifting motor",
+      "heading_fr": "Exemple travaillé — un moteur de levage",
+      "heading_de": "Rechenbeispiel — ein Hubmotor",
+      "content": "Find the useful power and efficiency of a motor that lifts 150 N through 3.0 m in 6.0 s using 600 J.",
+      "content_fr": "Trouve la puissance utile et le rendement d’un moteur qui monte 150 N sur 3,0 m en 6,0 s avec 600 J.",
+      "content_de": "Bestimme Nutzleistung und Wirkungsgrad eines Motors, der 150 N in 6,0 s um 3,0 m hebt und 600 J nutzt.",
+      "diagram": "claude generated images/ex-motor.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
       }
     },
     {
@@ -95,14 +318,46 @@
       "description_fr": "Lâche la balle et regarde la barre d'énergie se partager entre E_p, E_k et l'énergie dissipée. Change la hauteur et la masse, et active la résistance de l'air pour voir le rebond diminuer.",
       "description_de": "Lass den Ball fallen und beobachte, wie sich der Energiebalken zwischen E_p, E_k und Verlustenergie aufteilt. Ändere Höhe und Masse und schalte den Luftwiderstand ein, um den kleineren Rückprall zu sehen.",
       "labels": {
-        "drop": { "en": "Drop", "fr": "Lâcher", "de": "Fallen lassen" },
-        "reset": { "en": "Reset", "fr": "Réinitialiser", "de": "Zurücksetzen" },
-        "height": { "en": "Initial height", "fr": "Hauteur initiale", "de": "Starthöhe" },
-        "mass": { "en": "Mass", "fr": "Masse", "de": "Masse" },
-        "airres": { "en": "Air resistance", "fr": "Résistance de l'air", "de": "Luftwiderstand" },
-        "maxspeed": { "en": "Maximum speed", "fr": "Vitesse maximale", "de": "Höchstgeschwindigkeit" },
-        "predicted": { "en": "Ideal prediction", "fr": "Prédiction idéale", "de": "Ideale Vorhersage" },
-        "speed": { "en": "Speed", "fr": "Vitesse", "de": "Geschwindigkeit" }
+        "drop": {
+          "en": "Drop",
+          "fr": "Lâcher",
+          "de": "Fallen lassen"
+        },
+        "reset": {
+          "en": "Reset",
+          "fr": "Réinitialiser",
+          "de": "Zurücksetzen"
+        },
+        "height": {
+          "en": "Initial height",
+          "fr": "Hauteur initiale",
+          "de": "Starthöhe"
+        },
+        "mass": {
+          "en": "Mass",
+          "fr": "Masse",
+          "de": "Masse"
+        },
+        "airres": {
+          "en": "Air resistance",
+          "fr": "Résistance de l'air",
+          "de": "Luftwiderstand"
+        },
+        "maxspeed": {
+          "en": "Maximum speed",
+          "fr": "Vitesse maximale",
+          "de": "Höchstgeschwindigkeit"
+        },
+        "predicted": {
+          "en": "Ideal prediction",
+          "fr": "Prédiction idéale",
+          "de": "Ideale Vorhersage"
+        },
+        "speed": {
+          "en": "Speed",
+          "fr": "Vitesse",
+          "de": "Geschwindigkeit"
+        }
       },
       "codeLines": [
         "var g=9.8,w=640,h=360,scale=8,ground=h-64;",
@@ -152,12 +407,36 @@
       "description_fr": "Fais osciller la masse et regarde la barre d'énergie passer entre E_p et E_k. Change l'angle de départ et la masse, et ajoute la résistance de l'air pour voir l'oscillation diminuer.",
       "description_de": "Lass den Pendelkörper schwingen und beobachte, wie der Energiebalken zwischen E_p und E_k wechselt. Ändere Startwinkel und Masse und füge Luftwiderstand hinzu, um die kleinere Schwingung zu sehen.",
       "labels": {
-        "start": { "en": "Swing", "fr": "Osciller", "de": "Schwingen" },
-        "reset": { "en": "Reset", "fr": "Réinitialiser", "de": "Zurücksetzen" },
-        "angle": { "en": "Starting angle", "fr": "Angle de départ", "de": "Startwinkel" },
-        "mass": { "en": "Mass", "fr": "Masse", "de": "Masse" },
-        "airres": { "en": "Air resistance", "fr": "Résistance de l'air", "de": "Luftwiderstand" },
-        "speed": { "en": "Bob speed", "fr": "Vitesse de la masse", "de": "Geschwindigkeit des Pendelkörpers" }
+        "start": {
+          "en": "Swing",
+          "fr": "Osciller",
+          "de": "Schwingen"
+        },
+        "reset": {
+          "en": "Reset",
+          "fr": "Réinitialiser",
+          "de": "Zurücksetzen"
+        },
+        "angle": {
+          "en": "Starting angle",
+          "fr": "Angle de départ",
+          "de": "Startwinkel"
+        },
+        "mass": {
+          "en": "Mass",
+          "fr": "Masse",
+          "de": "Masse"
+        },
+        "airres": {
+          "en": "Air resistance",
+          "fr": "Résistance de l'air",
+          "de": "Luftwiderstand"
+        },
+        "speed": {
+          "en": "Bob speed",
+          "fr": "Vitesse de la masse",
+          "de": "Geschwindigkeit des Pendelkörpers"
+        }
       },
       "codeLines": [
         "var g=9.8,L=2,w=640,h=360,cx=210,cy=60,pivotLen=240;",
@@ -219,72 +498,192 @@
           "question": "A 30 N force pushes a box 2.0 m in the direction of the force. What work is done?",
           "question_fr": "Une force de 30 N pousse une caisse sur 2,0 m dans sa direction. Quel travail est effectué ?",
           "question_de": "Eine 30-N-Kraft schiebt eine Kiste 2,0 m in Kraftrichtung. Welche Arbeit wird verrichtet?",
-          "options": ["15 J", "60 J", "32 J", "90 J"],
-          "options_fr": ["15 J", "60 J", "32 J", "90 J"],
-          "options_de": ["15 J", "60 J", "32 J", "90 J"],
+          "options": [
+            "15 J",
+            "60 J",
+            "32 J",
+            "90 J"
+          ],
+          "options_fr": [
+            "15 J",
+            "60 J",
+            "32 J",
+            "90 J"
+          ],
+          "options_de": [
+            "15 J",
+            "60 J",
+            "32 J",
+            "90 J"
+          ],
           "correct": 1
         },
         {
           "question": "A book is carried horizontally at constant height. The work done by the upward support force on the book is:",
           "question_fr": "Un livre est porté horizontalement à hauteur constante. Le travail de la force de soutien vers le haut sur le livre est :",
           "question_de": "Ein Buch wird horizontal auf konstanter Höhe getragen. Die Arbeit der nach oben gerichteten Stützkraft am Buch ist:",
-          "options": ["positive", "negative", "zero", "mgd"],
-          "options_fr": ["positif", "négatif", "nul", "mgd"],
-          "options_de": ["positiv", "negativ", "null", "mgd"],
+          "options": [
+            "positive",
+            "negative",
+            "zero",
+            "mgd"
+          ],
+          "options_fr": [
+            "positif",
+            "négatif",
+            "nul",
+            "mgd"
+          ],
+          "options_de": [
+            "positiv",
+            "negativ",
+            "null",
+            "mgd"
+          ],
           "correct": 2
         },
         {
           "question": "A 50 N push and 20 N friction act over 4 m. What is the net work and change in kinetic energy?",
           "question_fr": "Une poussée de 50 N et un frottement de 20 N agissent sur 4 m. Quel est le travail net et la variation d'énergie cinétique ?",
           "question_de": "50 N Schub und 20 N Reibung wirken über 4 m. Wie groß sind Gesamtarbeit und Änderung der kinetischen Energie?",
-          "options": ["120 J", "200 J", "280 J", "80 J"],
-          "options_fr": ["120 J", "200 J", "280 J", "80 J"],
-          "options_de": ["120 J", "200 J", "280 J", "80 J"],
+          "options": [
+            "120 J",
+            "200 J",
+            "280 J",
+            "80 J"
+          ],
+          "options_fr": [
+            "120 J",
+            "200 J",
+            "280 J",
+            "80 J"
+          ],
+          "options_de": [
+            "120 J",
+            "200 J",
+            "280 J",
+            "80 J"
+          ],
           "correct": 0
         },
         {
           "question": "An object's speed doubles while its mass is unchanged. Its kinetic energy becomes:",
           "question_fr": "La vitesse d'un objet double alors que sa masse ne change pas. Son énergie cinétique devient :",
           "question_de": "Die Geschwindigkeit eines Objekts verdoppelt sich bei gleicher Masse. Seine kinetische Energie wird:",
-          "options": ["twice as large", "four times as large", "half as large", "eight times as large"],
-          "options_fr": ["deux fois plus grande", "quatre fois plus grande", "moitié moins grande", "huit fois plus grande"],
-          "options_de": ["doppelt so groß", "viermal so groß", "halb so groß", "achtmal so groß"],
+          "options": [
+            "twice as large",
+            "four times as large",
+            "half as large",
+            "eight times as large"
+          ],
+          "options_fr": [
+            "deux fois plus grande",
+            "quatre fois plus grande",
+            "moitié moins grande",
+            "huit fois plus grande"
+          ],
+          "options_de": [
+            "doppelt so groß",
+            "viermal so groß",
+            "halb so groß",
+            "achtmal so groß"
+          ],
           "correct": 1
         },
         {
           "question": "A 500 g object has 25 J of kinetic energy. What is its speed?",
           "question_fr": "Un objet de 500 g possède 25 J d'énergie cinétique. Quelle est sa vitesse ?",
           "question_de": "Ein 500-g-Objekt hat 25 J kinetische Energie. Wie schnell ist es?",
-          "options": ["10 m/s", "5.0 m/s", "50 m/s", "7.1 m/s"],
-          "options_fr": ["10 m/s", "5,0 m/s", "50 m/s", "7,1 m/s"],
-          "options_de": ["10 m/s", "5,0 m/s", "50 m/s", "7,1 m/s"],
+          "options": [
+            "10 m/s",
+            "5.0 m/s",
+            "50 m/s",
+            "7.1 m/s"
+          ],
+          "options_fr": [
+            "10 m/s",
+            "5,0 m/s",
+            "50 m/s",
+            "7,1 m/s"
+          ],
+          "options_de": [
+            "10 m/s",
+            "5,0 m/s",
+            "50 m/s",
+            "7,1 m/s"
+          ],
           "correct": 0
         },
         {
           "question": "Two objects have equal kinetic energy. X has four times the mass of Y. X's speed is:",
           "question_fr": "Deux objets ont la même énergie cinétique. X a quatre fois la masse de Y. La vitesse de X est :",
           "question_de": "Zwei Objekte haben gleiche kinetische Energie. X hat die vierfache Masse von Y. Die Geschwindigkeit von X ist:",
-          "options": ["half Y's speed", "equal to Y's speed", "twice Y's speed", "four times Y's speed"],
-          "options_fr": ["la moitié de celle de Y", "égale à celle de Y", "le double de celle de Y", "le quadruple de celle de Y"],
-          "options_de": ["halb so groß wie die von Y", "gleich groß wie die von Y", "doppelt so groß wie die von Y", "viermal so groß wie die von Y"],
+          "options": [
+            "half Y's speed",
+            "equal to Y's speed",
+            "twice Y's speed",
+            "four times Y's speed"
+          ],
+          "options_fr": [
+            "la moitié de celle de Y",
+            "égale à celle de Y",
+            "le double de celle de Y",
+            "le quadruple de celle de Y"
+          ],
+          "options_de": [
+            "halb so groß wie die von Y",
+            "gleich groß wie die von Y",
+            "doppelt so groß wie die von Y",
+            "viermal so groß wie die von Y"
+          ],
           "correct": 0
         },
         {
           "question": "An object falls from rest with negligible air resistance. Its impact speed depends on:",
           "question_fr": "Un objet tombe du repos sans résistance de l'air notable. Sa vitesse d'impact dépend :",
           "question_de": "Ein Objekt fällt aus der Ruhe ohne nennenswerten Luftwiderstand. Seine Aufprallgeschwindigkeit hängt ab von:",
-          "options": ["mass only", "height and g only", "mass and height", "shape and height"],
-          "options_fr": ["de la masse seulement", "de la hauteur et de g seulement", "de la masse et de la hauteur", "de la forme et de la hauteur"],
-          "options_de": ["nur der Masse", "nur der Höhe und g", "Masse und Höhe", "Form und Höhe"],
+          "options": [
+            "mass only",
+            "height and g only",
+            "mass and height",
+            "shape and height"
+          ],
+          "options_fr": [
+            "de la masse seulement",
+            "de la hauteur et de g seulement",
+            "de la masse et de la hauteur",
+            "de la forme et de la hauteur"
+          ],
+          "options_de": [
+            "nur der Masse",
+            "nur der Höhe und g",
+            "Masse und Höhe",
+            "Form und Höhe"
+          ],
           "correct": 1
         },
         {
           "question": "A motor raises a 150 N load 2.0 m in 6.0 s. What is its useful power?",
           "question_fr": "Un moteur monte une charge de 150 N sur 2,0 m en 6,0 s. Quelle est sa puissance utile ?",
           "question_de": "Ein Motor hebt eine 150-N-Last in 6,0 s um 2,0 m. Wie groß ist seine Nutzleistung?",
-          "options": ["25 W", "50 W", "300 W", "1800 W"],
-          "options_fr": ["25 W", "50 W", "300 W", "1800 W"],
-          "options_de": ["25 W", "50 W", "300 W", "1800 W"],
+          "options": [
+            "25 W",
+            "50 W",
+            "300 W",
+            "1800 W"
+          ],
+          "options_fr": [
+            "25 W",
+            "50 W",
+            "300 W",
+            "1800 W"
+          ],
+          "options_de": [
+            "25 W",
+            "50 W",
+            "300 W",
+            "1800 W"
+          ],
           "correct": 1
         }
       ]

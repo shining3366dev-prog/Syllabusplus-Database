@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Worked example: from cold ice to warm water">
+  <title>Worked example: from cold ice to warm water</title>
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <rect x="12" y="12" width="696" height="256" rx="16" fill="#ffffff" stroke="#e7e4dd"/>
+  <rect x="26" y="26" width="238" height="228" rx="12" fill="#f3f1ec"/>
+  <rect x="52" y="98" width="44" height="40" rx="6" fill="#5a8ac6"/>
+  <text x="70" y="122" font-size="12" fill="#fff">−10°</text>
+  <path d="M108 118 H136 L131 113 L136 118 L131 123 Z" fill="#b0463c"/>
+  <path d="M150 118 H178 L173 113 L178 118 L173 123 Z" fill="#6fc1e8"/>
+  <text x="148" y="108" font-size="12" fill="#6e6e73">0°</text>
+  <path d="M198 118 H226 L221 113 L226 118 L221 123 Z" fill="#6fc1e8"/>
+  <text x="196" y="108" font-size="12" fill="#6e6e73">20°</text>
+  <text x="58" y="182" font-size="13" fill="#6e6e73">1. warm ice → 2. melt → 3. warm water</text>
+  <text x="290" y="52" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="giv">GIVEN</text>
+  <text x="290" y="78" font-size="15" fill="#161513">m = 0.100 kg · ice at −10 °C → water at 20 °C</text>
+  <text x="290" y="132" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="formula">FORMULA</text>
+  <text x="290" y="158" font-size="18" fill="#5a7689">Q = m×c_ice×ΔT₁ + m×ℓ_f + m×c_water×ΔT₂</text>
+  <text x="290" y="200" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="subs">SUBSTITUTION</text>
+  <text x="290" y="224" font-size="15" fill="#161513">2100 J + 33 400 J + 8400 J</text>
+  <text x="290" y="252" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="ans">ANSWER</text>
+  <text x="396" y="254" font-size="20" font-weight="700" fill="#9a7b4f">Q = 43.9 kJ</text>
+</svg>

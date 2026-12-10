@@ -24,13 +24,41 @@
       "content_de": "<b>Feststoffe:</b> Teilchen dicht und (oft) geordnet, sie schwingen um feste mittlere Positionen — niemals bewegungslos. <b>Flüssigkeiten:</b> dicht, unregelmäßig, aneinander vorbeigleitend — festes Volumen, Gefäßform. <b>Gase:</b> weit voneinander entfernt, schnelle zufällige Bewegung — füllen den Behälter und lassen sich leicht zusammendrücken, weil viel <b>Raum zwischen den Teilchen</b> ist (die Teilchen schrumpfen nicht). <b>Brownsche Bewegung:</b> Ein sichtbares Rauchteilchen zittert, weil viele kleinere, unsichtbare Luftmoleküle ungleichmäßig dagegen stoßen.<br><br><b>Temperatur</b> = die <b>durchschnittliche</b> kinetische Energie der zufälligen Teilchenbewegung. <b>Innere Energie</b> = die <b>gesamte</b> mikroskopische kinetische + potenzielle Energie (eine größere Probe bei gleicher Temperatur hat mehr). <b>Wärme</b> = Energie, die wegen eines Temperaturunterschieds übertragen wird.<br><br><b>Kelvin:</b> $T_{\\mathrm{K}} = \\theta_{\\mathrm{C}} + 273{,}15$. Der absolute Nullpunkt ist $0\\ \\mathrm{K} = -273{,}15\\ °\\mathrm{C}$; man schreibt K ohne Gradzeichen. Ein <b>Temperaturunterschied</b> hat in °C und K denselben Zahlenwert — addiere 273,15 niemals zu einem $\\Delta T$. Beispiel: $25{,}00\\ °\\mathrm{C} = 298{,}15\\ \\mathrm{K}$; von 15 °C auf 50 °C sind 35 K.",
       "diagram": "claude generated images/states-of-matter.svg",
       "labels": {
-        "title": { "en": "Particles in solids, liquids and gases", "fr": "Les particules dans les solides, liquides et gaz", "de": "Teilchen in Feststoffen, Flüssigkeiten und Gasen" },
-        "solid": { "en": "Solid", "fr": "Solide", "de": "Feststoff" },
-        "liquid": { "en": "Liquid", "fr": "Liquide", "de": "Flüssigkeit" },
-        "gas": { "en": "Gas", "fr": "Gaz", "de": "Gas" },
-        "solid_desc": { "en": "Vibrate about fixed positions", "fr": "Vibrent autour de positions fixes", "de": "Schwingen um feste Positionen" },
-        "liquid_desc": { "en": "Slide past one another", "fr": "Glissent les unes sur les autres", "de": "Gleiten aneinander vorbei" },
-        "gas_desc": { "en": "Rapid random motion", "fr": "Mouvement rapide et aléatoire", "de": "Schnelle zufällige Bewegung" }
+        "title": {
+          "en": "Particles in solids, liquids and gases",
+          "fr": "Les particules dans les solides, liquides et gaz",
+          "de": "Teilchen in Feststoffen, Flüssigkeiten und Gasen"
+        },
+        "solid": {
+          "en": "Solid",
+          "fr": "Solide",
+          "de": "Feststoff"
+        },
+        "liquid": {
+          "en": "Liquid",
+          "fr": "Liquide",
+          "de": "Flüssigkeit"
+        },
+        "gas": {
+          "en": "Gas",
+          "fr": "Gaz",
+          "de": "Gas"
+        },
+        "solid_desc": {
+          "en": "Vibrate about fixed positions",
+          "fr": "Vibrent autour de positions fixes",
+          "de": "Schwingen um feste Positionen"
+        },
+        "liquid_desc": {
+          "en": "Slide past one another",
+          "fr": "Glissent les unes sur les autres",
+          "de": "Gleiten aneinander vorbei"
+        },
+        "gas_desc": {
+          "en": "Rapid random motion",
+          "fr": "Mouvement rapide et aléatoire",
+          "de": "Schnelle zufällige Bewegung"
+        }
       }
     },
     {
@@ -38,30 +66,230 @@
       "heading": "2. Specific heat capacity",
       "heading_fr": "2. Capacité thermique massique",
       "heading_de": "2. Spezifische Wärmekapazität",
-      "content": "Specific heat capacity $c$ is the energy needed to raise the temperature of <b>1 kg</b> of a substance by <b>1 K</b>. For water, $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. This means: 1 kg of water needs <b>4200 J</b> for +1 K; 2 kg needs <b>8400 J</b> for +1 K; 1 kg needs <b>8400 J</b> for +2 K.<br><br><b>Understanding the unit:</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — joules per kilogram per kelvin.<br><br><b>The equation:</b> $Q = mc\\,\\Delta T$, with $Q$ = energy (J), $m$ = mass (kg), $c$ = specific heat capacity, $\\Delta T$ = temperature change (K, or °C for a difference). For equal $m$ and $Q$, a <b>larger c</b> means a <b>smaller</b> temperature rise.<br><br><b>Why it works:</b> every kilogram needs $c$ joules per kelvin, so multiply by the number of kilograms ($m$) and by the number of kelvin ($\\Delta T$). The units cancel: $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>✏️ 0.250 kg of water from 20.0 °C to 60.0 °C: $Q = 0.250 \\times 4200 \\times 40.0 = \\mathbf{42.0\\ \\mathrm{kJ}}$.<br>✏️ A 500 g block receives 13.5 kJ and warms by 30 K: $c = \\dfrac{13\\,500}{0.500 \\times 30} = \\mathbf{900\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}}$.",
-      "content_fr": "La capacité thermique massique $c$ est l'énergie nécessaire pour élever la température de <b>1 kg</b> d'une substance de <b>1 K</b>. Pour l'eau, $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Cela signifie : 1 kg d'eau a besoin de <b>4200 J</b> pour +1 K ; 2 kg ont besoin de <b>8400 J</b> pour +1 K ; 1 kg a besoin de <b>8400 J</b> pour +2 K.<br><br><b>Comprendre l'unité :</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — joules par kilogramme par kelvin.<br><br><b>L'équation :</b> $Q = mc\\,\\Delta T$, avec $Q$ = énergie (J), $m$ = masse (kg), $c$ = capacité thermique massique, $\\Delta T$ = variation de température (K, ou °C pour une différence). Pour $m$ et $Q$ égaux, un <b>c plus grand</b> donne une élévation <b>plus petite</b>.<br><br><b>Pourquoi ça marche :</b> chaque kilogramme demande $c$ joules par kelvin, donc on multiplie par le nombre de kilogrammes ($m$) et par le nombre de kelvins ($\\Delta T$). Les unités s'annulent : $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>✏️ 0,250 kg d'eau de 20,0 °C à 60,0 °C : $Q = 0{,}250 \\times 4200 \\times 40{,}0 = \\mathbf{42{,}0\\ \\mathrm{kJ}}$.<br>✏️ Un bloc de 500 g reçoit 13,5 kJ et se réchauffe de 30 K : $c = \\dfrac{13\\,500}{0{,}500 \\times 30} = \\mathbf{900\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}}$.",
-      "content_de": "Die spezifische Wärmekapazität $c$ ist die Energie, die <b>1 kg</b> eines Stoffes um <b>1 K</b> erwärmt. Für Wasser: $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Das heißt: 1 kg Wasser braucht <b>4200 J</b> für +1 K; 2 kg brauchen <b>8400 J</b> für +1 K; 1 kg braucht <b>8400 J</b> für +2 K.<br><br><b>Die Einheit verstehen:</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — Joule pro Kilogramm pro Kelvin.<br><br><b>Die Gleichung:</b> $Q = mc\\,\\Delta T$, mit $Q$ = Energie (J), $m$ = Masse (kg), $c$ = spezifische Wärmekapazität, $\\Delta T$ = Temperaturänderung (K, bzw. °C bei einer Differenz). Bei gleichem $m$ und $Q$ gilt: <b>größeres c</b> → <b>kleinerer</b> Anstieg.<br><br><b>Warum es funktioniert:</b> Jedes Kilogramm braucht $c$ Joule pro Kelvin, also multipliziert man mit der Kilogrammzahl ($m$) und der Kelvinzahl ($\\Delta T$). Die Einheiten kürzen sich: $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>✏️ 0,250 kg Wasser von 20,0 °C auf 60,0 °C: $Q = 0{,}250 \\times 4200 \\times 40{,}0 = \\mathbf{42{,}0\\ \\mathrm{kJ}}$.<br>✏️ Ein 500-g-Block erhält 13,5 kJ und erwärmt sich um 30 K: $c = \\dfrac{13\\,500}{0{,}500 \\times 30} = \\mathbf{900\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}}$."
+      "content": "Specific heat capacity $c$ is the energy needed to raise the temperature of <b>1 kg</b> of a substance by <b>1 K</b>. For water, $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. This means: 1 kg of water needs <b>4200 J</b> for +1 K; 2 kg needs <b>8400 J</b> for +1 K; 1 kg needs <b>8400 J</b> for +2 K.<br><br><b>Understanding the unit:</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — joules per kilogram per kelvin.<br><br><b>The equation:</b> $Q = mc\\,\\Delta T$, with $Q$ = energy (J), $m$ = mass (kg), $c$ = specific heat capacity, $\\Delta T$ = temperature change (K, or °C for a difference). For equal $m$ and $Q$, a <b>larger c</b> means a <b>smaller</b> temperature rise.<br><br><b>Why it works:</b> every kilogram needs $c$ joules per kelvin, so multiply by the number of kilograms ($m$) and by the number of kelvin ($\\Delta T$). The units cancel: $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>▶️ The two cards below show these calculations step by step.",
+      "content_fr": "La capacité thermique massique $c$ est l'énergie nécessaire pour élever la température de <b>1 kg</b> d'une substance de <b>1 K</b>. Pour l'eau, $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Cela signifie : 1 kg d'eau a besoin de <b>4200 J</b> pour +1 K ; 2 kg ont besoin de <b>8400 J</b> pour +1 K ; 1 kg a besoin de <b>8400 J</b> pour +2 K.<br><br><b>Comprendre l'unité :</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — joules par kilogramme par kelvin.<br><br><b>L'équation :</b> $Q = mc\\,\\Delta T$, avec $Q$ = énergie (J), $m$ = masse (kg), $c$ = capacité thermique massique, $\\Delta T$ = variation de température (K, ou °C pour une différence). Pour $m$ et $Q$ égaux, un <b>c plus grand</b> donne une élévation <b>plus petite</b>.<br><br><b>Pourquoi ça marche :</b> chaque kilogramme demande $c$ joules par kelvin, donc on multiplie par le nombre de kilogrammes ($m$) et par le nombre de kelvins ($\\Delta T$). Les unités s'annulent : $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>▶️ Les deux cartes ci-dessous montrent ces calculs étape par étape.",
+      "content_de": "Die spezifische Wärmekapazität $c$ ist die Energie, die <b>1 kg</b> eines Stoffes um <b>1 K</b> erwärmt. Für Wasser: $c = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Das heißt: 1 kg Wasser braucht <b>4200 J</b> für +1 K; 2 kg brauchen <b>8400 J</b> für +1 K; 1 kg braucht <b>8400 J</b> für +2 K.<br><br><b>Die Einheit verstehen:</b> $\\mathrm{J\\,kg^{-1}\\,K^{-1}} = \\dfrac{\\mathrm{J}}{\\mathrm{kg \\cdot K}}$ — Joule pro Kilogramm pro Kelvin.<br><br><b>Die Gleichung:</b> $Q = mc\\,\\Delta T$, mit $Q$ = Energie (J), $m$ = Masse (kg), $c$ = spezifische Wärmekapazität, $\\Delta T$ = Temperaturänderung (K, bzw. °C bei einer Differenz). Bei gleichem $m$ und $Q$ gilt: <b>größeres c</b> → <b>kleinerer</b> Anstieg.<br><br><b>Warum es funktioniert:</b> Jedes Kilogramm braucht $c$ Joule pro Kelvin, also multipliziert man mit der Kilogrammzahl ($m$) und der Kelvinzahl ($\\Delta T$). Die Einheiten kürzen sich: $(\\mathrm{J/(kg\\cdot K)}) \\times \\mathrm{kg} \\times \\mathrm{K} = \\mathrm{J}$.<br><br>▶️ Die beiden Karten unten zeigen diese Rechnungen Schritt für Schritt."
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — heating water",
+      "heading_fr": "Exemple travaillé — chauffer de l’eau",
+      "heading_de": "Rechenbeispiel — Wasser erwärmen",
+      "content": "Calculate the energy needed to heat 0.250 kg of water from 20.0 °C to 60.0 °C.",
+      "content_fr": "Calcule l’énergie nécessaire pour chauffer 0,250 kg d’eau de 20,0 °C à 60,0 °C.",
+      "content_de": "Berechne die Energie, um 0,250 kg Wasser von 20,0 °C auf 60,0 °C zu erwärmen.",
+      "diagram": "claude generated images/ex-heat-water.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — finding a specific heat capacity",
+      "heading_fr": "Exemple travaillé — trouver une capacité thermique massique",
+      "heading_de": "Rechenbeispiel — spezifische Wärmekapazität bestimmen",
+      "content": "A 500 g block receives 13.5 kJ and warms by 30 K. Find its specific heat capacity.",
+      "content_fr": "Un bloc de 500 g reçoit 13,5 kJ et se réchauffe de 30 K. Trouve sa capacité thermique massique.",
+      "content_de": "Ein 500-g-Block erhält 13,5 kJ und erwärmt sich um 30 K. Bestimme seine spezifische Wärmekapazität.",
+      "diagram": "claude generated images/ex-heat-block.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
     },
     {
       "type": "text",
       "heading": "3. Specific latent heat and heating curves",
       "heading_fr": "3. Chaleur latente massique et courbes de chauffe",
       "heading_de": "3. Spezifische latente Wärme und Erwärmungskurven",
-      "content": "<b>Change of state (constant temperature):</b> $Q = m\\ell$, with $\\ell$ in <b>J kg⁻¹</b> (no kelvin — there is no temperature rise during the transition). Melting/freezing uses $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$; boiling/condensing uses $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$. Melting 0.100 kg of ice needs 33.4 kJ; condensing 0.0200 kg of steam releases 45.2 kJ.<br><br><b>Why the plateaus are flat:</b> during a change of state the transferred energy changes particle <b>potential energy</b> (arrangement and separation), not average kinetic energy — so the temperature stays constant while internal energy increases. A flat plateau does <b>not</b> mean no energy transfer. Cooling curves have flat sections at condensation and freezing.<br><br><b>Multi-stage problems:</b> split at every change of state and add the stages. Ice at −10 °C → water at 20 °C for 0.100 kg: warm ice $2100\\ \\mathrm{J}$, melt $33\\,400\\ \\mathrm{J}$, warm water $8400\\ \\mathrm{J}$, total $\\mathbf{43.9\\ \\mathrm{kJ}}$ — melting is the largest stage.",
-      "content_fr": "<b>Changement d'état (température constante) :</b> $Q = m\\ell$, avec $\\ell$ en <b>J kg⁻¹</b> (pas de kelvin — pas d'élévation de température pendant la transition). Fusion/solidification : $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$ ; ébullition/condensation : $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$. Faire fondre 0,100 kg de glace demande 33,4 kJ ; condenser 0,0200 kg de vapeur libère 45,2 kJ.<br><br><b>Pourquoi les paliers sont plats :</b> pendant un changement d'état, l'énergie transférée modifie l'énergie <b>potentielle</b> des particules (arrangement et espacement), pas l'énergie cinétique moyenne — la température reste constante alors que l'énergie interne augmente. Un palier plat ne signifie <b>pas</b> qu'il n'y a aucun transfert d'énergie. Les courbes de refroidissement ont des paliers à la condensation et à la solidification.<br><br><b>Problèmes à plusieurs étapes :</b> découpe à chaque changement d'état et additionne. Glace à −10 °C → eau à 20 °C pour 0,100 kg : chauffer la glace $2100\\ \\mathrm{J}$, fondre $33\\,400\\ \\mathrm{J}$, chauffer l'eau $8400\\ \\mathrm{J}$, total $\\mathbf{43{,}9\\ \\mathrm{kJ}}$ — la fusion est la plus grande étape.",
-      "content_de": "<b>Aggregatzustandsänderung (konstante Temperatur):</b> $Q = m\\ell$, mit $\\ell$ in <b>J kg⁻¹</b> (ohne Kelvin — während des Übergangs gibt es keinen Temperaturanstieg). Schmelzen/Gefrieren: $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$; Sieden/Kondensieren: $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$. 0,100 kg Eis zu schmelzen braucht 33,4 kJ; 0,0200 kg Dampf zu kondensieren setzt 45,2 kJ frei.<br><br><b>Warum die Plateaus flach sind:</b> Beim Aggregatzustandswechsel ändert die übertragene Energie die <b>potenzielle Energie</b> der Teilchen (Anordnung und Abstände), nicht die durchschnittliche kinetische Energie — die Temperatur bleibt konstant, während die innere Energie steigt. Ein flaches Plateau bedeutet <b>nicht</b>, dass keine Energie übertragen wird. Abkühlkurven haben Plateaus beim Kondensieren und Gefrieren.<br><br><b>Mehrstufen-Aufgaben:</b> bei jedem Zustandswechsel aufteilen und addieren. Eis bei −10 °C → Wasser bei 20 °C für 0,100 kg: Eis erwärmen $2100\\ \\mathrm{J}$, schmelzen $33\\,400\\ \\mathrm{J}$, Wasser erwärmen $8400\\ \\mathrm{J}$, Summe $\\mathbf{43{,}9\\ \\mathrm{kJ}}$ — das Schmelzen ist die größte Stufe.",
+      "content": "<b>Change of state (constant temperature):</b> $Q = m\\ell$, with $\\ell$ in <b>J kg⁻¹</b> (no kelvin — there is no temperature rise during the transition). Melting/freezing uses $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$; boiling/condensing uses $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$.<br><br><b>Why the plateaus are flat:</b> during a change of state the transferred energy changes particle <b>potential energy</b> (arrangement and separation), not average kinetic energy — so the temperature stays constant while internal energy increases. A flat plateau does <b>not</b> mean no energy transfer. Cooling curves have flat sections at condensation and freezing.<br><br>▶️ The cards below cover melting, condensing and a three-stage example.",
+      "content_fr": "<b>Changement d'état (température constante) :</b> $Q = m\\ell$, avec $\\ell$ en <b>J kg⁻¹</b> (pas de kelvin — pas d'élévation de température pendant la transition). Fusion/solidification : $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$ ; ébullition/condensation : $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$.<br><br><b>Pourquoi les paliers sont plats :</b> pendant un changement d'état, l'énergie transférée modifie l'énergie <b>potentielle</b> des particules (arrangement et espacement), pas l'énergie cinétique moyenne — la température reste constante alors que l'énergie interne augmente. Un palier plat ne signifie <b>pas</b> qu'il n'y a aucun transfert d'énergie. Les courbes de refroidissement ont des paliers à la condensation et à la solidification.<br><br>▶️ Les cartes ci-dessous couvrent la fusion, la condensation et un exemple en trois étapes.",
+      "content_de": "<b>Aggregatzustandsänderung (konstante Temperatur):</b> $Q = m\\ell$, mit $\\ell$ in <b>J kg⁻¹</b> (ohne Kelvin — während des Übergangs gibt es keinen Temperaturanstieg). Schmelzen/Gefrieren: $\\ell_f = 334\\,000\\ \\mathrm{J\\,kg^{-1}}$; Sieden/Kondensieren: $\\ell_v = 2\\,260\\,000\\ \\mathrm{J\\,kg^{-1}}$.<br><br><b>Warum die Plateaus flach sind:</b> Beim Aggregatzustandswechsel ändert die übertragene Energie die <b>potenzielle Energie</b> der Teilchen (Anordnung und Abstände), nicht die durchschnittliche kinetische Energie — die Temperatur bleibt konstant, während die innere Energie steigt. Ein flaches Plateau bedeutet <b>nicht</b>, dass keine Energie übertragen wird. Abkühlkurven haben Plateaus beim Kondensieren und Gefrieren.<br><br>▶️ Die Karten unten behandeln Schmelzen, Kondensieren und ein Dreistufen-Beispiel.",
       "diagram": "claude generated images/heating-curve.svg",
       "labels": {
-        "title": { "en": "Heating curve of pure water", "fr": "Courbe de chauffe de l'eau pure", "de": "Erwärmungskurve von reinem Wasser" },
-        "yaxis": { "en": "θ / °C", "fr": "θ / °C", "de": "θ / °C" },
-        "xaxis": { "en": "Energy supplied", "fr": "Énergie fournie", "de": "Zugeführte Energie" },
-        "m0": { "en": "0 °C", "fr": "0 °C", "de": "0 °C" },
-        "m100": { "en": "100 °C", "fr": "100 °C", "de": "100 °C" },
-        "s1": { "en": "Ice warms", "fr": "La glace se réchauffe", "de": "Eis erwärmt sich" },
-        "s2": { "en": "Melting — T constant", "fr": "Fusion — T constante", "de": "Schmelzen — T konstant" },
-        "s3": { "en": "Water warms", "fr": "L'eau se réchauffe", "de": "Wasser erwärmt sich" },
-        "s4": { "en": "Boiling — T constant", "fr": "Ébullition — T constante", "de": "Sieden — T konstant" },
-        "s5": { "en": "Steam warms", "fr": "La vapeur se réchauffe", "de": "Dampf erwärmt sich" }
+        "title": {
+          "en": "Heating curve of pure water",
+          "fr": "Courbe de chauffe de l'eau pure",
+          "de": "Erwärmungskurve von reinem Wasser"
+        },
+        "yaxis": {
+          "en": "θ / °C",
+          "fr": "θ / °C",
+          "de": "θ / °C"
+        },
+        "xaxis": {
+          "en": "Energy supplied",
+          "fr": "Énergie fournie",
+          "de": "Zugeführte Energie"
+        },
+        "m0": {
+          "en": "0 °C",
+          "fr": "0 °C",
+          "de": "0 °C"
+        },
+        "m100": {
+          "en": "100 °C",
+          "fr": "100 °C",
+          "de": "100 °C"
+        },
+        "s1": {
+          "en": "Ice warms",
+          "fr": "La glace se réchauffe",
+          "de": "Eis erwärmt sich"
+        },
+        "s2": {
+          "en": "Melting — T constant",
+          "fr": "Fusion — T constante",
+          "de": "Schmelzen — T konstant"
+        },
+        "s3": {
+          "en": "Water warms",
+          "fr": "L'eau se réchauffe",
+          "de": "Wasser erwärmt sich"
+        },
+        "s4": {
+          "en": "Boiling — T constant",
+          "fr": "Ébullition — T constante",
+          "de": "Sieden — T konstant"
+        },
+        "s5": {
+          "en": "Steam warms",
+          "fr": "La vapeur se réchauffe",
+          "de": "Dampf erwärmt sich"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — melting ice",
+      "heading_fr": "Exemple travaillé — faire fondre la glace",
+      "heading_de": "Rechenbeispiel — Eis schmelzen",
+      "content": "Calculate the energy needed to melt 0.100 kg of ice at 0 °C.",
+      "content_fr": "Calcule l’énergie nécessaire pour faire fondre 0,100 kg de glace à 0 °C.",
+      "content_de": "Berechne die Energie, um 0,100 kg Eis bei 0 °C zu schmelzen.",
+      "diagram": "claude generated images/ex-melting.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — condensing steam",
+      "heading_fr": "Exemple travaillé — condenser la vapeur",
+      "heading_de": "Rechenbeispiel — Dampf kondensieren",
+      "content": "Calculate the energy released when 0.0200 kg of steam condenses at 100 °C.",
+      "content_fr": "Calcule l’énergie libérée quand 0,0200 kg de vapeur se condense à 100 °C.",
+      "content_de": "Berechne die Energie, die beim Kondensieren von 0,0200 kg Dampf bei 100 °C frei wird.",
+      "diagram": "claude generated images/ex-condensing.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — from cold ice to warm water",
+      "heading_fr": "Exemple travaillé — de la glace froide à l’eau tiède",
+      "heading_de": "Rechenbeispiel — von kaltem Eis zu warmem Wasser",
+      "content": "Find the total energy to turn 0.100 kg of ice at −10 °C into water at 20 °C (three stages).",
+      "content_fr": "Trouve l’énergie totale pour transformer 0,100 kg de glace à −10 °C en eau à 20 °C (trois étapes).",
+      "content_de": "Bestimme die Gesamtenergie, um 0,100 kg Eis bei −10 °C in Wasser bei 20 °C zu verwandeln (drei Stufen).",
+      "diagram": "claude generated images/ex-multistage.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
       }
     },
     {
@@ -76,19 +304,71 @@
       "description_fr": "Chauffe la glace de −20 °C jusqu'à la vapeur et regarde la courbe s'aplatir à 0 °C et 100 °C pendant que l'énergie continue d'arriver. Change la masse et la puissance pour voir les paliers s'allonger ou se raccourcir.",
       "description_de": "Erwärme Eis von −20 °C bis zu Dampf und beobachte, wie die Kurve bei 0 °C und 100 °C flach wird, während weiter Energie fließt. Ändere Masse und Leistung, um die Plateaus länger oder kürzer zu machen.",
       "labels": {
-        "start": { "en": "Heat", "fr": "Chauffer", "de": "Heizen" },
-        "reset": { "en": "Reset", "fr": "Réinitialiser", "de": "Zurücksetzen" },
-        "mass": { "en": "Mass", "fr": "Masse", "de": "Masse" },
-        "power": { "en": "Heater power", "fr": "Puissance du chauffe-eau", "de": "Heizleistung" },
-        "temperature": { "en": "Temperature", "fr": "Température", "de": "Temperatur" },
-        "phase": { "en": "Phase", "fr": "État", "de": "Phase" },
-        "energy": { "en": "Energy supplied", "fr": "Énergie fournie", "de": "Zugeführte Energie" },
-        "time": { "en": "Time", "fr": "Temps", "de": "Zeit" },
-        "ice": { "en": "Ice", "fr": "Glace", "de": "Eis" },
-        "melting": { "en": "Melting", "fr": "Fusion", "de": "Schmelzen" },
-        "water": { "en": "Water", "fr": "Eau", "de": "Wasser" },
-        "boiling": { "en": "Boiling", "fr": "Ébullition", "de": "Sieden" },
-        "steam": { "en": "Steam", "fr": "Vapeur", "de": "Dampf" }
+        "start": {
+          "en": "Heat",
+          "fr": "Chauffer",
+          "de": "Heizen"
+        },
+        "reset": {
+          "en": "Reset",
+          "fr": "Réinitialiser",
+          "de": "Zurücksetzen"
+        },
+        "mass": {
+          "en": "Mass",
+          "fr": "Masse",
+          "de": "Masse"
+        },
+        "power": {
+          "en": "Heater power",
+          "fr": "Puissance du chauffe-eau",
+          "de": "Heizleistung"
+        },
+        "temperature": {
+          "en": "Temperature",
+          "fr": "Température",
+          "de": "Temperatur"
+        },
+        "phase": {
+          "en": "Phase",
+          "fr": "État",
+          "de": "Phase"
+        },
+        "energy": {
+          "en": "Energy supplied",
+          "fr": "Énergie fournie",
+          "de": "Zugeführte Energie"
+        },
+        "time": {
+          "en": "Time",
+          "fr": "Temps",
+          "de": "Zeit"
+        },
+        "ice": {
+          "en": "Ice",
+          "fr": "Glace",
+          "de": "Eis"
+        },
+        "melting": {
+          "en": "Melting",
+          "fr": "Fusion",
+          "de": "Schmelzen"
+        },
+        "water": {
+          "en": "Water",
+          "fr": "Eau",
+          "de": "Wasser"
+        },
+        "boiling": {
+          "en": "Boiling",
+          "fr": "Ébullition",
+          "de": "Sieden"
+        },
+        "steam": {
+          "en": "Steam",
+          "fr": "Vapeur",
+          "de": "Dampf"
+        }
       },
       "codeLines": [
         "var w=640,h=360,px=54,py=36,pw=500,ph=230,tMin=-20,tMax=120;",
@@ -133,9 +413,41 @@
       "heading": "4. Mixing two temperatures of water",
       "heading_fr": "4. Mélanger deux températures d'eau",
       "heading_de": "4. Zwei Wassertemperaturen mischen",
-      "content": "When two quantities of water at different temperatures mix in an insulated container, they reach the same final temperature. The hot water <b>loses</b> energy and the cold water <b>gains</b> it. Conservation of energy gives:<br><br>$Q_{\\text{lost}} = Q_{\\text{gained}}$<br><br>Using the heat equation: $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Both samples are water, so $c$ cancels: <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, where $m_1,\\ T_1$ describe the hot water, $m_2,\\ T_2$ the cold water, and $T$ the final temperature.<br><br>✏️ <b>Worked example:</b> 2 kg at 80 °C mixed with 3 kg at 20 °C.<br>$2(80 - T) = 3(T - 20)$ → $160 - 2T = 3T - 60$ → $220 = 5T$ → $\\mathbf{T = 44\\ °\\mathrm{C}}$.<br><br><b>Check:</b> the final temperature must lie between the two starting temperatures, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, because energy only transfers from the hotter water to the colder water.",
-      "content_fr": "Quand deux quantités d'eau à des températures différentes se mélangent dans un récipient isolé, elles atteignent la même température finale. L'eau chaude <b>perd</b> de l'énergie et l'eau froide en <b>gagne</b>. La conservation de l'énergie donne :<br><br>$Q_{\\text{perdue}} = Q_{\\text{gagnée}}$<br><br>Avec l'équation de la chaleur : $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Comme les deux échantillons sont de l'eau, $c$ s'annule : <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, où $m_1,\\ T_1$ décrivent l'eau chaude, $m_2,\\ T_2$ l'eau froide et $T$ la température finale.<br><br>✏️ <b>Exemple travaillé :</b> 2 kg à 80 °C mélangés à 3 kg à 20 °C.<br>$2(80 - T) = 3(T - 20)$ → $160 - 2T = 3T - 60$ → $220 = 5T$ → $\\mathbf{T = 44\\ °\\mathrm{C}}$.<br><br><b>Vérification :</b> la température finale doit se trouver entre les deux températures de départ, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, car l'énergie ne va que de l'eau chaude vers l'eau froide.",
-      "content_de": "Wenn zwei Wassermengen unterschiedlicher Temperatur in einem isolierten Gefäß gemischt werden, erreichen sie dieselbe Endtemperatur. Das heiße Wasser <b>verliert</b> Energie, das kalte <b>gewinnt</b> sie. Die Energieerhaltung liefert:<br><br>$Q_{\\text{abgegeben}} = Q_{\\text{aufgenommen}}$<br><br>Mit der Wärmegleichung: $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Beide Proben sind Wasser, also kürzt sich $c$: <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, wobei $m_1,\\ T_1$ das heiße und $m_2,\\ T_2$ das kalte Wasser beschreiben und $T$ die Endtemperatur ist.<br><br>✏️ <b>Rechenbeispiel:</b> 2 kg mit 80 °C gemischt mit 3 kg mit 20 °C.<br>$2(80 - T) = 3(T - 20)$ → $160 - 2T = 3T - 60$ → $220 = 5T$ → $\\mathbf{T = 44\\ °\\mathrm{C}}$.<br><br><b>Kontrolle:</b> Die Endtemperatur muss zwischen den beiden Anfangstemperaturen liegen, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, weil Energie nur vom heißeren zum kälteren Wasser fließt."
+      "content": "When two quantities of water at different temperatures mix in an insulated container, they reach the same final temperature. The hot water <b>loses</b> energy and the cold water <b>gains</b> it. Conservation of energy gives:<br><br>$Q_{\\text{lost}} = Q_{\\text{gained}}$<br><br>Using the heat equation: $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Both samples are water, so $c$ cancels: <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, where $m_1,\\ T_1$ describe the hot water, $m_2,\\ T_2$ the cold water, and $T$ the final temperature.<br><br><b>Check:</b> the final temperature must lie between the two starting temperatures, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, because energy only transfers from the hotter water to the colder water.",
+      "content_fr": "Quand deux quantités d'eau à des températures différentes se mélangent dans un récipient isolé, elles atteignent la même température finale. L'eau chaude <b>perd</b> de l'énergie et l'eau froide en <b>gagne</b>. La conservation de l'énergie donne :<br><br>$Q_{\\text{perdue}} = Q_{\\text{gagnée}}$<br><br>Avec l'équation de la chaleur : $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Comme les deux échantillons sont de l'eau, $c$ s'annule : <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, où $m_1,\\ T_1$ décrivent l'eau chaude, $m_2,\\ T_2$ l'eau froide et $T$ la température finale.<br><br><b>Vérification :</b> la température finale doit se trouver entre les deux températures de départ, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, car l'énergie ne va que de l'eau chaude vers l'eau froide.",
+      "content_de": "Wenn zwei Wassermengen unterschiedlicher Temperatur in einem isolierten Gefäß gemischt werden, erreichen sie dieselbe Endtemperatur. Das heiße Wasser <b>verliert</b> Energie, das kalte <b>gewinnt</b> sie. Die Energieerhaltung liefert:<br><br>$Q_{\\text{abgegeben}} = Q_{\\text{aufgenommen}}$<br><br>Mit der Wärmegleichung: $m_1 c\\,(T_1 - T) = m_2 c\\,(T - T_2)$. Beide Proben sind Wasser, also kürzt sich $c$: <b>$m_1(T_1 - T) = m_2(T - T_2)$</b>, wobei $m_1,\\ T_1$ das heiße und $m_2,\\ T_2$ das kalte Wasser beschreiben und $T$ die Endtemperatur ist.<br><br><b>Kontrolle:</b> Die Endtemperatur muss zwischen den beiden Anfangstemperaturen liegen, $20\\ °\\mathrm{C} < T < 80\\ °\\mathrm{C}$, weil Energie nur vom heißeren zum kälteren Wasser fließt."
+    },
+    {
+      "type": "example",
+      "heading": "Worked example — mixing hot and cold water",
+      "heading_fr": "Exemple travaillé — mélanger eau chaude et eau froide",
+      "heading_de": "Rechenbeispiel — heißes und kaltes Wasser mischen",
+      "content": "Mix 2 kg of water at 80 °C with 3 kg at 20 °C. Find the final temperature.",
+      "content_fr": "Mélange 2 kg d’eau à 80 °C avec 3 kg à 20 °C. Trouve la température finale.",
+      "content_de": "Mische 2 kg Wasser mit 80 °C und 3 kg mit 20 °C. Bestimme die Endtemperatur.",
+      "diagram": "claude generated images/ex-mixing.svg",
+      "labels": {
+        "giv": {
+          "en": "GIVEN",
+          "fr": "DONNÉES",
+          "de": "GEGEBEN"
+        },
+        "formula": {
+          "en": "FORMULA",
+          "fr": "FORMULE",
+          "de": "FORMEL"
+        },
+        "subs": {
+          "en": "SUBSTITUTION",
+          "fr": "CALCUL",
+          "de": "BERECHNUNG"
+        },
+        "ans": {
+          "en": "ANSWER",
+          "fr": "RÉPONSE",
+          "de": "ERGEBNIS"
+        }
+      }
     },
     {
       "type": "text",
@@ -158,17 +470,61 @@
       "description_fr": "Monte le brûleur et regarde les particules d'eau accélérer, se transformer en vapeur et faire monter la pression. Ouvre le couvercle et la vapeur s'échappe ; baisse le brûleur pour condenser l'eau puis la geler en glace.",
       "description_de": "Dreh den Brenner hoch und sieh zu, wie die Wasserteilchen schneller werden, zu Dampf werden und Druck aufbauen. Öffne den Deckel und der Dampf entweicht; dreh den Brenner herunter, damit das Wasser kondensiert und zu Eis gefriert.",
       "labels": {
-        "burner": { "en": "Burner temperature", "fr": "Température du brûleur", "de": "Brennertemperatur" },
-        "lid": { "en": "Lid closed", "fr": "Couvercle fermé", "de": "Deckel geschlossen" },
-        "particles": { "en": "Particles left", "fr": "Particules restantes", "de": "Verbleibende Teilchen" },
-        "temperature": { "en": "Temperature", "fr": "Température", "de": "Temperatur" },
-        "pressure": { "en": "Pressure", "fr": "Pression", "de": "Druck" },
-        "phase": { "en": "Phase", "fr": "État", "de": "Phase" },
-        "ice": { "en": "Ice", "fr": "Glace", "de": "Eis" },
-        "water": { "en": "Liquid water", "fr": "Eau liquide", "de": "Flüssiges Wasser" },
-        "steam": { "en": "Steam", "fr": "Vapeur", "de": "Dampf" },
-        "celsius": { "en": "°C", "fr": "°C", "de": "°C" },
-        "open": { "en": "open", "fr": "ouvert", "de": "offen" }
+        "burner": {
+          "en": "Burner temperature",
+          "fr": "Température du brûleur",
+          "de": "Brennertemperatur"
+        },
+        "lid": {
+          "en": "Lid closed",
+          "fr": "Couvercle fermé",
+          "de": "Deckel geschlossen"
+        },
+        "particles": {
+          "en": "Particles left",
+          "fr": "Particules restantes",
+          "de": "Verbleibende Teilchen"
+        },
+        "temperature": {
+          "en": "Temperature",
+          "fr": "Température",
+          "de": "Temperatur"
+        },
+        "pressure": {
+          "en": "Pressure",
+          "fr": "Pression",
+          "de": "Druck"
+        },
+        "phase": {
+          "en": "Phase",
+          "fr": "État",
+          "de": "Phase"
+        },
+        "ice": {
+          "en": "Ice",
+          "fr": "Glace",
+          "de": "Eis"
+        },
+        "water": {
+          "en": "Liquid water",
+          "fr": "Eau liquide",
+          "de": "Flüssiges Wasser"
+        },
+        "steam": {
+          "en": "Steam",
+          "fr": "Vapeur",
+          "de": "Dampf"
+        },
+        "celsius": {
+          "en": "°C",
+          "fr": "°C",
+          "de": "°C"
+        },
+        "open": {
+          "en": "open",
+          "fr": "ouvert",
+          "de": "offen"
+        }
       },
       "codeLines": [
         "var w=640,h=360,rim=h-170,bottom=h-58,N=30,particles=[];",
@@ -231,72 +587,192 @@
           "question": "Which best describes particles in a solid?",
           "question_fr": "Quelle description convient le mieux aux particules d'un solide ?",
           "question_de": "Was beschreibt Teilchen in einem Feststoff am besten?",
-          "options": ["They remain completely motionless", "They vibrate about fixed mean positions", "They move freely throughout the container", "They shrink when the solid is cooled"],
-          "options_fr": ["Elles restent totalement immobiles", "Elles vibrent autour de positions moyennes fixes", "Elles se déplacent librement dans le récipient", "Elles rétrécissent quand le solide refroidit"],
-          "options_de": ["Sie sind völlig bewegungslos", "Sie schwingen um feste mittlere Positionen", "Sie bewegen sich frei im Behälter", "Sie schrumpfen, wenn der Feststoff abkühlt"],
+          "options": [
+            "They remain completely motionless",
+            "They vibrate about fixed mean positions",
+            "They move freely throughout the container",
+            "They shrink when the solid is cooled"
+          ],
+          "options_fr": [
+            "Elles restent totalement immobiles",
+            "Elles vibrent autour de positions moyennes fixes",
+            "Elles se déplacent librement dans le récipient",
+            "Elles rétrécissent quand le solide refroidit"
+          ],
+          "options_de": [
+            "Sie sind völlig bewegungslos",
+            "Sie schwingen um feste mittlere Positionen",
+            "Sie bewegen sich frei im Behälter",
+            "Sie schrumpfen, wenn der Feststoff abkühlt"
+          ],
           "correct": 1
         },
         {
           "question": "A gas is easy to compress mainly because:",
           "question_fr": "Un gaz se comprime facilement surtout parce que :",
           "question_de": "Ein Gas lässt sich leicht zusammendrücken, vor allem weil:",
-          "options": ["its particles get smaller", "there is much space between its particles", "its particles stop moving", "its particles have no mass"],
-          "options_fr": ["ses particules deviennent plus petites", "il y a beaucoup d'espace entre ses particules", "ses particules s'arrêtent de bouger", "ses particules n'ont pas de masse"],
-          "options_de": ["seine Teilchen kleiner werden", "viel Raum zwischen seinen Teilchen ist", "seine Teilchen aufhören, sich zu bewegen", "seine Teilchen keine Masse haben"],
+          "options": [
+            "its particles get smaller",
+            "there is much space between its particles",
+            "its particles stop moving",
+            "its particles have no mass"
+          ],
+          "options_fr": [
+            "ses particules deviennent plus petites",
+            "il y a beaucoup d'espace entre ses particules",
+            "ses particules s'arrêtent de bouger",
+            "ses particules n'ont pas de masse"
+          ],
+          "options_de": [
+            "seine Teilchen kleiner werden",
+            "viel Raum zwischen seinen Teilchen ist",
+            "seine Teilchen aufhören, sich zu bewegen",
+            "seine Teilchen keine Masse haben"
+          ],
           "correct": 1
         },
         {
           "question": "What is 20.0 °C expressed in kelvin?",
           "question_fr": "Que vaut 20,0 °C en kelvin ?",
           "question_de": "Wie viel sind 20,0 °C in Kelvin?",
-          "options": ["253.15 K", "293.15 K", "20 K", "273.15 K"],
-          "options_fr": ["253,15 K", "293,15 K", "20 K", "273,15 K"],
-          "options_de": ["253,15 K", "293,15 K", "20 K", "273,15 K"],
+          "options": [
+            "253.15 K",
+            "293.15 K",
+            "20 K",
+            "273.15 K"
+          ],
+          "options_fr": [
+            "253,15 K",
+            "293,15 K",
+            "20 K",
+            "273,15 K"
+          ],
+          "options_de": [
+            "253,15 K",
+            "293,15 K",
+            "20 K",
+            "273,15 K"
+          ],
           "correct": 1
         },
         {
           "question": "During melting at constant pressure the temperature stays constant because:",
           "question_fr": "Pendant la fusion à pression constante, la température reste constante parce que :",
           "question_de": "Beim Schmelzen bei konstantem Druck bleibt die Temperatur konstant, weil:",
-          "options": ["no energy enters", "energy increases particle potential energy", "particles stop moving", "energy is destroyed"],
-          "options_fr": ["aucune énergie n'entre", "l'énergie augmente l'énergie potentielle des particules", "les particules s'arrêtent", "l'énergie est détruite"],
-          "options_de": ["keine Energie zugeführt wird", "die Energie die potenzielle Energie der Teilchen erhöht", "die Teilchen aufhören, sich zu bewegen", "Energie zerstört wird"],
+          "options": [
+            "no energy enters",
+            "energy increases particle potential energy",
+            "particles stop moving",
+            "energy is destroyed"
+          ],
+          "options_fr": [
+            "aucune énergie n'entre",
+            "l'énergie augmente l'énergie potentielle des particules",
+            "les particules s'arrêtent",
+            "l'énergie est détruite"
+          ],
+          "options_de": [
+            "keine Energie zugeführt wird",
+            "die Energie die potenzielle Energie der Teilchen erhöht",
+            "die Teilchen aufhören, sich zu bewegen",
+            "Energie zerstört wird"
+          ],
           "correct": 1
         },
         {
           "question": "How much energy melts 0.0500 kg of ice at 0 °C? (ℓf = 334 000 J kg⁻¹)",
           "question_fr": "Quelle énergie fait fondre 0,0500 kg de glace à 0 °C ? (ℓf = 334 000 J kg⁻¹)",
           "question_de": "Wie viel Energie schmilzt 0,0500 kg Eis bei 0 °C? (ℓf = 334 000 J kg⁻¹)",
-          "options": ["1670 J", "3340 J", "16 700 J", "167 000 J"],
-          "options_fr": ["1670 J", "3340 J", "16 700 J", "167 000 J"],
-          "options_de": ["1670 J", "3340 J", "16 700 J", "167 000 J"],
+          "options": [
+            "1670 J",
+            "3340 J",
+            "16 700 J",
+            "167 000 J"
+          ],
+          "options_fr": [
+            "1670 J",
+            "3340 J",
+            "16 700 J",
+            "167 000 J"
+          ],
+          "options_de": [
+            "1670 J",
+            "3340 J",
+            "16 700 J",
+            "167 000 J"
+          ],
           "correct": 2
         },
         {
           "question": "Equal masses of water at 10 °C and 90 °C mix in ideal insulation. The final temperature is:",
           "question_fr": "Des masses égales d'eau à 10 °C et 90 °C se mélangent dans une isolation idéale. La température finale est :",
           "question_de": "Gleiche Massen Wasser von 10 °C und 90 °C mischen sich bei idealer Isolierung. Die Endtemperatur ist:",
-          "options": ["40 °C", "50 °C", "80 °C", "100 °C"],
-          "options_fr": ["40 °C", "50 °C", "80 °C", "100 °C"],
-          "options_de": ["40 °C", "50 °C", "80 °C", "100 °C"],
+          "options": [
+            "40 °C",
+            "50 °C",
+            "80 °C",
+            "100 °C"
+          ],
+          "options_fr": [
+            "40 °C",
+            "50 °C",
+            "80 °C",
+            "100 °C"
+          ],
+          "options_de": [
+            "40 °C",
+            "50 °C",
+            "80 °C",
+            "100 °C"
+          ],
           "correct": 1
         },
         {
           "question": "A rapidly compressed gas (negligible heat transfer) warms because:",
           "question_fr": "Un gaz rapidement comprimé (sans transfert de chaleur notable) se réchauffe parce que :",
           "question_de": "Ein schnell komprimiertes Gas (ohne nennenswerten Wärmetransport) erwärmt sich, weil:",
-          "options": ["heat flows in from outside", "work is done on it, raising its internal energy", "its particles become larger", "energy is created"],
-          "options_fr": ["de la chaleur entre de l'extérieur", "un travail est effectué sur lui, ce qui augmente son énergie interne", "ses particules grossissent", "de l'énergie est créée"],
-          "options_de": ["Wärme von außen zufließt", "Arbeit an ihm verrichtet wird, wodurch seine innere Energie steigt", "seine Teilchen größer werden", "Energie erzeugt wird"],
+          "options": [
+            "heat flows in from outside",
+            "work is done on it, raising its internal energy",
+            "its particles become larger",
+            "energy is created"
+          ],
+          "options_fr": [
+            "de la chaleur entre de l'extérieur",
+            "un travail est effectué sur lui, ce qui augmente son énergie interne",
+            "ses particules grossissent",
+            "de l'énergie est créée"
+          ],
+          "options_de": [
+            "Wärme von außen zufließt",
+            "Arbeit an ihm verrichtet wird, wodurch seine innere Energie steigt",
+            "seine Teilchen größer werden",
+            "Energie erzeugt wird"
+          ],
           "correct": 1
         },
         {
           "question": "Which action makes water boil faster?",
           "question_fr": "Quelle action fait bouillir l'eau plus vite ?",
           "question_de": "Welche Maßnahme lässt Wasser schneller kochen?",
-          "options": ["Put a lid on the pot", "Add more cold water", "Move the pot to a colder place", "Lower the burner flame"],
-          "options_fr": ["Mettre un couvercle sur la casserole", "Ajouter plus d'eau froide", "Déplacer la casserole vers un endroit plus froid", "Baisser la flamme du brûleur"],
-          "options_de": ["Einen Deckel auf den Topf setzen", "Mehr kaltes Wasser hinzufügen", "Den Topf an einen kälteren Ort stellen", "Die Flamme kleiner drehen"],
+          "options": [
+            "Put a lid on the pot",
+            "Add more cold water",
+            "Move the pot to a colder place",
+            "Lower the burner flame"
+          ],
+          "options_fr": [
+            "Mettre un couvercle sur la casserole",
+            "Ajouter plus d'eau froide",
+            "Déplacer la casserole vers un endroit plus froid",
+            "Baisser la flamme du brûleur"
+          ],
+          "options_de": [
+            "Einen Deckel auf den Topf setzen",
+            "Mehr kaltes Wasser hinzufügen",
+            "Den Topf an einen kälteren Ort stellen",
+            "Die Flamme kleiner drehen"
+          ],
           "correct": 0
         }
       ]
@@ -322,43 +798,413 @@
       "description_fr": "Tape la lettre A, B, C ou D (ou le texte de la réponse) dans la case, puis appuie sur Check.",
       "description_de": "Tippe den Buchstaben A, B, C oder D (oder den Antworttext) in das Feld und drücke Check.",
       "questions": [
-        { "mode": "fillblank", "answer": "B", "question": "Which description best fits particles in a solid?", "options": ["They remain completely motionless.", "They vibrate about fixed mean positions.", "They move freely throughout the container.", "They shrink when the solid is cooled."] },
-        { "mode": "fillblank", "answer": "D", "question": "Which combination describes a liquid?", "options": ["Fixed shape and fixed volume.", "Changing volume with a fixed shape.", "No fixed shape and no fixed volume.", "Approximately fixed volume with a shape that can change."] },
-        { "mode": "fillblank", "answer": "A", "question": "Why is a gas much easier to compress than a liquid?", "options": ["There is much more space between its particles.", "Its particles become smaller under pressure.", "Its particles have no mass.", "Its particles stop moving during compression."] },
-        { "mode": "fillblank", "answer": "C", "question": "Temperature is most directly linked to which particle quantity?", "options": ["Total number of particles.", "Total mass of the particles.", "Average kinetic energy of random motion.", "Total potential energy only."] },
-        { "mode": "fillblank", "answer": "C", "question": "Two samples of the same gas are at the same temperature. Which statement is correct?", "options": ["The larger sample must have a higher temperature.", "Their total internal energies must be equal.", "Their particles have the same average kinetic energy.", "Their particles must all have exactly the same speed."] },
-        { "mode": "fillblank", "answer": "A", "question": "What is 20.0 °C expressed in Kelvin?", "options": ["293.15 K", "20.0 K", "253.15 K", "273.15 K"] },
-        { "mode": "fillblank", "answer": "D", "question": "Which temperature corresponds to absolute zero?", "options": ["0 °C", "273.15 °C", "−100 °C", "−273.15 °C"] },
-        { "mode": "fillblank", "answer": "B", "question": "A temperature rises from 15 °C to 50 °C. What is the change in Kelvin?", "options": ["308.15 K", "35 K", "65 K", "323.15 K"] },
-        { "mode": "fillblank", "answer": "A", "question": "Pure ice melts at constant pressure while energy is supplied. Why is its temperature constant?", "options": ["The energy increases particle potential energy during the change of state.", "No energy enters the ice.", "All the supplied energy disappears.", "The particles stop moving."] },
-        { "mode": "fillblank", "answer": "D", "question": "Which change transfers latent energy out of the substance?", "options": ["Melting.", "Vaporisation.", "Sublimation.", "Condensation."] },
-        { "mode": "fillblank", "answer": "B", "question": "Which statement describes evaporation rather than boiling?", "options": ["It forms vapour bubbles throughout the liquid.", "It takes place at the surface and can occur below the boiling point.", "It happens only at one fixed temperature.", "It always requires the liquid to be at 100 °C."] },
-        { "mode": "fillblank", "answer": "C", "question": "Why can evaporation cool a liquid?", "options": ["The remaining particles become larger.", "Every particle stops moving.", "Higher-energy particles escape and the remaining average kinetic energy falls.", "The liquid gains energy from the escaping particles."] },
-        { "mode": "fillblank", "answer": "D", "question": "A gas is rapidly compressed with negligible heat transfer. Why does it warm?", "options": ["Heat must flow from a colder object into the gas.", "Its particles all become larger.", "Energy is destroyed by compression.", "Work is done on the gas, increasing its internal energy."] },
-        { "mode": "fillblank", "answer": "B", "question": "An insulated gas expands and pushes a piston out. Why can it cool?", "options": ["Its particles permanently lose mass.", "It does work on the surroundings using its internal energy.", "It receives energy from the surroundings.", "A larger volume always makes particles larger."] },
-        { "mode": "fillblank", "answer": "A", "question": "Equal masses receive the same energy without changing state. Which material has the smaller temperature rise?", "options": ["The one with the larger specific heat capacity.", "The one with the smaller specific heat capacity.", "Both must have the same temperature rise.", "The one that is shinier, regardless of its c."] },
-        { "mode": "fillblank", "answer": "C", "question": "How much energy warms 0.200 kg of water by 10.0 K? Use c = 4200 J kg⁻¹ K⁻¹.", "options": ["840 J", "84 000 J", "8400 J", "42 000 J"] },
-        { "mode": "fillblank", "answer": "B", "question": "Which is the unit of specific heat capacity?", "options": ["J kg⁻¹", "J kg⁻¹ K⁻¹", "J K", "W kg"] },
-        { "mode": "fillblank", "answer": "C", "question": "How much energy melts 0.0500 kg of ice at 0 °C? Use ℓf = 334 000 J kg⁻¹.", "options": ["1670 J", "3340 J", "16 700 J", "167 000 J"] },
-        { "mode": "fillblank", "answer": "D", "question": "Which equation applies to a change of state at constant temperature?", "options": ["Q = mcΔT with the same temperature throughout", "Q = Pt only when P is zero", "Q = m/c", "Q = mℓ"] },
-        { "mode": "fillblank", "answer": "A", "question": "What energy is released when 0.0100 kg of steam condenses at 100 °C? Use ℓv = 2 260 000 J kg⁻¹.", "options": ["22 600 J", "2260 J", "226 000 J", "0 J"] },
-        { "mode": "fillblank", "answer": "B", "question": "Metal and wood have been in the same room for hours. Why can the metal feel colder?", "options": ["It must be below the room temperature.", "It transfers energy away from a warmer hand faster.", "Wood has no internal energy.", "Metal contains cold particles."] },
-        { "mode": "fillblank", "answer": "D", "question": "What does a vacuum gap in a flask mainly reduce?", "options": ["All radiation across the gap.", "The mass of the liquid inside.", "The specific heat capacity of the water.", "Conduction and convection across the gap."] },
-        { "mode": "fillblank", "answer": "C", "question": "A sample warms from −12 °C to 8 °C. What is its temperature rise?", "options": ["−4 K", "281.15 K", "20 K", "253.15 K"] },
-        { "mode": "fillblank", "answer": "A", "question": "A 500 g aluminium block warms by 10 K. Use c = 900 J kg⁻¹ K⁻¹. How much energy does it gain?", "options": ["4500 J", "45 J", "450 J", "4 500 000 J"] },
-        { "mode": "fillblank", "answer": "D", "question": "A 0.200 kg sample gains 12 000 J and warms by 30 K without changing state. What is c?", "options": ["80 J kg⁻¹ K⁻¹", "1800 J kg⁻¹ K⁻¹", "72 000 J kg⁻¹ K⁻¹", "2000 J kg⁻¹ K⁻¹"] },
-        { "mode": "fillblank", "answer": "B", "question": "83.5 kJ melts ice already at 0 °C. Use ℓf = 334 000 J kg⁻¹. What mass melts?", "options": ["0.000250 kg", "0.250 kg", "4.00 kg", "250 kg"] },
-        { "mode": "fillblank", "answer": "D", "question": "Equal masses of water at 10 °C and 90 °C mix in ideal insulation. Ignore the cup. What is the final temperature?", "options": ["40 °C", "80 °C", "100 °C", "50 °C"] },
-        { "mode": "fillblank", "answer": "A", "question": "Which property makes water useful for transporting energy in central heating systems?", "options": ["Its high specific heat capacity.", "Its particles contain no internal energy.", "Its temperature cannot change.", "Its specific heat capacity is zero."] },
-        { "mode": "fillblank", "answer": "C", "question": "The mass of a melting sample doubles. Its specific latent heat and net heating power stay the same. What happens to the melting time?", "options": ["It halves.", "It stays the same.", "It doubles.", "It becomes four times as large."] },
-        { "mode": "fillblank", "answer": "D", "question": "A block loses energy to the room while being heated electrically. What happens to c calculated using all the input energy?", "options": ["It is too low.", "It is always correct.", "It must be zero.", "It is too high."] },
-        { "mode": "fillblank", "answer": "C", "question": "Matched black and shiny metal plates receive the same infrared radiation. The black plate warms faster. What does this support?", "options": ["The black plate creates energy.", "The shiny plate has no particles.", "The black plate is a better infrared absorber.", "Infrared radiation needs air to travel."] },
-        { "mode": "fillblank", "answer": "B", "question": "0.200 kg of water releases 8400 J without changing state. Use c = 4200 J kg⁻¹ K⁻¹. What is the temperature fall?", "options": ["0.10 K", "10 K", "40 K", "100 K"] },
-        { "mode": "fillblank", "answer": "A", "question": "Which method finds the energy to turn ice below 0 °C into liquid water at 0 °C?", "options": ["Add the energy to warm the ice to the energy to melt it.", "Use only the energy to melt the ice.", "Use the specific heat capacity of liquid water for every stage.", "Multiply the melting point by the mass."] },
-        { "mode": "fillblank", "answer": "A", "question": "General knowledge: which action makes water boil faster?", "options": ["Put a lid on the pot.", "Add more cold water.", "Move the pot to a colder place.", "Lower the burner flame."] },
-        { "mode": "fillblank", "answer": "A", "question": "General knowledge: why does a lid help water boil faster?", "options": ["It reduces energy lost to the surroundings.", "It creates energy.", "It raises the water's specific heat capacity.", "It makes the flame hotter."] },
-        { "mode": "fillblank", "answer": "A", "question": "General knowledge: two pots hold the same mass of water on identical burners. Pot 1 has a wide flat base, pot 2 a narrow base. Which reaches boiling first?", "options": ["Pot 1 — a larger heated area transfers energy faster.", "Pot 2.", "Both at exactly the same time.", "It depends only on colour."] },
-        { "mode": "fillblank", "answer": "A", "question": "General knowledge: which of these makes evaporation faster?", "options": ["Moving air.", "Lower temperature.", "Smaller exposed surface area.", "Higher humidity."] }
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "Which description best fits particles in a solid?",
+          "options": [
+            "They remain completely motionless.",
+            "They vibrate about fixed mean positions.",
+            "They move freely throughout the container.",
+            "They shrink when the solid is cooled."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "Which combination describes a liquid?",
+          "options": [
+            "Fixed shape and fixed volume.",
+            "Changing volume with a fixed shape.",
+            "No fixed shape and no fixed volume.",
+            "Approximately fixed volume with a shape that can change."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "Why is a gas much easier to compress than a liquid?",
+          "options": [
+            "There is much more space between its particles.",
+            "Its particles become smaller under pressure.",
+            "Its particles have no mass.",
+            "Its particles stop moving during compression."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "Temperature is most directly linked to which particle quantity?",
+          "options": [
+            "Total number of particles.",
+            "Total mass of the particles.",
+            "Average kinetic energy of random motion.",
+            "Total potential energy only."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "Two samples of the same gas are at the same temperature. Which statement is correct?",
+          "options": [
+            "The larger sample must have a higher temperature.",
+            "Their total internal energies must be equal.",
+            "Their particles have the same average kinetic energy.",
+            "Their particles must all have exactly the same speed."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "What is 20.0 °C expressed in Kelvin?",
+          "options": [
+            "293.15 K",
+            "20.0 K",
+            "253.15 K",
+            "273.15 K"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "Which temperature corresponds to absolute zero?",
+          "options": [
+            "0 °C",
+            "273.15 °C",
+            "−100 °C",
+            "−273.15 °C"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "A temperature rises from 15 °C to 50 °C. What is the change in Kelvin?",
+          "options": [
+            "308.15 K",
+            "35 K",
+            "65 K",
+            "323.15 K"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "Pure ice melts at constant pressure while energy is supplied. Why is its temperature constant?",
+          "options": [
+            "The energy increases particle potential energy during the change of state.",
+            "No energy enters the ice.",
+            "All the supplied energy disappears.",
+            "The particles stop moving."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "Which change transfers latent energy out of the substance?",
+          "options": [
+            "Melting.",
+            "Vaporisation.",
+            "Sublimation.",
+            "Condensation."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "Which statement describes evaporation rather than boiling?",
+          "options": [
+            "It forms vapour bubbles throughout the liquid.",
+            "It takes place at the surface and can occur below the boiling point.",
+            "It happens only at one fixed temperature.",
+            "It always requires the liquid to be at 100 °C."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "Why can evaporation cool a liquid?",
+          "options": [
+            "The remaining particles become larger.",
+            "Every particle stops moving.",
+            "Higher-energy particles escape and the remaining average kinetic energy falls.",
+            "The liquid gains energy from the escaping particles."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "A gas is rapidly compressed with negligible heat transfer. Why does it warm?",
+          "options": [
+            "Heat must flow from a colder object into the gas.",
+            "Its particles all become larger.",
+            "Energy is destroyed by compression.",
+            "Work is done on the gas, increasing its internal energy."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "An insulated gas expands and pushes a piston out. Why can it cool?",
+          "options": [
+            "Its particles permanently lose mass.",
+            "It does work on the surroundings using its internal energy.",
+            "It receives energy from the surroundings.",
+            "A larger volume always makes particles larger."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "Equal masses receive the same energy without changing state. Which material has the smaller temperature rise?",
+          "options": [
+            "The one with the larger specific heat capacity.",
+            "The one with the smaller specific heat capacity.",
+            "Both must have the same temperature rise.",
+            "The one that is shinier, regardless of its c."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "How much energy warms 0.200 kg of water by 10.0 K? Use c = 4200 J kg⁻¹ K⁻¹.",
+          "options": [
+            "840 J",
+            "84 000 J",
+            "8400 J",
+            "42 000 J"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "Which is the unit of specific heat capacity?",
+          "options": [
+            "J kg⁻¹",
+            "J kg⁻¹ K⁻¹",
+            "J K",
+            "W kg"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "How much energy melts 0.0500 kg of ice at 0 °C? Use ℓf = 334 000 J kg⁻¹.",
+          "options": [
+            "1670 J",
+            "3340 J",
+            "16 700 J",
+            "167 000 J"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "Which equation applies to a change of state at constant temperature?",
+          "options": [
+            "Q = mcΔT with the same temperature throughout",
+            "Q = Pt only when P is zero",
+            "Q = m/c",
+            "Q = mℓ"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "What energy is released when 0.0100 kg of steam condenses at 100 °C? Use ℓv = 2 260 000 J kg⁻¹.",
+          "options": [
+            "22 600 J",
+            "2260 J",
+            "226 000 J",
+            "0 J"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "Metal and wood have been in the same room for hours. Why can the metal feel colder?",
+          "options": [
+            "It must be below the room temperature.",
+            "It transfers energy away from a warmer hand faster.",
+            "Wood has no internal energy.",
+            "Metal contains cold particles."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "What does a vacuum gap in a flask mainly reduce?",
+          "options": [
+            "All radiation across the gap.",
+            "The mass of the liquid inside.",
+            "The specific heat capacity of the water.",
+            "Conduction and convection across the gap."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "A sample warms from −12 °C to 8 °C. What is its temperature rise?",
+          "options": [
+            "−4 K",
+            "281.15 K",
+            "20 K",
+            "253.15 K"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "A 500 g aluminium block warms by 10 K. Use c = 900 J kg⁻¹ K⁻¹. How much energy does it gain?",
+          "options": [
+            "4500 J",
+            "45 J",
+            "450 J",
+            "4 500 000 J"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "A 0.200 kg sample gains 12 000 J and warms by 30 K without changing state. What is c?",
+          "options": [
+            "80 J kg⁻¹ K⁻¹",
+            "1800 J kg⁻¹ K⁻¹",
+            "72 000 J kg⁻¹ K⁻¹",
+            "2000 J kg⁻¹ K⁻¹"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "83.5 kJ melts ice already at 0 °C. Use ℓf = 334 000 J kg⁻¹. What mass melts?",
+          "options": [
+            "0.000250 kg",
+            "0.250 kg",
+            "4.00 kg",
+            "250 kg"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "Equal masses of water at 10 °C and 90 °C mix in ideal insulation. Ignore the cup. What is the final temperature?",
+          "options": [
+            "40 °C",
+            "80 °C",
+            "100 °C",
+            "50 °C"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "Which property makes water useful for transporting energy in central heating systems?",
+          "options": [
+            "Its high specific heat capacity.",
+            "Its particles contain no internal energy.",
+            "Its temperature cannot change.",
+            "Its specific heat capacity is zero."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "The mass of a melting sample doubles. Its specific latent heat and net heating power stay the same. What happens to the melting time?",
+          "options": [
+            "It halves.",
+            "It stays the same.",
+            "It doubles.",
+            "It becomes four times as large."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "D",
+          "question": "A block loses energy to the room while being heated electrically. What happens to c calculated using all the input energy?",
+          "options": [
+            "It is too low.",
+            "It is always correct.",
+            "It must be zero.",
+            "It is too high."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "C",
+          "question": "Matched black and shiny metal plates receive the same infrared radiation. The black plate warms faster. What does this support?",
+          "options": [
+            "The black plate creates energy.",
+            "The shiny plate has no particles.",
+            "The black plate is a better infrared absorber.",
+            "Infrared radiation needs air to travel."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "B",
+          "question": "0.200 kg of water releases 8400 J without changing state. Use c = 4200 J kg⁻¹ K⁻¹. What is the temperature fall?",
+          "options": [
+            "0.10 K",
+            "10 K",
+            "40 K",
+            "100 K"
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "Which method finds the energy to turn ice below 0 °C into liquid water at 0 °C?",
+          "options": [
+            "Add the energy to warm the ice to the energy to melt it.",
+            "Use only the energy to melt the ice.",
+            "Use the specific heat capacity of liquid water for every stage.",
+            "Multiply the melting point by the mass."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "General knowledge: which action makes water boil faster?",
+          "options": [
+            "Put a lid on the pot.",
+            "Add more cold water.",
+            "Move the pot to a colder place.",
+            "Lower the burner flame."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "General knowledge: why does a lid help water boil faster?",
+          "options": [
+            "It reduces energy lost to the surroundings.",
+            "It creates energy.",
+            "It raises the water's specific heat capacity.",
+            "It makes the flame hotter."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "General knowledge: two pots hold the same mass of water on identical burners. Pot 1 has a wide flat base, pot 2 a narrow base. Which reaches boiling first?",
+          "options": [
+            "Pot 1 — a larger heated area transfers energy faster.",
+            "Pot 2.",
+            "Both at exactly the same time.",
+            "It depends only on colour."
+          ]
+        },
+        {
+          "mode": "fillblank",
+          "answer": "A",
+          "question": "General knowledge: which of these makes evaporation faster?",
+          "options": [
+            "Moving air.",
+            "Lower temperature.",
+            "Smaller exposed surface area.",
+            "Higher humidity."
+          ]
+        }
       ]
     }
   ]

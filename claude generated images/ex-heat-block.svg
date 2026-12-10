@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Worked example: finding a specific heat capacity">
+  <title>Worked example: finding a specific heat capacity</title>
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <rect x="12" y="12" width="696" height="256" rx="16" fill="#ffffff" stroke="#e7e4dd"/>
+  <rect x="26" y="26" width="238" height="228" rx="12" fill="#f3f1ec"/>
+  <rect x="88" y="90" width="88" height="58" rx="8" fill="#9a7b4f"/>
+  <path d="M132 86 V70 M110 86 H154" stroke="#b0463c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="110" cy="68" r="5" fill="#b0463c"/><circle cx="154" cy="68" r="5" fill="#b0463c"/>
+  <path d="M132 96 H186 L181 91 L186 96 L181 101 Z" fill="#161513"/>
+  <text x="74" y="178" font-size="13" fill="#6e6e73">Q = 13.5 kJ</text>
+  <text x="74" y="198" font-size="13" fill="#6e6e73">ΔT = 30 K</text>
+  <text x="290" y="52" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="giv">GIVEN</text>
+  <text x="290" y="78" font-size="15" fill="#161513">m = 500 g = 0.500 kg</text>
+  <text x="290" y="98" font-size="15" fill="#161513">Q = 13.5 kJ = 13 500 J · ΔT = 30 K</text>
+  <text x="290" y="132" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="formula">FORMULA</text>
+  <text x="290" y="158" font-size="18" fill="#5a7689">c = Q ÷ (m × ΔT)</text>
+  <text x="290" y="200" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="subs">SUBSTITUTION</text>
+  <text x="290" y="224" font-size="15" fill="#161513">c = 13 500 ÷ (0.500 × 30)</text>
+  <text x="290" y="252" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="ans">ANSWER</text>
+  <text x="396" y="254" font-size="20" font-weight="700" fill="#9a7b4f">c = 900 J kg⁻¹ K⁻¹</text>
+</svg>

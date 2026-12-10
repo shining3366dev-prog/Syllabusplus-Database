@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" style="display:block;width:100%;height:auto" role="img" aria-label="Worked example: a pull at an angle">
+  <title>Worked example: a pull at an angle</title>
+  <rect width="720" height="280" fill="#faf9f7"/>
+  <rect x="12" y="12" width="696" height="256" rx="16" fill="#ffffff" stroke="#e7e4dd"/>
+  <rect x="26" y="26" width="238" height="228" rx="12" fill="#f3f1ec"/>
+  <rect x="72" y="140" width="64" height="38" rx="7" fill="#9a7b4f"/>
+  <path d="M80 176 H174" stroke="#e7e4dd" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M76 176 L150 60" stroke="#161513" stroke-width="5" stroke-linecap="round"/>
+  <path d="M152 56 L140 66 L154 78 Z" fill="#161513"/>
+  <text x="112" y="220" font-size="14" fill="#6e6e73">θ = 60°</text>
+  <text x="290" y="52" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="giv">GIVEN</text>
+  <text x="290" y="78" font-size="15" fill="#161513">F = 20 N · d = 4.0 m · θ = 60°</text>
+  <text x="290" y="122" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="formula">FORMULA</text>
+  <text x="290" y="148" font-size="18" fill="#5a7689">W = F × d × cos θ</text>
+  <text x="290" y="190" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="subs">SUBSTITUTION</text>
+  <text x="290" y="214" font-size="15" fill="#161513">cos 60° = 0.5 → W = 20 × 4.0 × 0.5</text>
+  <text x="290" y="252" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a09b91" data-label="ans">ANSWER</text>
+  <text x="396" y="254" font-size="20" font-weight="700" fill="#9a7b4f">W = 40 J</text>
+</svg>
