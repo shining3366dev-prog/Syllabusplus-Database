@@ -160,3 +160,17 @@ feedback_msg;Your message;Votre message;Ihre Nachricht
 feedback_send;Send feedback <i class="fa-solid fa-paper-plane"></i>;Envoyer <i class="fa-solid fa-paper-plane"></i>;Senden <i class="fa-solid fa-paper-plane"></i>
 feedback_note;Opens your email app — nothing is sent automatically.;Ouvre votre messagerie — rien n'est envoyé automatiquement.;Öffnet Ihre E-Mail-App — es wird nichts automatisch gesendet.
 feedback_or;Prefer chat?;Vous préférez discuter ?;Lieber chatten?
+footer_donate;Donate;Faire un don;Spenden
+donate_title;Support noname;Soutiens noname;Unterstütze noname
+donate_lede;Everything here is free and ad-light. If the site helps you, a small donation keeps it running.;Tout ici est gratuit et sobre en publicités. Si le site t'aide, un petit don le fait vivre.;Alles hier ist kostenlos und werbarm. Wenn die Seite dir hilft, hält eine kleine Spende sie am Laufen.
+donate_revolut_title;Revolut;Revolut;Revolut
+donate_revolut_desc;Quick, private and international — tap the link and send any amount in seconds.;Rapide, privé et international — ouvre le lien et envoie le montant de ton choix en quelques secondes.;Schnell, privat und international — Link öffnen und in Sekunden einen Betrag senden.
+donate_revolut_cta;Donate with Revolut;Faire un don avec Revolut;Mit Revolut spenden
+donate_paypal_title;PayPal;PayPal;PayPal
+donate_paypal_desc;Prefer PayPal? Use this link instead.;Tu préfères PayPal ? Utilise ce lien.;Lieber PayPal? Nutze diesen Link.
+donate_paypal_cta;Donate with PayPal;Faire un don avec PayPal;Mit PayPal spenden
+donate_thanks_title;Where it goes;Où va l'argent;Wohin das Geld geht
+donate_thanks_desc;Donations pay for hosting, the domain and new content. Nothing is mandatory — ever.;Les dons financent l'hébergement, le domaine et les nouveaux contenus. Rien n'est obligatoire — jamais.;Spenden finanzieren Hosting, Domains und neue Inhalte. Nichts ist verpflichtend — niemals.
+donate_free_title;Keep it free;Toujours gratuit;Bleibt kostenlos
+donate_free_desc;The best donation is telling a friend about a course that helped you.;Le meilleur don, c'est de parler à un ami d'un cours qui t'a aidé.;Die beste Spende ist, einem Freund von einem Kurs zu erzählen, der dir geholfen hat.
+donate_note;Thank you for being part of noname. Every note of support keeps the ecosystem calm, focused and free.;Merci de faire partie de noname. Chaque geste de soutien garde l'écosystème calme, concentré et gratuit.;Danke, dass du Teil von noname bist. Jede Unterstützung hält das Ökosystem ruhig, fokussiert und kostenlos.
