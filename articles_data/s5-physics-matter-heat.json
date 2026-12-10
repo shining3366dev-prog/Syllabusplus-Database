@@ -794,9 +794,9 @@
       "title": "Fill-in-the-blank review",
       "title_fr": "Révision à trous",
       "title_de": "Lückentext-Wiederholung",
-      "description": "Type the letter A, B, C or D (or the answer text) into the box, then press Check.",
-      "description_fr": "Tape la lettre A, B, C ou D (ou le texte de la réponse) dans la case, puis appuie sur Check.",
-      "description_de": "Tippe den Buchstaben A, B, C oder D (oder den Antworttext) in das Feld und drücke Check.",
+      "description": "Tap the answer you think is correct — A, B, C or D. A wrong tap reveals the right answer.",
+      "description_fr": "Touche la réponse qui te semble correcte — A, B, C ou D. Une mauvaise réponse révèle la bonne.",
+      "description_de": "Tippe auf die Antwort, die du für richtig hältst — A, B, C oder D. Ein falscher Tipp zeigt die richtige Antwort.",
       "questions": [
         {
           "mode": "fillblank",
