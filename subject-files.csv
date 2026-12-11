@@ -11,8 +11,8 @@ Test;S4;Statistics;test.json
 Physics;S4;;s4-physics-test-21-4-2026.json;
 Physics;S4;;s4-physics-motion-forces-revision.json;
 Geography;S4;;structure-of-the-earth-and-tectonic-plates.json;
-L1;S4;;L1-english-b-test-2.json;
+English;S4;;L1-english-b-test-2.json;
 Geography;S5;;s5-geo-revision-b-test-1.json;
 Physics;S5;;s5-physics-energy-work.json;
 Physics;S5;;s5-physics-matter-heat.json;
-L3;S5;;L3-s5-german-test-preparation.json;
+German;S5;;L3-s5-german-test-preparation.json;
