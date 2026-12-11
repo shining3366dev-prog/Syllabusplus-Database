@@ -98,6 +98,36 @@
       ]
     },
     {
+      "type": "quiz",
+      "heading": "Übung 4 — Präpositionen einsetzen",
+      "title": "Übung 4: Präpositionen einsetzen",
+      "description": "Wähle für jede Lücke die richtige Präposition im Dropdown-Menü.",
+      "questions": [
+        { "mode": "gapselect", "question": "Ich nehme ___ dem Wettbewerb teil.", "blanks": [{ "options": ["an", "auf", "mit", "für"], "answer": "an" }] },
+        { "mode": "gapselect", "question": "Ich mache ___ dem Projekt mit.", "blanks": [{ "options": ["bei", "mit", "um", "von"], "answer": "bei" }] },
+        { "mode": "gapselect", "question": "Ich interessiere mich ___ Geschichte.", "blanks": [{ "options": ["für", "auf", "über", "an"], "answer": "für" }] },
+        { "mode": "gapselect", "question": "Wir warten ___ den Bus.", "blanks": [{ "options": ["auf", "an", "mit", "für"], "answer": "auf" }] },
+        { "mode": "gapselect", "question": "Sie freut sich ___ das Geschenk.", "blanks": [{ "options": ["über", "auf", "für", "an"], "answer": "über" }] },
+        { "mode": "gapselect", "question": "Er kümmert sich ___ seine Schwester.", "blanks": [{ "options": ["um", "auf", "mit", "von"], "answer": "um" }] },
+        { "mode": "gapselect", "question": "Wir sprechen ___ das Wetter.", "blanks": [{ "options": ["über", "von", "an", "auf"], "answer": "über" }] },
+        { "mode": "gapselect", "question": "Ich denke ___ meine Ferien.", "blanks": [{ "options": ["an", "auf", "über", "für"], "answer": "an" }] }
+      ]
+    },
+    {
+      "type": "quiz",
+      "heading": "Übung 5 — wo- und da-Formen",
+      "title": "Übung 5: wo- und da-Formen",
+      "description": "Ergänze die wo- und da-Formen im Dropdown-Menü.",
+      "questions": [
+        { "mode": "gapselect", "question": "Wo___ wartest du?", "blanks": [{ "options": ["auf", "an", "über", "für"], "answer": "auf" }] },
+        { "mode": "gapselect", "question": "Interessierst du dich für Musik? — Ja, ich interessiere mich da___.", "blanks": [{ "options": ["für", "auf", "an", "mit"], "answer": "für" }] },
+        { "mode": "gapselect", "question": "Wo___ denkst du?", "blanks": [{ "options": ["an", "auf", "für", "über"], "answer": "an" }] },
+        { "mode": "gapselect", "question": "Hast du Angst vor der Prüfung? — Ja, ich habe auch Angst da___.", "blanks": [{ "options": ["vor", "auf", "an", "über"], "answer": "vor" }] },
+        { "mode": "gapselect", "question": "Wo___ freust du dich?", "blanks": [{ "options": ["über", "auf", "an", "für"], "answer": "über" }] },
+        { "mode": "gapselect", "question": "Wo___ bereitest du dich vor?", "blanks": [{ "options": ["auf", "an", "über", "für"], "answer": "auf" }] }
+      ]
+    },
+    {
       "type": "text",
       "heading": "Test-Tipps",
       "content": "<ul><li>Lerne die Verb-Präposition-Paare <b>zusammen</b> (Liste in Abschnitt 1).</li><li>Übe Fragen: Sache = wo(r)+Präposition, Person = Präposition + wen/wem.</li><li>Schreibe einen eigenen „als“-Satz zu deiner Kindheit.</li><li>Wiederhole: musste · konnte · wollte · durfte · sollte · mochte.</li><li>Beim Schreiben: beantworte <b>alle</b> Fragen und nutze kurze Absätze.</li></ul><b>Viel Erfolg am 15.12.2026!</b> 🍀"
