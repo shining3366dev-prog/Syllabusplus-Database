@@ -160,6 +160,11 @@ feedback_msg;Your message;Votre message;Ihre Nachricht
 feedback_send;Send feedback <i class="fa-solid fa-paper-plane"></i>;Envoyer <i class="fa-solid fa-paper-plane"></i>;Senden <i class="fa-solid fa-paper-plane"></i>
 feedback_note;Opens your email app — nothing is sent automatically.;Ouvre votre messagerie — rien n'est envoyé automatiquement.;Öffnet Ihre E-Mail-App — es wird nichts automatisch gesendet.
 feedback_or;Prefer chat?;Vous préférez discuter ?;Lieber chatten?
+subject_languages;Languages;Langues;Sprachen
+subject_l1;L1 — English;L1 — Anglais;L1 — Englisch
+subject_l2;L2 — French;L2 — Français;L2 — Französisch
+subject_l3;L3 — German;L3 — Allemand;L3 — Deutsch
+subject_luxembourgish;Luxembourgish;Luxembourgeois;Luxemburgisch
 footer_donate;Donate;Faire un don;Spenden
 donate_title;Support noname;Soutiens noname;Unterstütze noname
 donate_lede;Everything here is free and ad-light. If the site helps you, a small donation keeps it running.;Tout ici est gratuit et sobre en publicités. Si le site t'aide, un petit don le fait vivre.;Alles hier ist kostenlos und werbarm. Wenn die Seite dir hilft, hält eine kleine Spende sie am Laufen.

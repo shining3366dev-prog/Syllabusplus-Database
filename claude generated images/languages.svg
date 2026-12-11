@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" style="display:block;width:100%;height:auto">
+  <title>Languages L1 L2 L3</title>
+  <g>
+    <rect x="30" y="60" width="160" height="120" rx="22" fill="#6b7e92"/>
+    <path d="M70 180 L80 206 L100 180 Z" fill="#6b7e92"/>
+    <text x="110" y="118" text-anchor="middle" font-size="22" font-weight="600" fill="#ffffff">Hello!</text>
+    <text x="110" y="142" text-anchor="middle" font-size="13" fill="#e8eef3">L1</text>
+  </g>
+  <g>
+    <rect x="220" y="60" width="160" height="120" rx="22" fill="#6d7298"/>
+    <path d="M260 180 L270 206 L290 180 Z" fill="#6d7298"/>
+    <text x="300" y="118" text-anchor="middle" font-size="22" font-weight="600" fill="#ffffff">Bonjour !</text>
+    <text x="300" y="142" text-anchor="middle" font-size="13" fill="#e9eaf3">L2</text>
+  </g>
+  <g>
+    <rect x="410" y="60" width="160" height="120" rx="22" fill="#8c7d52"/>
+    <path d="M450 180 L460 206 L480 180 Z" fill="#8c7d52"/>
+    <text x="490" y="118" text-anchor="middle" font-size="22" font-weight="600" fill="#ffffff">Moin!</text>
+    <text x="490" y="142" text-anchor="middle" font-size="13" fill="#f1ede2">L3</text>
+  </g>
+  <text x="300" y="266" text-anchor="middle" font-size="18" font-weight="600" fill="#161513">Languages</text>
+</svg>
