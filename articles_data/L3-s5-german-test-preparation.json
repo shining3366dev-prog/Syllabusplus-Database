@@ -3,549 +3,156 @@
   "title_en": "S5 German — Test Preparation (15 Dec 2026)",
   "title_fr": "Allemand S5 — Préparation au test (15/12/2026)",
   "title_de": "S5 Deutsch — Testvorbereitung (15.12.2026)",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "sections": [
     {
       "type": "intro",
       "heading": "Was kommt im Test?",
-      "content": "<b>Testtermin: 15.12.2026</b><br><br><b>Anforderungen — das musst du können (keine Sätze zum Auswendiglernen):</b><br><br>☐ Ich kann eine <b>Biografie</b> lesen und verstehen.<br>☐ Ich kann eine <b>E-Mail beantworten</b>.<br>☐ Ich kann einen <b>Blog verfassen</b>.<br><b>Grammatik</b><br><ul><li>Verben mit Präposition</li><li>Pronominaladverbien (darüber, darauf, dafür …)</li><li>Fragen mit Verben mit Präposition (Wofür? Woran? Auf wen? …)</li><li>Temporalsatz mit „als“</li><li>Modalverben in der Vergangenheit</li><li>Perfekt und Präteritum</li></ul>Arbeite die Abschnitte durch und mache am Ende die drei Übungen: Multiple-Choice, Zuordnen und Tipp-Antworten."
+      "content": "<b>Testtermin: 15.12.2026</b><br><br><b>Your skills (requirements — not sentences to memorise):</b><br><br>☐ Ich kann eine <b>Biografie</b> lesen und verstehen. <i>(You must be able to understand a biographical text.)</i><br>☐ Ich kann eine <b>E-Mail beantworten</b>. <i>(You must be able to answer an email appropriately.)</i><br>☐ Ich kann einen <b>Blog verfassen</b>. <i>(You must be able to write a blog entry.)</i><br><br><b>Grammar topics:</b><br><ul><li>Verben mit Präposition (verbs with prepositions — including verbs with several prepositions and different meanings)</li><li>Pronominaladverbien (dafür, worauf …)</li><li>Fragen mit Verben mit Präposition (Wofür? Auf wen? …)</li><li>als und wenn (past time clauses)</li><li>Modalverben in der Vergangenheit</li><li>Perfekt und Präteritum</li></ul>The course has <b>six exercises</b>: multiple choice, verb–preposition matching, preposition gaps, wo-/da- and als/wenn gaps, Perfekt/Präteritum tap answers, and a biography reading comprehension. Work through the sections, then do all six."
     },
     {
       "type": "text",
-      "heading": "1. Verben mit Präposition",
-      "content": "Viele Verben stehen mit einer festen Präposition. Diese Kombination musst du <b>zusammen lernen</b>.<br><br>⚠️ <b>Achtung:</b> manche Verben haben <b>mehrere Präpositionen</b> — die Bedeutung ändert sich:<br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Verb</th><th style='padding:8px;background:#f3f1ec;'>Präposition</th><th style='padding:8px;background:#f3f1ec;'>Bedeutung</th></tr><tr><td style='padding:6px;'>sich freuen</td><td style='padding:6px;'>auf + Akk.</td><td style='padding:6px;'>sich auf etwas Zukünftiges freuen</td></tr><tr><td style='padding:6px;'>sich freuen</td><td style='padding:6px;'>über + Akk.</td><td style='padding:6px;'>sich über etwas freuen (Gegenwart/Vergangenheit)</td></tr><tr><td style='padding:6px;'>sprechen</td><td style='padding:6px;'>über + Akk.</td><td style='padding:6px;'>über ein Thema sprechen</td></tr><tr><td style='padding:6px;'>sprechen</td><td style='padding:6px;'>von + Dat.</td><td style='padding:6px;'>von etwas sprechen / etwas erwähnen</td></tr><tr><td style='padding:6px;'>kämpfen</td><td style='padding:6px;'>für + Akk.</td><td style='padding:6px;'>für etwas kämpfen</td></tr><tr><td style='padding:6px;'>kämpfen</td><td style='padding:6px;'>gegen + Akk.</td><td style='padding:6px;'>gegen etwas kämpfen</td></tr><tr><td style='padding:6px;'>sich bedanken</td><td style='padding:6px;'>bei + Dat.</td><td style='padding:6px;'>sich bei jemandem bedanken</td></tr><tr><td style='padding:6px;'>sich bedanken</td><td style='padding:6px;'>für + Akk.</td><td style='padding:6px;'>sich für etwas bedanken</td></tr></table><br><b>Beispiele:</b><br><ul><li>sich interessieren <b>für</b> → Ich interessiere mich für Geschichte.</li><li>warten <b>auf</b> → Ich warte auf den Bus.</li><li>sich freuen <b>über</b> → Ich freue mich über das Geschenk.</li></ul><b>Die wichtigste Liste (A = Akkusativ, D = Dativ):</b><br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Verb</th><th style='padding:8px;background:#f3f1ec;'>Präposition</th><th style='padding:8px;background:#f3f1ec;'>Kasus</th></tr><tr><td style='padding:6px;'>sich anmelden</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich ärgern</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>aufpassen</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich bedanken</td><td style='padding:6px;'>für / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich beschäftigen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich bewerben</td><td style='padding:6px;'>um / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>bitten</td><td style='padding:6px;'>um</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>denken</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>diskutieren</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich engagieren</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich entschuldigen</td><td style='padding:6px;'>für / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich erinnern</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>erkennen</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>erzählen</td><td style='padding:6px;'>von</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich freuen</td><td style='padding:6px;'>über / auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich halten</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich identifizieren</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>(sich) informieren</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich interessieren</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>kämpfen</td><td style='padding:6px;'>für / gegen</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich kümmern</td><td style='padding:6px;'>um</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>mitmachen</td><td style='padding:6px;'>bei</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>nachdenken</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>passen</td><td style='padding:6px;'>zu</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>reden</td><td style='padding:6px;'>von</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sprechen</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>(sich) streiten</td><td style='padding:6px;'>über / mit</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>(sich) teilen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>teilnehmen</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich unterhalten</td><td style='padding:6px;'>über / mit</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich vorbereiten</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich verabreden</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>vergleichen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich verlieben</td><td style='padding:6px;'>in</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>warten</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>wissen</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>Angst haben</td><td style='padding:6px;'>vor</td><td style='padding:6px;'>+ D</td></tr></table>"
+      "heading": "1. Verbs with prepositions: fixed vs. multiple",
+      "content": "Many German verbs belong with a <b>fixed preposition</b> — learn the pair together (verb + preposition + case).<br><br>⚠️ <b>Important:</b> some verbs can take <b>several prepositions</b>, and then the <b>meaning changes</b>. Never learn these as one single pair. Learn each construction separately with its case and its meaning.<br><br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Verb + Präposition</th><th style='padding:8px;background:#f3f1ec;'>Kasus</th><th style='padding:8px;background:#f3f1ec;'>Meaning</th><th style='padding:8px;background:#f3f1ec;'>Beispiel</th></tr><tr><td style='padding:6px;'>sich freuen auf</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>look forward to (future)</td><td style='padding:6px;'>Ich freue mich auf die Ferien. <i>(I'm looking forward to the holidays.)</i></td></tr><tr><td style='padding:6px;'>sich freuen über</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>be happy about (present/past)</td><td style='padding:6px;'>Ich freue mich über das Geschenk.</td></tr><tr><td style='padding:6px;'>sprechen über</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>talk about a topic</td><td style='padding:6px;'>Wir sprechen über das Wetter.</td></tr><tr><td style='padding:6px;'>sprechen von</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>speak of / mention</td><td style='padding:6px;'>Er spricht von seinem Plan.</td></tr><tr><td style='padding:6px;'>sprechen mit</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>talk with a person</td><td style='padding:6px;'>Ich spreche mit meiner Lehrerin.</td></tr><tr><td style='padding:6px;'>sich bedanken bei</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>thank a person</td><td style='padding:6px;'>Ich bedanke mich bei meiner Mutter.</td></tr><tr><td style='padding:6px;'>sich bedanken für</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>thank for something</td><td style='padding:6px;'>Ich bedanke mich für das Geschenk.</td></tr><tr><td style='padding:6px;'>sich bewerben um</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>apply for a position</td><td style='padding:6px;'>Er bewirbt sich um eine Stelle.</td></tr><tr><td style='padding:6px;'>sich bewerben bei</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>apply to a company</td><td style='padding:6px;'>Er bewirbt sich bei der Firma.</td></tr><tr><td style='padding:6px;'>sich entschuldigen bei</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>apologise to a person</td><td style='padding:6px;'>Ich entschuldige mich bei ihm.</td></tr><tr><td style='padding:6px;'>sich entschuldigen für</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>apologise for something</td><td style='padding:6px;'>Ich entschuldige mich für den Fehler.</td></tr><tr><td style='padding:6px;'>sich streiten mit</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>argue with a person</td><td style='padding:6px;'>Sie streitet mit ihrem Bruder.</td></tr><tr><td style='padding:6px;'>sich streiten über</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>argue about a topic</td><td style='padding:6px;'>Sie streiten über das Geld.</td></tr><tr><td style='padding:6px;'>sich unterhalten mit</td><td style='padding:6px;'>+ D</td><td style='padding:6px;'>chat with a person</td><td style='padding:6px;'>Ich unterhalte mich mit Anna.</td></tr><tr><td style='padding:6px;'>sich unterhalten über</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>chat about a topic</td><td style='padding:6px;'>Wir unterhalten uns über Musik.</td></tr><tr><td style='padding:6px;'>reden von / über</td><td style='padding:6px;'>+ D / + A</td><td style='padding:6px;'>like sprechen: mention / discuss</td><td style='padding:6px;'>Wir reden von dem / über das Wetter.</td></tr><tr><td style='padding:6px;'>kämpfen für</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>fight for something</td><td style='padding:6px;'>Sie kämpft für ihre Rechte.</td></tr><tr><td style='padding:6px;'>kämpfen gegen</td><td style='padding:6px;'>+ A</td><td style='padding:6px;'>fight against something</td><td style='padding:6px;'>Er kämpft gegen die Krankheit.</td></tr></table>"
     },
     {
       "type": "text",
-      "heading": "2. Pronominaladverbien",
-      "content": "Pronominaladverbien ersetzen <b>Präposition + Sache</b>: <b>da</b> + Präposition (bei Vokal: <b>dar</b> + Präposition).<br><br><b>Formen:</b> dafür · darauf · darum · darüber · daran · damit · davon · dazu · dabei · dagegen · danach<br><br><b>Beispiel:</b><br>Interessierst du dich <b>für Musik</b>? → Ja, ich interessiere mich <b>dafür</b>.<br><br>⚠️ Für <b>Personen</b> benutzt man kein Pronominaladverb: Ich warte <b>auf ihn</b> (nicht: darauf).<br><br>Frageformen für Sachen: <b>wo</b> + Präposition (bei Vokal: <b>wor</b> + Präposition): wofür · worauf · worum · worüber · woran · womit."
+      "heading": "2. The full verb–preposition list",
+      "content": "Use this list for reference. A = Akkusativ, D = Dativ. Learn each verb <b>together</b> with its preposition and case.<br><br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Verb</th><th style='padding:8px;background:#f3f1ec;'>Präposition</th><th style='padding:8px;background:#f3f1ec;'>Kasus</th></tr><tr><td style='padding:6px;'>sich anmelden</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich ärgern</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>aufpassen</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich bedanken</td><td style='padding:6px;'>für / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich beschäftigen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich bewerben</td><td style='padding:6px;'>um / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>bitten</td><td style='padding:6px;'>um</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>denken</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>diskutieren</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich engagieren</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich entschuldigen</td><td style='padding:6px;'>für / bei</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich erinnern</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>erkennen</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>erzählen</td><td style='padding:6px;'>von</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich freuen</td><td style='padding:6px;'>über / auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich halten</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich identifizieren</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>(sich) informieren</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich interessieren</td><td style='padding:6px;'>für</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>kämpfen</td><td style='padding:6px;'>für / gegen</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich kümmern</td><td style='padding:6px;'>um</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>mitmachen</td><td style='padding:6px;'>bei</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>nachdenken</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>passen</td><td style='padding:6px;'>zu</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>reden</td><td style='padding:6px;'>von / über</td><td style='padding:6px;'>+ D / + A</td></tr><tr><td style='padding:6px;'>sprechen</td><td style='padding:6px;'>über / von / mit</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>(sich) streiten</td><td style='padding:6px;'>über / mit</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>(sich) teilen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>teilnehmen</td><td style='padding:6px;'>an</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich unterhalten</td><td style='padding:6px;'>über / mit</td><td style='padding:6px;'>+ A / + D</td></tr><tr><td style='padding:6px;'>sich vorbereiten</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>sich verabreden</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>vergleichen</td><td style='padding:6px;'>mit</td><td style='padding:6px;'>+ D</td></tr><tr><td style='padding:6px;'>sich verlieben</td><td style='padding:6px;'>in</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>warten</td><td style='padding:6px;'>auf</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>wissen</td><td style='padding:6px;'>über</td><td style='padding:6px;'>+ A</td></tr><tr><td style='padding:6px;'>Angst haben</td><td style='padding:6px;'>vor</td><td style='padding:6px;'>+ D</td></tr></table>"
     },
     {
       "type": "text",
-      "heading": "3. Fragen mit Verben mit Präposition",
-      "content": "<b>Nach Sachen fragt man mit wo(r) + Präposition:</b><br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Präposition</th><th style='padding:8px;background:#f3f1ec;'>Fragewort</th></tr><tr><td style='padding:6px;'>auf</td><td style='padding:6px;'>Worauf?</td></tr><tr><td style='padding:6px;'>für</td><td style='padding:6px;'>Wofür?</td></tr><tr><td style='padding:6px;'>vor</td><td style='padding:6px;'>Wovor?</td></tr><tr><td style='padding:6px;'>mit</td><td style='padding:6px;'>Womit?</td></tr><tr><td style='padding:6px;'>über</td><td style='padding:6px;'>Worüber?</td></tr><tr><td style='padding:6px;'>um</td><td style='padding:6px;'>Worum?</td></tr><tr><td style='padding:6px;'>an</td><td style='padding:6px;'>Woran?</td></tr><tr><td style='padding:6px;'>bei</td><td style='padding:6px;'>Wobei?</td></tr></table><br><b>Nach Personen fragt man mit Präposition + wen/wem:</b><br><ul><li>warten auf → <b>Auf wen</b> wartest du?</li><li>sich beschäftigen mit → <b>Mit wem</b> beschäftigst du dich?</li><li>diskutieren über → <b>Über wen</b> diskutierst du?</li></ul><b>Der Unterschied:</b><br>Worauf wartest du? = Sache · Auf wen wartest du? = Person<br><br>⚠️ Bei reflexiven Verben bleibt das Reflexivpronomen in der Frage: Wofür <b>interessierst du dich</b>? · Um wen <b>kümmerst du dich</b>?"
+      "heading": "3. Pronominal adverbs: da(r)- and wo(r)-",
+      "content": "A <b>pronominal adverb</b> replaces <b>preposition + THING</b>: <b>da</b> + preposition (before a vowel: <b>dar</b> + preposition).<br><ul><li>dafür · darauf · darum · darüber · daran · damit · davon · dazu · dabei · dagegen</li></ul><b>Examples:</b><br>Interessierst du dich <b>für Musik</b>? → Ja, ich interessiere mich <b>dafür</b>.<br>Wartest du <b>auf den Bus</b>? → Ja, ich warte <b>darauf</b>.<br><br>⚠️ <b>For people, use preposition + personal pronoun, NOT a da-word:</b><br>Wartest du <b>auf Anna</b>? → Ja, ich warte <b>auf sie</b>. <i>(never: darauf)</i><br><br><b>Questions about things</b> use <b>wo(r)</b> + preposition: wofür · worauf · worum · worüber · woran · womit · wovor.<br><br><b>How they connect:</b> the da-/wo- word always mirrors the verb's own preposition — interessieren <b>für</b> → <b>dafür</b> / <b>wofür</b>; warten <b>auf</b> → <b>darauf</b> / <b>worauf</b>.<br><br><b>Answer pattern:</b> Wofür interessierst du dich? → Für Musik. / Dafür. · Worauf wartest du? → Auf den Bus. / Darauf."
     },
     {
       "type": "text",
-      "heading": "4. Temporalsatz mit „als“",
-      "content": "<b>„als“</b> beschreibt eine <b>einmalige Handlung oder Zeit</b> in der Vergangenheit.<br><br><b>Struktur:</b> Als + Subjekt + … + Verb (konjugiertes Verb am Ende) + Hauptsatz.<br><br><b>Beispiele:</b><br><ul><li>Als ich <b>jung war</b>, gab es noch keine Handys.</li><li>Als ich vier Jahre alt <b>war</b>, ging ich in den Kindergarten.</li><li>Als ich in die erste Klasse <b>gekommen bin</b>, lernte ich viel Englisch.</li></ul>📌 <b>Merke:</b> Im Nebensatz steht das Verb am Ende. Der Hauptsatz danach beginnt mit dem Verb (normalerweise)."
+      "heading": "4. Asking questions with prepositional verbs",
+      "content": "<b>Ask about a THING:</b> wo(r) + preposition.<br>Worauf wartest du? · Wofür interessierst du dich? · Wovor hast du Angst?<br><br><b>Ask about a PERSON:</b> preposition + wen/wem.<br>Auf wen wartest du? · Für wen ist das Geschenk? · Mit wem sprichst du? · Über wen diskutierst du?<br><br><b>Use the correct case after the preposition:</b><br><ul><li>mit, bei, von, zu, nach, aus, seit, gegenüber → + Dativ → <b>Mit wem?</b> · <b>Bei wem?</b></li><li>für, um, durch, gegen, ohne → + Akkusativ → <b>Für wen?</b> · <b>Um wen?</b></li><li>auf, über, an, in, vor, unter, hinter, neben, zwischen → two-way; for questions use <b>Worauf?</b>/<b>Auf wen?</b> and let the verb decide.</li></ul>⚠️ With reflexive verbs, keep the reflexive pronoun in the question: Wofür <b>interessierst du dich</b>? · Um wen <b>kümmerst du dich</b>?"
     },
     {
       "type": "text",
-      "heading": "5. Modalverben in der Vergangenheit",
-      "content": "Modalverben stehen im <b>Präteritum</b>:<br><ul><li>müssen → ich <b>musste</b> (Ich musste früh aufstehen.)</li><li>können → ich <b>konnte</b> (Ich konnte nicht schlafen.)</li><li>wollen → ich <b>wollte</b> (Ich wollte ein Eis essen.)</li><li>dürfen → ich <b>durfte</b></li><li>sollen → ich <b>sollte</b></li><li>mögen → ich <b>mochte</b></li></ul>Der Infinitiv steht am Ende: Ich <b>musste</b> früh <b>aufstehen</b>.<br><br>📚 Siehe Kursbuch S. 103."
+      "heading": "5. als and wenn (past time clauses)",
+      "content": "<b>als</b> = one single event, or one period, in the past.<br><b>wenn</b> = something that happened <b>repeatedly</b> in the past (≈ whenever / every time).<br><br><b>Examples:</b><br><ul><li><b>Als</b> ich vier Jahre alt <b>war</b>, ging ich in den Kindergarten. <i>(When I was four — one period — I went to kindergarten.)</i></li><li><b>Als</b> ich in die erste Klasse <b>gekommen bin</b>, lernte ich viel Englisch. <i>(single event)</i></li><li><b>Immer wenn</b> wir Oma <b>besuchten</b>, gab es Kuchen. <i>(Every time we visited Grandma — repetition.)</i></li></ul><b>Word order:</b> in the subordinate clause the conjugated verb goes to the <b>end</b>; the main clause after it starts with the verb (inversion).<br><ul><li>Als ich jung <b>war</b>, <b>gab</b> es noch keine Handys.</li></ul>📌 <b>Merke:</b> single past event/period → als · repeated past → (immer) wenn."
     },
     {
       "type": "text",
-      "heading": "6. Formen der Vergangenheit",
-      "content": "<b>Perfekt</b> (gesprochene Vergangenheit): haben/sein + Partizip II.<br><ul><li>Ich <b>habe gespielt</b>.</li><li>Ich <b>bin gegangen</b>. (Bewegung → sein)</li></ul><b>Präteritum</b> (geschriebene Vergangenheit, v. a. bei sein/haben/Modalverben):<br><ul><li>Ich <b>war</b>. · Ich <b>hatte</b>.</li><li>Ich <b>musste</b> · <b>konnte</b> · <b>wollte</b>.</li></ul>💡 <b>Merke:</b> sein und haben benutzt man fast immer im Präteritum, auch beim Sprechen."
+      "heading": "6. Modal verbs in the past",
+      "content": "In the past, modal verbs normally use the <b>Präteritum</b> (not the Perfekt):<br><br><table style='width:100%;border-collapse:collapse;margin-top:8px;' border='1'><tr><th style='padding:8px;background:#f3f1ec;'>Infinitiv</th><th style='padding:8px;background:#f3f1ec;'>Präteritum (ich)</th><th style='padding:8px;background:#f3f1ec;'>Beispiel</th></tr><tr><td style='padding:6px;'>müssen</td><td style='padding:6px;'>musste</td><td style='padding:6px;'>Ich musste früh aufstehen. <i>(I had to get up early.)</i></td></tr><tr><td style='padding:6px;'>können</td><td style='padding:6px;'>konnte</td><td style='padding:6px;'>Ich konnte nicht schlafen.</td></tr><tr><td style='padding:6px;'>wollen</td><td style='padding:6px;'>wollte</td><td style='padding:6px;'>Ich wollte ein Eis essen.</td></tr><tr><td style='padding:6px;'>dürfen</td><td style='padding:6px;'>durfte</td><td style='padding:6px;'>Ich durfte fernsehen.</td></tr><tr><td style='padding:6px;'>sollen</td><td style='padding:6px;'>sollte</td><td style='padding:6px;'>Ich sollte lernen.</td></tr><tr><td style='padding:6px;'>mögen</td><td style='padding:6px;'>mochte</td><td style='padding:6px;'>Ich mochte Schokolade.</td></tr></table><br><b>Sentence building:</b> the main verb stays as an <b>infinitive at the end</b>: Ich <b>musste</b> früh <b>aufstehen</b>.<br><br>⚠️ <b>mochte ≠ möchte:</b> <b>mochte</b> = past of mögen (<i>I liked</i>). <b>möchte</b> = Konjunktiv II = a polite wish NOW (<i>I would like</i>): Ich <b>mochte</b> Schokolade. · Ich <b>möchte</b> ein Eis."
     },
     {
       "type": "text",
-      "heading": "7. Lesen und Schreiben — die Anforderungen",
-      "content": "Das sind <b>Anforderungen</b> für den Test, keine Sätze zum Auswendiglernen. So trainierst du sie:<br><br><b>☐ Biografie lesen und verstehen:</b> zuerst die Fragen lesen, dann Schlüsselwörter suchen (Jahreszahlen, Namen, Orte). Die Antworten stehen oft in der Reihenfolge des Textes.<br><br><b>☐ E-Mail beantworten:</b> Anrede, auf <b>alle Fragen</b> des Absenders eingehen, kurze Absätze, Grußformel. Zeitform: meist Perfekt oder Präteritum.<br><br><b>☐ Blog verfassen:</b> Titel + Einleitung, 2–3 Absätze mit eigenen Erlebnissen, Abschluss mit einer Frage an die Leser. Benutze „als“-Sätze und Verben mit Präpositionen, um Grammatikpunkte zu zeigen."
+      "heading": "7. Perfekt and Präteritum",
+      "content": "<b>When to use which:</b><br><ul><li><b>Perfekt</b> (haben/sein + Partizip II) — normal spoken and informal written past: Ich habe gespielt. Ich bin gegangen.</li><li><b>Präteritum</b> — written stories and news, and — even in speech — for <b>sein, haben</b> and the <b>modal verbs</b>: Ich war. Ich hatte. Ich musste.</li></ul><b>haben or sein?</b> The Partizip II goes with:<br><ul><li><b>sein</b> for verbs of <b>change of position</b> (gehen, fahren, kommen, laufen) and <b>change of state</b> (aufwachen, einschlafen, sterben, wachsen), plus sein, werden and bleiben themselves.</li><li><b>haben</b> for most other verbs — including many movement verbs that describe an activity: tanzen, schwimmen, spielen, machen.</li></ul>⚠️ The rule is NOT “movement → sein”. <i>Ich bin gelaufen</i> (destination) but <i>Ich habe getanzt</i> (activity).<br><br><b>Compare:</b><br><ul><li>Gestern <b>war</b> ich krank. · Gestern <b>hatte</b> ich Fieber.</li><li>Ich <b>bin</b> nach Hause <b>gegangen</b>. · Ich <b>habe</b> Fußball <b>gespielt</b>.</li><li>Ich <b>musste</b> lernen. · Ich <b>habe</b> viel <b>gelernt</b>.</li></ul>"
+    },
+    {
+      "type": "text",
+      "heading": "8. Reading and writing practice",
+      "content": "<b>☐ Biografie lesen (practice task):</b> Read the biography below, then do Exercise 6.<br><br><div style='background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0;'><b>Maria Schmidt</b><br>Maria Schmidt wurde 1985 in München geboren. Nach der Schule zog sie nach Hamburg und studierte Biologie. Seit 2010 arbeitet sie als Lehrerin an einem Gymnasium. In ihrer Freizeit fährt sie gern Fahrrad und fotografiert Vögel. Sie hat zwei Kinder und wohnt mit ihrer Familie in einem kleinen Haus am Stadtrand.</div><br><b>☐ E-Mail beantworten (writing task):</b> Du bekommst diese E-Mail von deiner Freundin Lena:<br><br><div style='background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0;'><b>Betreff: Projektwoche</b><br>Hallo!<br>Nächste Woche ist Projektwoche. Ich möchte mit dir und zwei Freunden ein Projekt über die Umwelt machen. Hast du Lust mitzumachen? Was interessiert dich am Thema Umwelt besonders? Und wann können wir uns treffen?<br>Viele Grüße, Lena</div><br>Schreibe eine passende Antwort (60–80 Wörter). Deine Antwort muss: Lena begrüßen · sagen, ob du mitmachst · eine Frage von Lena beantworten (z. B. wofür du dich interessierst) · einen Trefftermin vorschlagen · mit einer Grußformel enden.<br><br><b>☐ Blog verfassen (writing task):</b> Schreibe einen Blogeintrag zum Thema <b>„Mein Lieblingsort“</b> (80–100 Wörter): Titel und Einleitung · 2–3 Absätze (wo der Ort ist, was du dort machst, warum er dir gefällt) · ein Erlebnis mit einem „als“-Satz · eine Abschlussfrage an die Leser. Benutze mindestens zwei Verben mit Präposition."
     },
     {
       "type": "quiz",
       "heading": "Übung 1 — Multiple-Choice",
       "title": "Übung 1: Multiple-Choice",
-      "description": "8 Fragen zu Verben mit Präposition, als, Pronominaladverbien und Vergangenheit.",
+      "description": "8 Fragen. Nach jeder Antwort bekommst du eine kurze Erklärung.",
       "questions": [
-        {
-          "question": "Welche Präposition passt zu „sich interessieren“?",
-          "options": [
-            "für",
-            "auf",
-            "an",
-            "über"
-          ],
-          "correct": 0
-        },
-        {
-          "question": "Welche Präposition passt zu „warten“?",
-          "options": [
-            "mit",
-            "für",
-            "auf",
-            "von"
-          ],
-          "correct": 2
-        },
-        {
-          "question": "Ich interessiere mich für Musik. Und du? — Ich interessiere mich ___.",
-          "options": [
-            "darüber",
-            "dafür",
-            "wofür",
-            "damit"
-          ],
-          "correct": 1
-        },
-        {
-          "question": "Wie fragst du nach einer Sache mit „denken an“?",
-          "options": [
-            "An wen denkst du?",
-            "Wofür denkst du?",
-            "Woran denkst du?",
-            "Womit denkst du?"
-          ],
-          "correct": 2
-        },
-        {
-          "question": "Wie fragst du nach einer Person mit „warten auf“?",
-          "options": [
-            "Auf wen wartest du?",
-            "Worauf wartest du?",
-            "Auf was wartest du?",
-            "Wer wartest du?"
-          ],
-          "correct": 0
-        },
-        {
-          "question": "Ergänze: ___ ich jung war, gab es noch keine Handys.",
-          "options": [
-            "Wenn",
-            "Wann",
-            "Dass",
-            "Als"
-          ],
-          "correct": 3
-        },
-        {
-          "question": "Wo steht das konjugierte Verb im Nebensatz mit „als“?",
-          "options": [
-            "am Anfang",
-            "in der Mitte",
-            "am Ende",
-            "nirgendwo"
-          ],
-          "correct": 2
-        },
-        {
-          "question": "Präteritum von „müssen“ (ich):",
-          "options": [
-            "musste",
-            "mussten",
-            "musst",
-            "müssen"
-          ],
-          "correct": 0
-        }
+        { "question": "Ich freue mich ___ die Ferien. (Die Ferien beginnen nächste Woche.)", "options": ["auf", "über", "für", "an"], "correct": 0, "explain": "sich freuen AUF + A = look forward to something in the future." },
+        { "question": "Sie hat das Geschenk bekommen und freut sich ___ das Geschenk.", "options": ["über", "auf", "für", "an"], "correct": 0, "explain": "sich freuen ÜBER + A = be happy about something that already happened." },
+        { "question": "Wir sprechen ___ dem Wetter.", "options": ["von", "über", "für", "an"], "correct": 0, "explain": "With Dativ 'dem', only VON fits: sprechen von + D. 'über' would need 'über das'." },
+        { "question": "Ich bedanke mich ___ meiner Mutter.", "options": ["bei", "für", "mit", "um"], "correct": 0, "explain": "sich bedanken BEI + D = thank a person; FÜR + A = thank for something." },
+        { "question": "___ ich klein war, wohnte ich in Berlin.", "options": ["Als", "Wenn", "Wann", "Dass"], "correct": 0, "explain": "ALS = one single period in the past (my childhood). WENN = repeated events." },
+        { "question": "Immer ___ wir Oma besuchten, gab es Kuchen.", "options": ["wenn", "als", "wann", "dass"], "correct": 0, "explain": "Repeated past action (every time) → (immer) WENN." },
+        { "question": "Gestern ___ ich nicht schlafen.", "options": ["konnte", "können", "kann", "gekonnt"], "correct": 0, "explain": "Modal verbs use the Präteritum in the past: konnte. The infinitive stays at the end." },
+        { "question": "Ich ___ nach Hause gegangen.", "options": ["bin", "habe", "hat", "ist"], "correct": 0, "explain": "gehen = change of position → Perfekt with SEIN: ich bin gegangen." }
       ]
     },
     {
       "type": "quiz",
-      "heading": "Übung 2 — Zuordnen",
-      "title": "Übung 2: Zuordnen",
-      "description": "Ordne jedem Verb die richtige Präposition zu.",
+      "heading": "Übung 2 — Verb ↔ Präposition",
+      "title": "Übung 2: Verb ↔ Präposition",
+      "description": "Ordne jedem Verb seine feste Präposition zu.",
       "questions": [
         {
           "mode": "match",
-          "question": "Verb → Präposition",
+          "question": "Verb → feste Präposition",
           "pairs": [
-            {
-              "left": "sich interessieren",
-              "right": "für"
-            },
-            {
-              "left": "warten",
-              "right": "auf"
-            },
-            {
-              "left": "sich kümmern",
-              "right": "um"
-            },
-            {
-              "left": "sich beschäftigen",
-              "right": "mit"
-            },
-            {
-              "left": "teilnehmen",
-              "right": "an"
-            },
-            {
-              "left": "bitten",
-              "right": "um"
-            },
-            {
-              "left": "nachdenken",
-              "right": "über"
-            },
-            {
-              "left": "Angst haben",
-              "right": "vor"
-            }
+            { "left": "sich interessieren", "right": "für" },
+            { "left": "warten", "right": "auf" },
+            { "left": "sich kümmern", "right": "um" },
+            { "left": "sich beschäftigen", "right": "mit" },
+            { "left": "teilnehmen", "right": "an" },
+            { "left": "bitten", "right": "um" },
+            { "left": "nachdenken", "right": "über" },
+            { "left": "Angst haben", "right": "vor" }
           ]
         }
       ]
     },
     {
       "type": "quiz",
-      "heading": "Übung 3 — Tipp-Antworten",
-      "title": "Übung 3: Tipp-Antworten",
+      "heading": "Übung 3 — Präpositionen einsetzen",
+      "title": "Übung 3: Präpositionen einsetzen",
+      "description": "Wähle die richtige Präposition. Der Kontext legt die Bedeutung fest.",
+      "questions": [
+        { "mode": "gapselect", "question": "Ich nehme ___ dem Wettbewerb teil.", "blanks": [{ "options": ["an", "auf", "mit", "für"], "answer": "an" }] },
+        { "mode": "gapselect", "question": "Ich mache ___ dem Projekt mit.", "blanks": [{ "options": ["bei", "mit", "um", "von"], "answer": "bei" }] },
+        { "mode": "gapselect", "question": "Ich interessiere mich ___ Geschichte.", "blanks": [{ "options": ["für", "auf", "über", "an"], "answer": "für" }] },
+        { "mode": "gapselect", "question": "Wir warten ___ den Bus.", "blanks": [{ "options": ["auf", "an", "mit", "für"], "answer": "auf" }] },
+        { "mode": "gapselect", "question": "Sie hat das Geschenk bekommen und freut sich ___ das Geschenk.", "blanks": [{ "options": ["über", "auf", "für", "an"], "answer": "über" }] },
+        { "mode": "gapselect", "question": "Sie bekommt morgen ein Geschenk und freut sich ___ das Geschenk.", "blanks": [{ "options": ["auf", "über", "für", "an"], "answer": "auf" }] },
+        { "mode": "gapselect", "question": "Wir sprechen ___ dem Wetter.", "blanks": [{ "options": ["von", "über", "für", "an"], "answer": "von" }] },
+        { "mode": "gapselect", "question": "Ich bedanke mich ___ das Geschenk.", "blanks": [{ "options": ["für", "bei", "auf", "an"], "answer": "für" }] },
+        { "mode": "gapselect", "question": "Er bewirbt sich ___ eine Stelle.", "blanks": [{ "options": ["um", "bei", "für", "auf"], "answer": "um" }] },
+        { "mode": "gapselect", "question": "Sie streitet ___ ihrem Bruder.", "blanks": [{ "options": ["mit", "über", "für", "um"], "answer": "mit" }] }
+      ]
+    },
+    {
+      "type": "quiz",
+      "heading": "Übung 4 — wo-/da-Formen und als/wenn",
+      "title": "Übung 4: wo-/da-Formen und als/wenn",
+      "description": "Ergänze die Pronominaladverbien und Zeitkonjunktionen.",
+      "questions": [
+        { "mode": "gapselect", "question": "Wo___ wartest du?", "blanks": [{ "options": ["auf", "an", "über", "für"], "answer": "auf" }] },
+        { "mode": "gapselect", "question": "Interessierst du dich für Musik? — Ja, ich interessiere mich da___.", "blanks": [{ "options": ["für", "auf", "an", "mit"], "answer": "für" }] },
+        { "mode": "gapselect", "question": "Wo___ denkst du?", "blanks": [{ "options": ["an", "auf", "für", "über"], "answer": "an" }] },
+        { "mode": "gapselect", "question": "Hast du Angst vor der Prüfung? — Ja, ich habe auch Angst da___.", "blanks": [{ "options": ["vor", "auf", "an", "über"], "answer": "vor" }] },
+        { "mode": "gapselect", "question": "Hast du Angst vor Hunden? — Nein, ich habe keine Angst vor ___.", "blanks": [{ "options": ["ihnen", "ihn", "sie", "ihm"], "answer": "ihnen" }] },
+        { "mode": "gapselect", "question": "___ ich fünf Jahre alt war, kam ich in den Kindergarten.", "blanks": [{ "options": ["Als", "Wenn", "Wann", "Dass"], "answer": "Als" }] },
+        { "mode": "gapselect", "question": "___ es regnete, blieben wir zu Hause.", "blanks": [{ "options": ["Wenn", "Als", "Wann", "Dass"], "answer": "Wenn" }] },
+        { "mode": "gapselect", "question": "Ich freue mich ___ die Ferien.", "blanks": [{ "options": ["auf", "über", "für", "an"], "answer": "auf" }] }
+      ]
+    },
+    {
+      "type": "quiz",
+      "heading": "Übung 5 — Perfekt und Präteritum",
+      "title": "Übung 5: Perfekt und Präteritum",
       "description": "Tippe die richtige Antwort an.",
       "questions": [
-        {
-          "mode": "fillblank",
-          "answer": "A",
-          "question": "Was gehört zum Test? Ich kann eine ___ lesen und verstehen.",
-          "options": [
-            "Biografie",
-            "Speisekarte",
-            "Wetterbericht",
-            "Formel"
-          ]
-        },
-        {
-          "mode": "fillblank",
-          "answer": "B",
-          "question": "Interessierst du dich für Musik? Ja, ich interessiere mich ___.",
-          "options": [
-            "damit",
-            "dafür",
-            "darüber",
-            "dahin"
-          ]
-        },
-        {
-          "mode": "fillblank",
-          "answer": "A",
-          "question": "Wie fragst du nach einer Person mit „mit“?",
-          "options": [
-            "Mit wem?",
-            "Womit?",
-            "Worüber?",
-            "Wofür?"
-          ]
-        },
-        {
-          "mode": "fillblank",
-          "answer": "B",
-          "question": "Perfekt: Ich ___ gestern ins Kino gegangen.",
-          "options": [
-            "habe",
-            "bin",
-            "hat",
-            "war"
-          ]
-        },
-        {
-          "mode": "fillblank",
-          "answer": "B",
-          "question": "Präteritum von „wollen“ (ich): Ich ___ ein Eis essen.",
-          "options": [
-            "will",
-            "wollte",
-            "wollen",
-            "wolltest"
-          ]
-        },
-        {
-          "mode": "fillblank",
-          "answer": "A",
-          "question": "Womit fragst du nach einer Sache mit „sich vorbereiten auf“?",
-          "options": [
-            "Worauf?",
-            "Auf wen?",
-            "Woran?",
-            "Worum?"
-          ]
-        }
+        { "mode": "fillblank", "answer": "A", "question": "„Ich mochte Schokolade.“ bedeutet:", "options": ["Ich habe Schokolade gemocht (Vergangenheit).", "Ich möchte jetzt Schokolade.", "Ich hasse Schokolade.", "Ich kaufe Schokolade."] },
+        { "mode": "fillblank", "answer": "B", "question": "„Ich möchte ein Eis.“ drückt aus:", "options": ["etwas in der Vergangenheit", "einen Wunsch jetzt", "eine Pflicht gestern", "eine Fähigkeit früher"] },
+        { "mode": "fillblank", "answer": "A", "question": "Perfekt: Ich ___ eingeschlafen.", "options": ["bin", "habe", "hat", "ist"] },
+        { "mode": "fillblank", "answer": "B", "question": "Perfekt: Wir ___ gestern Fußball gespielt.", "options": ["sind", "haben", "hat", "war"] },
+        { "mode": "fillblank", "answer": "A", "question": "Präteritum: Als ich klein war, ___ ich in Berlin.", "options": ["wohnte", "gewohnt", "wohnen", "wohntest"] },
+        { "mode": "fillblank", "answer": "B", "question": "Perfekt mit SEIN (Veränderung des Ortes):", "options": ["spielen", "gehen", "machen", "tanzen"] }
       ]
     },
     {
       "type": "quiz",
-      "heading": "Übung 4 — Präpositionen einsetzen",
-      "title": "Übung 4: Präpositionen einsetzen",
-      "description": "Wähle für jede Lücke die richtige Präposition im Dropdown-Menü.",
+      "heading": "Übung 6 — Biografie verstehen",
+      "title": "Übung 6: Biografie verstehen",
+      "description": "Lies die Biografie von Maria Schmidt in Abschnitt 8 und beantworte die Fragen.",
       "questions": [
-        {
-          "mode": "gapselect",
-          "question": "Ich nehme ___ dem Wettbewerb teil.",
-          "blanks": [
-            {
-              "options": [
-                "an",
-                "auf",
-                "mit",
-                "für"
-              ],
-              "answer": "an"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich mache ___ dem Projekt mit.",
-          "blanks": [
-            {
-              "options": [
-                "bei",
-                "mit",
-                "um",
-                "von"
-              ],
-              "answer": "bei"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich interessiere mich ___ Geschichte.",
-          "blanks": [
-            {
-              "options": [
-                "für",
-                "auf",
-                "über",
-                "an"
-              ],
-              "answer": "für"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wir warten ___ den Bus.",
-          "blanks": [
-            {
-              "options": [
-                "auf",
-                "an",
-                "mit",
-                "für"
-              ],
-              "answer": "auf"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Sie freut sich ___ das Geschenk.",
-          "blanks": [
-            {
-              "options": [
-                "über",
-                "auf",
-                "für",
-                "an"
-              ],
-              "answer": [
-                "über",
-                "auf"
-              ]
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Er kümmert sich ___ seine Schwester.",
-          "blanks": [
-            {
-              "options": [
-                "um",
-                "auf",
-                "mit",
-                "von"
-              ],
-              "answer": "um"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wir sprechen ___ das Wetter.",
-          "blanks": [
-            {
-              "options": [
-                "über",
-                "von",
-                "an",
-                "auf"
-              ],
-              "answer": "über"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich denke ___ meine Ferien.",
-          "blanks": [
-            {
-              "options": [
-                "an",
-                "auf",
-                "über",
-                "für"
-              ],
-              "answer": "an"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wir sprechen ___ dem Wetter.",
-          "blanks": [
-            {
-              "options": [
-                "von",
-                "über",
-                "für",
-                "an"
-              ],
-              "answer": "von"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich bedanke mich ___ dem Lehrer.",
-          "blanks": [
-            {
-              "options": [
-                "bei",
-                "für",
-                "mit",
-                "um"
-              ],
-              "answer": "bei"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich bedanke mich ___ das Geschenk.",
-          "blanks": [
-            {
-              "options": [
-                "für",
-                "bei",
-                "auf",
-                "an"
-              ],
-              "answer": "für"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Ich freue mich ___ die Ferien.",
-          "blanks": [
-            {
-              "options": [
-                "auf",
-                "über",
-                "für",
-                "an"
-              ],
-              "answer": "auf"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "quiz",
-      "heading": "Übung 5 — wo- und da-Formen",
-      "title": "Übung 5: wo- und da-Formen",
-      "description": "Ergänze die wo- und da-Formen im Dropdown-Menü.",
-      "questions": [
-        {
-          "mode": "gapselect",
-          "question": "Wo___ wartest du?",
-          "blanks": [
-            {
-              "options": [
-                "auf",
-                "an",
-                "über",
-                "für"
-              ],
-              "answer": "auf"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Interessierst du dich für Musik? — Ja, ich interessiere mich da___.",
-          "blanks": [
-            {
-              "options": [
-                "für",
-                "auf",
-                "an",
-                "mit"
-              ],
-              "answer": "für"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wo___ denkst du?",
-          "blanks": [
-            {
-              "options": [
-                "an",
-                "auf",
-                "für",
-                "über"
-              ],
-              "answer": "an"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Hast du Angst vor der Prüfung? — Ja, ich habe auch Angst da___.",
-          "blanks": [
-            {
-              "options": [
-                "vor",
-                "auf",
-                "an",
-                "über"
-              ],
-              "answer": "vor"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wo___ freust du dich?",
-          "blanks": [
-            {
-              "options": [
-                "über",
-                "auf",
-                "an",
-                "für"
-              ],
-              "answer": "über"
-            }
-          ]
-        },
-        {
-          "mode": "gapselect",
-          "question": "Wo___ bereitest du dich vor?",
-          "blanks": [
-            {
-              "options": [
-                "auf",
-                "an",
-                "über",
-                "für"
-              ],
-              "answer": "auf"
-            }
-          ]
-        }
+        { "question": "Wo wurde Maria Schmidt geboren?", "options": ["In München", "In Hamburg", "In Berlin", "In Köln"], "correct": 0, "explain": "The biography says: Maria Schmidt wurde 1985 in München geboren." },
+        { "question": "Was hat Maria studiert?", "options": ["Biologie", "Medizin", "Musik", "Sport"], "correct": 0, "explain": "Nach der Schule zog sie nach Hamburg und studierte Biologie." },
+        { "question": "Seit wann arbeitet sie als Lehrerin?", "options": ["Seit 2010", "Seit 1985", "Seit 2020", "Seit 2005"], "correct": 0, "explain": "Seit 2010 arbeitet sie als Lehrerin an einem Gymnasium." },
+        { "question": "Was macht sie in ihrer Freizeit?", "options": ["Sie fährt Fahrrad und fotografiert Vögel", "Sie spielt Klavier", "Sie liest Bücher", "Sie schwimmt"], "correct": 0, "explain": "In ihrer Freizeit fährt sie gern Fahrrad und fotografiert Vögel." },
+        { "question": "Wo wohnt sie mit ihrer Familie?", "options": ["In einem kleinen Haus am Stadtrand", "In einer Wohnung im Zentrum", "Auf dem Land", "In einem Hotel"], "correct": 0, "explain": "Sie wohnt mit ihrer Familie in einem kleinen Haus am Stadtrand." }
       ]
     },
     {
       "type": "text",
       "heading": "Test-Tipps",
-      "content": "<ul><li>Lerne die Verb-Präposition-Paare <b>zusammen</b> (Liste in Abschnitt 1).</li><li>Übe Fragen: Sache = wo(r)+Präposition, Person = Präposition + wen/wem.</li><li>Schreibe einen eigenen „als“-Satz zu deiner Kindheit.</li><li>Wiederhole: musste · konnte · wollte · durfte · sollte · mochte.</li><li>Beim Schreiben: beantworte <b>alle</b> Fragen und nutze kurze Absätze.</li></ul><b>Viel Erfolg am 15.12.2026!</b> 🍀"
+      "content": "<ul><li>Lerne Verb + Präposition + Kasus + <b>Bedeutung</b> zusammen — besonders bei Verben mit mehreren Präpositionen.</li><li>Bei Fragen: Sache = wo(r) + Präposition · Person = Präposition + wen/wem.</li><li>als = einmalige Vergangenheit · (immer) wenn = wiederholte Vergangenheit.</li><li>Modalverben: musste · konnte · wollte · durfte · sollte · mochte — Infinitiv ans Ende.</li><li>Perfekt: sein bei Orts-/Zustandsveränderung (gehen, aufwachen, einschlafen, bleiben); haben sonst.</li><li>Beim Schreiben: alle Fragen der E-Mail beantworten, kurze Absätze, Grußformel nicht vergessen.</li></ul><b>Viel Erfolg am 15.12.2026!</b> 🍀"
     }
   ]
 }
